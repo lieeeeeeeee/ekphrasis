@@ -22,6 +22,10 @@
 | 冒頭を「イラストレーターがデジタルで描いた一枚絵」にする | 「商業アニメ調イラスト」と差が見えない | 塗りと線の指定が同じ場合 | 候補 | `runs/2026-12-23-backlit-cel-10` |
 | 強い形容を単独で使う | 絵全体がその方向へ振れる | 目標が極端な絵柄なら有効 | 候補 | 引き継ぎ |
 | 位置・個数・16進数を足し続ける | 個々のズレは減る | 絵としての品質は上がらない | 候補 | 引き継ぎ |
+| 明るさの段 (黒・とても暗い・中間・明るい・真っ白) ごとに、置く場所を割り当てる | 暗部、髪の抜け、広い白飛びが同時にそろう | 真っ白の段に「肌」と書くと、鼻に白いつやが出る。腕と肩に限ると消える | 確認済み | `runs/2026-12-24-backlit-cel-18`、`runs/2026-12-24-backlit-cel-19`、`runs/2026-12-24-backlit-cel-23` |
+| 部位ごとに、対になる特徴を並べる (太い外側と細い内側など) | 黒を保ったまま、手描きらしさと色の混ざりが出る | なし | 候補 | `runs/2026-12-24-backlit-cel-15` |
+| 「透ける」「水彩」「エアブラシ」「薄い」を質感の説明に使う | 手描きの質感が出る | 画面全体の黒が消え、もやがかかる | 候補 | `runs/2026-12-24-backlit-cel-13` |
+| 最後にトーンカーブで強く締める | 黒が戻る | 黒が目標の5倍まで広がり、ベタ塗りに見える | 候補 | `runs/2026-12-24-backlit-cel-14` |
 
 ## 線
 
@@ -37,6 +41,10 @@
 | 前髪は割らずに広い面でまとめる | 細い束の指定と併用しても、前髪の面が残る | なし | 候補 | `runs/2026-12-23-backlit-cel-8` |
 | 清書しきらない手描きの、わずかに揺れて重なる主線 | 線の揺れも重なりも出ない | 日本語の文で他の指定と併用した場合 | 候補 | `runs/2026-12-23-backlit-cel-8` |
 | 肌に接する所だけ、線が赤茶に変わる | 2枚に1枚しか出ない | なし | 候補 | `runs/2026-12-23-backlit-cel-11` |
+| `streams in loose, shallow S-curves, wide flat locks beside whisker-thin ones, parting and rejoining` | 髪が横へ流れ、太さの違う束の間から背景がのぞく。線の判定が4-0になった | なし | 候補 | `runs/2026-12-24-backlit-cel-20` |
+| `strands of mixed widths curling apart so the background shows between them` | 束の間から背景がのぞく | 毛束が輪のように巻く | 候補 | `runs/2026-12-24-backlit-cel-16`、`runs/2026-12-24-backlit-cel-20` |
+| `outer contours and overlaps thick and black` | 外側の線が太く黒くなる | 太さが均一になり、切り抜きのように見える | 候補 | `runs/2026-12-24-backlit-cel-16` |
+| `Lines take the color of what they touch` | 肌の線が赤茶、布の線が灰色になる | `dark wine red` では赤が鮮やかすぎる。`blackish brown` で収まる | 候補 | `runs/2026-12-24-backlit-cel-21`、`runs/2026-12-24-backlit-cel-22` |
 
 ## 塗り・質感
 
@@ -50,6 +58,8 @@
 | 肌は明るく平ら。影は淡くぼかして、首の下にだけ少し置く。鼻につやを置かない | 肌の硬い影と鼻のつやが消える | 顎の下の影は残る | 候補 | `runs/2026-12-23-backlit-cel-5` |
 | 黒に近い濃さは、髪の重なりの奥と濃い色の布だけに絞る | ほぼ黒の面積が減る | 見た目の印象はほとんど変わらない | 候補 | `runs/2026-12-23-backlit-cel-6` |
 | 画面全体に、細かいフィルム粒子をごく薄く重ねる | 拡大で粒子がわずかに見える | 肌が日焼けした色に濁る | 候補 | `runs/2026-12-23-backlit-cel-8` |
+| `visible film grain over the hair and dark cloth` | 髪と布に粒子が出る | 紙のざらつきに見え、艶と彩度が落ちる | 候補 | `runs/2026-12-24-backlit-cel-21`、`runs/2026-12-24-backlit-cel-22`、`runs/2026-12-24-backlit-cel-23` |
+| `smooth, glossy digital paint in clear color; the hue drifts softly from cool to warm, with a few short broken gleams in a cooler tint` | 面の中で色が移り、途切れたつやが入る | なし | 確認済み | `runs/2026-12-24-backlit-cel-23` |
 
 ## 光・色
 
@@ -64,6 +74,10 @@
 | 影は、青紫に寄せた澄んだ色で置く | 白い布と髪の影が青紫になる。肌の影は変わらない | 題材に色の指定がないと、髪と瞳まで紫に寄る | 確認済み | `runs/2026-12-23-backlit-cel-9`、`runs/2026-12-23-backlit-cel-12` |
 | 明るい面を広く淡く残し、濃い影は細い筋に絞る | 2枚に1枚しか出ない | なし | 候補 | `runs/2026-12-23-backlit-cel-11` |
 | 画面全体が明るく澄む | 安定した変化が出ない | なし | 候補 | `runs/2026-12-23-backlit-cel-9` |
+| `burns out to pure white across a third of the form` | 腕の白飛びが、面の3分の1ほどに広がる | なし | 候補 | `runs/2026-12-24-backlit-cel-17` |
+| `Hair does not glow` | 効かない。髪の縁に白い帯が出る | 光を先に詳しく書いた文での結果 | 候補 | `runs/2026-12-24-backlit-cel-17` |
+| `the shaded side of white cloth, pale lilac mixed with pink` | 布の影に藤色と桃色が混ざる | 白い布全体が藤色に寄ることがある | 確認済み | `runs/2026-12-24-backlit-cel-16`、`runs/2026-12-24-backlit-cel-23` |
+| `a soft veil of cool blue light` を髪の片側に置く | 髪の縁が水色に光る | 髪から浮いて見える | 候補 | `runs/2026-12-24-backlit-cel-19` |
 
 ## 顔
 
@@ -80,6 +94,11 @@
 | 虹彩は暗い地に、明るい光の溜まりがいくつか不規則に灯る | 丸いつやが複数入る | 十字の光が消えるか埋もれる | 候補 | `runs/2026-12-23-backlit-cel-5` |
 | 二重の細い線。上まぶたは黒く太い塊で、目尻にだけ数本のまつ毛が鋭く伸びる | まつ毛が黒い塊にまとまる | 塊が太くなりすぎることがある | 確認済み | `runs/2026-12-23-backlit-cel-7`、`runs/2026-12-23-backlit-cel-12` |
 | 上まぶたは黒く締まった細めの塊 | 「太い塊」との差が安定しない | なし | 候補 | `runs/2026-12-23-backlit-cel-9` |
+| `one unbroken flat cream tone with a single black dot for the nose` | 鼻のつやが消え、点だけになる | なし | 確認済み | `runs/2026-12-24-backlit-cel-19`、`runs/2026-12-24-backlit-cel-23` |
+| `irises painted like dark water catching light: small broken glints ... dark gaps left between them` | 虹彩の光が不揃いになり、暗い隙間が残る | なし | 候補 | `runs/2026-12-24-backlit-cel-20` |
+| `irregular glowing blots ... running together` | 光が虹彩の下半分に集まる | 雲のように連なる | 候補 | `runs/2026-12-24-backlit-cel-17`、`runs/2026-12-24-backlit-cel-19` |
+| `dark red strokes in the black lashes` | まつ毛が束に分かれ、赤茶が混じる | 長く伸び、赤が目立つことがある | 確認済み | `runs/2026-12-24-backlit-cel-14`、`runs/2026-12-24-backlit-cel-23` |
+| `coral blush laid on like airbrushed powder` | 赤みが広く濃くなる | 頬の斜線は薄くなるが消えない | 候補 | `runs/2026-12-24-backlit-cel-21` |
 
 ## 未検証の問い
 
