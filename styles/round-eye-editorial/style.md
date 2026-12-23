@@ -88,3 +88,29 @@ Flat skin rendering, wide soft blush with fine hatch lines.
 ```text
 Flat skin rendering, minimal micro-blush ticks.
 ```
+
+## 類似形: 寒色と細い毛束
+
+色を寒色に寄せて肌を白に近づけ、髪の大きな面を細いリボン状の束に分け、耳に赤みを足す。違いは次の5か所。`-` の行を `+` の行に置き換え、`-` のない `+` の行は直前の行の後ろに足す。
+
+```diff
+ [STYLE]
+-Cute, stylized anime editorial illustration.
++Cute, stylized 2D hand-drawn anime editorial illustration.
+
+ [LINEWORK]
+-Sweeping macro hair silhouettes, minimal internal segmentation.
++Sweeping macro hair silhouettes.
+
+ [RENDERING]
+-Unified planar hair masses with low-frequency subdivision.
++Unified planar hair masses split into thin ribbon locks.
+
+ [COLOR]
+-Subtle warm ochre-ecru accents, desaturated analogous harmony.
++Muted cool palette, near-white skin tone.
+
+ [ANATOMICAL RENDERING]
+ Flat skin rendering, wide soft blush with fine hatch lines.
++Simplified coral-flushed ears.
+```
