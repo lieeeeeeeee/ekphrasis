@@ -72,3 +72,19 @@ Strand-by-strand hair rendering, excessive lock subdivision, filamented hair bre
 
 [END CONTENT]
 ```
+
+## 類似形: 控えめな頬
+
+頬の赤みを、広いぼかしと斜線から、数本の短い線に変える。違いは `[ANATOMICAL RENDERING]` の最後の1行だけ。
+
+置き換え前:
+
+```text
+Flat skin rendering, wide soft blush with fine hatch lines.
+```
+
+置き換え後:
+
+```text
+Flat skin rendering, minimal micro-blush ticks.
+```
