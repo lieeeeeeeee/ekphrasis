@@ -4,7 +4,8 @@
 
 | 依頼 | 読むもの |
 | --- | --- |
-| 絵柄の抽出・改善・手持ちのプロンプトの保存・「続けて」 | `docs/loop.md`、`vocabulary.md`、対象の `styles/<絵柄>/style.md` と最新の `runs/` |
+| 絵柄の抽出・改善・「続けて」 | `docs/loop.md`、`vocabulary.md`、対象の `styles/<絵柄>/style.md` と最新の `runs/` |
+| 完成済みの絵柄の保存 | `docs/loop.md` の「完成済みの絵柄を渡されたとき」 |
 | 保存済みの絵柄での生成 | 対象の `styles/<絵柄>/style.md` |
 | 方式の変更 | `docs/adr/` |
 
