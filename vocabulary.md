@@ -36,6 +36,7 @@
 | `visible opaque brushstrokes`, `hand-painted finish` | 画面全体に乾いた筆跡が出る | 不透明水彩に寄る。拡大で見える程度の筆跡には強すぎる | 確認済み | `runs/2026-12-23-backlit-cel-1` |
 | `flat bright skin with almost no shading` | 肌が明るく平らになる | 画面全体の暗部が浅い出力と同時に出た | 確認済み | `runs/2026-12-23-backlit-cel-1` |
 | セル塗りを土台に、グラデーションと光を重ねる | 塗りが極端に振れない | 鼻に菱形のツヤが出やすい | 候補 | 引き継ぎ、`runs/2026-12-23-backlit-cel-1` |
+| `hard-edged blocking`, `gradient-free flat planes` | 影が角ばった平らな面になる | 長い文面の中の一部で、単独では試していない | 確認済み | `runs/2026-12-23-bleached-webtoon-1` |
 | 高精細、ゲームのイベントCG | 厚塗りに寄る | 細い毛と装飾が増えすぎる | 候補 | 引き継ぎ |
 
 ## 光・色
@@ -44,6 +45,8 @@
 | --- | --- | --- | --- | --- |
 | `hair darker at the roots and lighter at the tips` | 毛先へ明るく色が移る | 題材の髪色も2色になる | 確認済み | `runs/2026-12-23-backlit-cel-1` |
 | `backlit, blown-out white rims on skin and white cloth` | 縁が白く飛ぶ | 光がにじみ、輪郭が溶けやすい | 確認済み | `runs/2026-12-23-backlit-cel-1` |
+| `overexposed backlighting`, `bleached light facets` | 光が角ばった白い面として落ちる | 長い文面の中の一部で、単独では試していない | 確認済み | `runs/2026-12-23-bleached-webtoon-1` |
+| `subtle warm ochre-ecru accents`, `desaturated analogous harmony` | 全体が低彩度の黄土色・生成り色に寄る | 花など題材の色も寄る | 確認済み | `runs/2026-12-23-bleached-webtoon-1` |
 | <色>の光がにじむ | もやがかかる | 画面全体がその色に染まる | 候補 | 引き継ぎ |
 
 ## 顔
@@ -53,6 +56,10 @@
 | `tiny dot nose` | 鼻が小さな点だけになる | なし | 確認済み | `runs/2026-12-23-backlit-cel-1` |
 | `irregular color blotches inside the irises` | 虹彩が色の面に割れる | 多角形の宝石風になる。日本語の文では虹色になる | 確認済み | `runs/2026-12-23-backlit-cel-1` |
 | `wide soft blush` | 頬が広く赤くなる | 斜線が付く | 確認済み | `runs/2026-12-23-backlit-cel-1` |
+| `lineless white-specular nose` | 鼻が線のない白い光だけになる | 顔の大きい構図では菱形に目立つ | 確認済み | `runs/2026-12-23-bleached-webtoon-1` |
+| `minimal micro-blush ticks` | 頬に短い線が数本だけ入る | なし | 確認済み | `runs/2026-12-23-bleached-webtoon-1` |
+| `No solid fills or tonal blocking in the eyes` | 瞳の塗りが薄くなる | 瞳の色を書かないと灰色に抜ける | 候補 | `runs/2026-12-23-bleached-webtoon-1` |
+| `unoutlined micro-dot mouth` | 口が小さくなる | 笑顔では線で描かれる | 候補 | `runs/2026-12-23-bleached-webtoon-1` |
 | 星形・十字のきらめき | 五角の星、大きな十字が描かれる | 位置・大きさ・数まで書く | 候補 | 引き継ぎ |
 
 ## 未検証の問い
