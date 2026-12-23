@@ -4,6 +4,7 @@
 usage: tools/generate.py runs/<id> --subject subjects/cafe.txt [--variants a b] [-n 2]
 
 runs/<id>/variants/<案>.txt を読み、画像を private/runs/<id>/<題材>/<案>-<番号>.png に置く。
+案に {subject} があればその位置へ題材を入れ、なければ題材の後ろに絵柄を続ける。
 生成役は空の一時ディレクトリで動き、目標画像も試行の経緯も受け取らない。
 実際に渡った文面をセッション記録と照合し、違えば失敗として扱う。
 """
@@ -94,7 +95,8 @@ def main():
 
     jobs = []
     for f in files:
-        prompt = subject + "\n\n" + f.read_text(encoding="utf-8").strip()
+        style = f.read_text(encoding="utf-8").strip()
+        prompt = style.replace("{subject}", subject) if "{subject}" in style else subject + "\n\n" + style
         for i in range(1, args.n + 1):
             out = out_dir / f"{f.stem}-{i}.png"
             if out.exists():
