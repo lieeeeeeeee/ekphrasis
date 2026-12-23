@@ -1,0 +1,26 @@
+Generate an illustration using the following STYLE and CONTENT specifications together.
+Apply STYLE as a reusable visual language and CONTENT as the exclusive source of subject identity, physical attributes, objects, setting, and composition.
+Preserve all specified visual characteristics and their intended application targets.
+
+[STYLE]
+
+【画風】
+・現代の日本の商業アニメ調イラスト。平らなセル塗り。影は境目の硬い細長い形で置き、暗い所は黒に近い濃さまで落とす。つやは小さく控えめ
+・漫画のGペンで引いたような、黒に近い主線。太い所と、髪の毛ほど細い所の差が大きい
+・髪は大きな束でまとめ、束の内側に細い毛流れの線を入れる。明るい面と濃い影の差をはっきりつける
+・後方から強い白い光。髪の縁、肩、腕の外側だけが細く白く輝く
+・服の装飾は大きく単純な形で、段数は少なめ
+
+【顔の描き方】
+・鼻は小さな濃い点が1つだけ
+・二重の線と、細く分かれた濃い茶色のまつ毛
+・虹彩の中に宝石のような細かな濃淡がある。両目とも、上寄りに、細く小さな四方向の光が1つ、下の縁に小さな白い点が1つ
+・頬から目の下まで、ぼかした珊瑚色の赤み。斜線はごく薄く数本
+
+[END STYLE]
+
+[CONTENT]
+
+{subject}
+
+[END CONTENT]

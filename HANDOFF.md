@@ -2,22 +2,21 @@
 
 `private/targets/backlit-cel.png` の絵柄と仕上がりに、文章だけのプロンプトで近づけている。構図やキャラの見た目の一致は追わない。
 
+ユーザーから採否を一任され、改善の10周目までは確認なしで進めてよいと指示を受けた。
+
 ## 現在地
 
-改善の1周目 (`runs/2026-12-23-backlit-cel-3/`) を生成・判定し、ユーザーの選択を待っている。
+改善の3周目 (`runs/2026-12-23-backlit-cel-5/`) を生成・判定中。
 
-- ベースの STYLE: `runs/2026-12-23-backlit-cel-3/variants/base.txt`
+- ベースの STYLE: `runs/2026-12-23-backlit-cel-5/variants/base.txt` (2周目の `rim`・`gloss`・`pen` を採用)
 - 固定する CONTENT: `private/subjects/v8-content.txt`
-- 比較画像: `private/runs/2026-12-23-backlit-cel-3/v8-content/compare-*.jpg`
-- 見立て: `eye` と `paint` を採用、`line` を見送り。根拠は `runs/2026-12-23-backlit-cel-3/record.md`
 
 ## 次にやること
 
-1. ユーザーが選んだ直しだけをベースに取り込み、`record.md` の「採否」に書く。
-2. 改善の2周目を `runs/<日付>-backlit-cel-4/` で回す。最初の候補は、髪の縁の白い光を外し、肌と白い布の縁だけを白く飛ばす直し。
-3. 線は、`line` と違う書き方で試す。
+1. 3周目の結果を `record.md` に書き、良かった直しだけをベースに取り込む。
+2. 残る差から次の案を作り、`runs/<日付>-backlit-cel-<回>/` で回す。
 
-最大5周。2周続けて良くならなければ、STYLE を英語に組み替えるなど書き方ごと変える。
+2周続けて良くならなければ、STYLE を英語に組み替えるなど書き方ごと変える。目標と並べて見劣りしなくなるか、改善の10周目が終わったら、`docs/loop.md` の「終了」へ進む。
 
 ## 未解決
 
