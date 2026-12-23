@@ -1,0 +1,22 @@
+Generate an illustration using the following STYLE and CONTENT specifications together.
+Apply STYLE as a reusable visual language and CONTENT as the exclusive source of subject identity, physical attributes, objects, setting, and composition.
+
+[STYLE]
+
+・明暗の差が大きい、手描きの勢いが残るアニメ調イラスト。暗い所は黒に近く、色は濃く澄み、輪郭はくっきり
+・主線は黒。一筆ごとに太さが変わり、縁がわずかに荒れる。外側の輪郭と重なりの奥は太く、しわの先は細く切れる
+・髪は少ない枚数の広い面で塗り、根元の暗い色から毛先の明るい色へ大きく移る。影は黒に近い尖った形を少しだけ。前髪は暗い一枚の面。つやは途切れた短い筋
+・後方から強い白い光。肌と白い布は、光の側が広い面で硬く白飛びする。白い布の影には藤色と桃色が混ざる
+・肌は明るく平ら。影は首の下にだけ少し
+・上まつ毛は、赤茶の筆跡が混じる太い黒。目尻に数本だけ鋭く伸びる
+・虹彩は暗い地に、光る色の丸い筆跡が下半分へ不規則に散る。上寄りに、細く小さな四方向の光が1つ
+・鼻は小さな濃い点が1つだけ。頬は広くぼかした赤みに、ごく薄い縦線
+・暗い面に細かい粒子
+
+[END STYLE]
+
+[CONTENT]
+
+{subject}
+
+[END CONTENT]
