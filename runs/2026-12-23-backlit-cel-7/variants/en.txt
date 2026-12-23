@@ -1,0 +1,17 @@
+Generate an illustration using the following STYLE and CONTENT specifications together.
+Apply STYLE as a reusable visual language and CONTENT as the exclusive source of subject identity, physical attributes, objects, setting, and composition.
+Preserve all specified visual characteristics and their intended application targets.
+
+[STYLE]
+
+contemporary Japanese commercial anime illustration, flat cel shading, hard-edged slender shadow shapes, darkest areas dropping to near black, one pale jagged-edged highlight band across the upper hair, near-black ink linework like a manga G-pen, strong contrast between thick strokes and hair-thin strokes, hair in thin irregularly branching strands, sharp flicked tips, dense fine flow lines inside the strands, clear separation between lit planes and deep shadows, strong white backlight, skin and white cloth blown out to white with a hard edge on the lit side, hair contours unlit and kept as dark outlines, bright flat skin, faint soft shadow only under the neck, no shine on the nose, costume ornaments in large simple shapes with few tiers
+
+face: a single small dark dot for the nose, double eyelid line, finely separated dark brown eyelashes, fine jewel-like tonal variation inside the irises, one small thin four-pointed glint near the top of each iris, one tiny white dot at the lower rim, deep blush widely blurred from the cheeks to just under the eyes, very faint short thin vertical lines inside the blush
+
+[END STYLE]
+
+[CONTENT]
+
+{subject}
+
+[END CONTENT]
