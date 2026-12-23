@@ -1,0 +1,74 @@
+# round-eye-editorial
+
+- 状態: 完成
+
+## プロンプト
+
+`{subject}` を題材の文に置き換える。題材の例は `examples/silver-portrait.txt` にある。
+
+```text
+Generate an illustration using the following STYLE and CONTENT specifications together.
+Apply STYLE as a reusable visual language and CONTENT as the exclusive source of subject identity, physical attributes, objects, setting, and composition.
+Preserve all specified visual characteristics and their intended application targets.
+
+[STYLE]
+
+Cute, stylized anime editorial illustration.
+Curvilinear shape language, soft shape stylization, selective detail.
+Matte finish.
+Soft tonal masses with crisp accents.
+
+[LINEWORK]
+Fine sketchy lineart with subtle pressure variation.
+Fluid tapered strokes.
+Sweeping macro hair silhouettes, minimal internal segmentation.
+Localized stepped graphic lines.
+Fine interior detailing for garment seams, lace edges, and hardware.
+High-contrast chromatic linework.
+
+[RENDERING]
+Contour-defined forms, cel shading.
+Simplified flat tonal masses, visible brushstrokes.
+Unified planar hair masses with low-frequency subdivision.
+Large connected hair shapes, strand detail suppressed.
+Illegible pseudo-glyph stroke-scribbles where text is depicted.
+
+[LIGHTING]
+Diffused lighting, localized specular highlights, restrained halation.
+Expanded tonal range, hard-edged cast shadows, deep contact shadows.
+
+[COLOR]
+Subtle warm ochre-ecru accents, desaturated analogous harmony.
+
+[ANATOMICAL RENDERING]
+Soft-cornered angular knuckle rendering.
+Oversized round anime eyes.
+Bold upper eyelid contours, interrupted lower eyelid contours.
+Dense fine upper lashes, lower lash cluster below iris.
+Reddish orbital flush, tiny arched line mouth.
+Round flat peach nose blush, dot nostril.
+Flat skin rendering, wide soft blush with fine hatch lines.
+
+[IRIS RENDERING]
+Large round irises.
+Sketchy dark limbal ring, large round pupil.
+High-contrast asymmetric flat tonal patches.
+Pinpoint top catchlight, tiny pointed glint at iris base.
+
+[NEGATIVE]
+Photorealism, 3D rendering.
+Logos, watermarks, extraneous text, unrelated symbols, legible text, legible numerals.
+Unnecessary props, excessive ornamentation, decorative clutter.
+Almond-shaped eyes, extended eyeliner, pointed eye corners.
+Visual noise, jagged outlines.
+Malformed anatomy.
+Strand-by-strand hair rendering, excessive lock subdivision, filamented hair breakup.
+
+[END STYLE]
+
+[CONTENT]
+
+{subject}
+
+[END CONTENT]
+```

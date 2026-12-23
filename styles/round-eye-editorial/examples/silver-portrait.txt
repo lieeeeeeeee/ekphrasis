@@ -1,0 +1,49 @@
+Futuristic fashion editorial portrait.
+
+[LINEWORK APPLICATION]
+Localized stepped graphic lines at garment seams and hardware edges.
+Muted rose-umber skin lines, slate-blue hair lines, cool gray garment lines.
+
+[LIGHTING]
+High-key white backlighting, concentrated crown and shoulder highlights.
+
+[COLOR]
+Dominant achromatic silver-white palette, icy blue-gray, pale lavender, porcelain pink.
+Localized charcoal accents in the pupils.
+Subordinate warm ecru accents.
+
+[ANATOMY]
+Petite slender build, compact oval face, tapered V-shaped chin.
+Pale pink-toned skin, large round eyes, small nose, diminutive mouth.
+
+[CHARACTER]
+Young adult woman with delicate doll-like facial features.
+Long silver-white hair, voluminous side-swept crown, feathered blunt bangs.
+Face-framing curled sidelocks, sweeping ribbon-like lengths, arched flyaways.
+Single concentrated crown specular flare.
+Silver-blue irises (#8D9BAB), rendered according to IRIS RENDERING; both eyes open.
+
+[FASHION]
+White sleeveless lace-trim mock-neck knit top.
+White zip-front corset bodice, structured panel seams.
+White strap harness, silver O-rings, buckles and central pendant hardware.
+Detached ribbed arm warmers, silver drop earrings.
+
+[ACTING]
+Direct frontal gaze, subtly tilted head, oblique shoulder axis.
+Neutral expression, relaxed closed lips.
+Arms cropped outside the frame.
+
+[COMPOSITION]
+Eye-level frontal bust close-up, centered facial focal point.
+Dominant head silhouette, cropped upper torso.
+Near-symmetrical facial alignment, asymmetrical centrifugal hair flow.
+Overlapping hair, harness and background typography.
+Hair extending beyond lateral frame boundaries.
+Vertical 7:9, borderless.
+
+[BACKGROUND]
+High-key silver-white editorial graphic field.
+Oversized serif pseudo-glyph masthead behind the head.
+Faint modular grid, barcode-like parallel strokes.
+Sparse geometric hardware motifs, ribbon outlines and four-point stars.
