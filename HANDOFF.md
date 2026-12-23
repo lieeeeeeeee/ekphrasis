@@ -6,14 +6,14 @@
 
 ## 現在地
 
-改善の3周目 (`runs/2026-12-23-backlit-cel-5/`) を生成・判定中。
+改善の4周目 (`runs/2026-12-23-backlit-cel-6/`) を生成・判定中。
 
-- ベースの STYLE: `runs/2026-12-23-backlit-cel-5/variants/base.txt` (2周目の `rim`・`gloss`・`pen` を採用)
+- ベースの STYLE: `runs/2026-12-23-backlit-cel-6/variants/base.txt` (3周目の `skin`・`strand` を採用)
 - 固定する CONTENT: `private/subjects/v8-content.txt`
 
 ## 次にやること
 
-1. 3周目の結果を `record.md` に書き、良かった直しだけをベースに取り込む。
+1. 4周目の結果を `record.md` に書き、良かった直しだけをベースに取り込む。
 2. 残る差から次の案を作り、`runs/<日付>-backlit-cel-<回>/` で回す。
 
 2周続けて良くならなければ、STYLE を英語に組み替えるなど書き方ごと変える。目標と並べて見劣りしなくなるか、改善の10周目が終わったら、`docs/loop.md` の「終了」へ進む。
