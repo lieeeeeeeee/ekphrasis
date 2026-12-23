@@ -66,3 +66,9 @@ Malformed anatomy.
 
 [END CONTENT]
 ```
+
+## 作例
+
+| ベランダ | 玄関 |
+| --- | --- |
+| ![ベランダで鉢植えに水をやる女性](examples/balcony.webp) | ![玄関で靴を履く女性](examples/entrance.webp) |
