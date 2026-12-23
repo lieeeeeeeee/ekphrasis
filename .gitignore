@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+
+# 目標画像と、目標と同じ題材の出力は公開しない (ADR-004)
+private/
+
+# 画像は許可した場所だけを公開する
+*.png
+*.jpg
+*.jpeg
+*.webp
+!styles/*/examples/*.webp
