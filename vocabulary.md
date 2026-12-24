@@ -105,7 +105,9 @@
 | `coral blush laid on like airbrushed powder` | 赤みが広く濃くなる | 頬の斜線は薄くなるが消えない | 候補 | `runs/2026-12-24-backlit-cel-21` |
 | `cheeks are flat and lean: ... one clean, nearly straight line ... narrowing steadily into a V and ending in a small, fine, softly pointed chin` | 頬のふくらみが消え、顔が細くなる | 顎先がV字に尖りすぎる。題材の文から逆の輪郭の指定を消し、画角を引いた場合 | 候補 | `runs/2026-12-24-backlit-cel-24` |
 | `Low on the face the jaw turns in one smooth wide curve` / `The chin tip is round and blunt, like the end of an egg` | V字の顎が広がる。頬のまっすぐな線は残る | 先端の角は消えきらない | 候補 | `runs/2026-12-24-backlit-cel-25` |
-| 両目の目尻から目尻までの幅を、画面の横幅に対する割合で書く | 顔の大きさが指定に近づく | 題材の文に書いた場合 | 候補 | `runs/2026-12-24-backlit-cel-25` |
+| 両目の目尻から目尻までの幅を、画面の横幅に対する割合で書く | 効かない。`4分の1` で3割前後になり、`5分の1` に下げても変わらない | 題材の文に書いた場合 | 候補 | `runs/2026-12-24-backlit-cel-25`、`runs/2026-12-24-backlit-cel-29` |
+| `Hot coral blush fills each cheek from the lower lid down` | 赤みが目の下から広く濃く入る | 頬の斜線は残る | 候補 | `runs/2026-12-24-backlit-cel-29` |
+| `Eyes heavy-lidded but soft, the lower lid a gentle round curve` と `Large irises, cut by the upper lid, touching the lower lid` | 細長く鋭い目が柔らかくなる | 目が縦に開きすぎる | 候補 | `runs/2026-12-24-backlit-cel-29` |
 
 ## 未検証の問い
 
