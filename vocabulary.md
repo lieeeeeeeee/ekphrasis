@@ -140,6 +140,10 @@
 | 口を表情で分けず、`Teeth, when they show, are one plain white shape, undivided` と線の描き方だけを書く | 笑み・閉じた口・小さく開いた口のどれも崩れず、歯の区切り線が消える | なし | 候補 | `runs/2026-12-24-backlit-cel-41` |
 | `dark wine red` のまつ毛 | 目尻に赤いアイラインが付く | `short ragged black clumps at the outer corner only` で消える | 候補 | `runs/2026-12-24-backlit-cel-40`、`runs/2026-12-24-backlit-cel-43`、`runs/2026-12-24-backlit-cel-44` |
 | `Iris, lower half: soft round blobs of glowing light, pooled` | 瞳の下半分が明るくなる | なめらかな移りになり、光の塊は出ない | 候補 | `runs/2026-12-24-backlit-cel-44` |
+| `The lower face is a wide shallow bowl, broad at the ears` | 顔が短く横に広くなり、別のキャラで太って見える | 髪が頬を隠さない髪型で目立つ | 確認済み | `runs/2026-12-24-backlit-cel-44` |
+| `slim and slightly long` と `narrows steadily from the eyes to the chin` | 顔が細くなる | 長くなりすぎ、顎がV字に尖る | 確認済み | `runs/2026-12-24-backlit-cel-45` |
+| `Below the mouth, the jaw turns in one smooth, soft curve` と `like the narrow end of an egg` | 細さを保ったまま、顎の尖りが取れる | 短髪の題材では顔が長めに残る | 確認済み | `runs/2026-12-24-backlit-cel-46` |
+| `Body, slim and fine-boned for any gender` の節 (細い首、狭いなで肩、細い腕) | 厚い服や長袖でも、首・肩・腕が細く見える | なし | 確認済み | `runs/2026-12-24-backlit-cel-45`、`runs/2026-12-24-backlit-cel-46` |
 
 ## 未検証の問い
 
