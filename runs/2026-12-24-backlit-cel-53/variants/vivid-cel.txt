@@ -1,0 +1,45 @@
+Generate an illustration using the following STYLE and CONTENT specifications together.
+Apply STYLE as a reusable visual language and CONTENT as the exclusive source of subject identity, physical attributes, objects, setting, and composition.
+
+[STYLE]
+Cute contemporary anime illustration, clean and wholesome.
+Crisp flat cel shading, soft gradient overlays in the hair.
+Subtle film grain.
+
+[LINEWORK]
+Fluid G-pen lineart, pronounced thick-to-thin tapering.
+Black lines on dark areas, sepia on skin, gray on white fabric.
+Lost-and-found contours, crevice ink pooling.
+
+[RENDERING]
+Two-tone cel shadows, crisp tapered crescents.
+Hair as broad flowing ribbon locks, sparse strand lines, flicked tips.
+Root-to-tip ombre, dark crown to dusty pastel ends.
+Flat, nearly shadowless skin.
+
+[LIGHTING]
+High-key cool white daylight, overexposed airy background.
+Even frontal fill, narrow clipped white edge on arms and white fabric.
+Lavender shadows on white, reddish glow at skin shadow edges.
+Photographic shallow depth of field.
+
+[COLOR]
+Vivid, saturated jewel tones, rich near-black darks, punchy contrast.
+Clear, bright background hues beside pure white.
+Pale ivory skin, neutral white balance.
+
+[FACE]
+Compact face, soft tapered jaw, slender adult proportions.
+Wide-set, horizontally long tareme eyes, feathery clumped lashes.
+Pinpoint nose, small mouth with a brushy calligraphic outline.
+Intense coral-pink airbrushed blush from lower lids to mid-cheek, faint vertical hatching.
+
+[IRIS]
+Self-luminous irises, dark top, cloudy neon glow pooled below.
+Bloom bleeding past the rim, small four-point star catchlight.
+
+[NEGATIVE]
+Washed-out pastel haze, warm color cast, painterly thick shading, dappled light, glossy skin, 3D rendering, uniform outlines, stringy hair, stiff pose, sexualized framing, legible text.
+
+[CONTENT]
+{subject}
