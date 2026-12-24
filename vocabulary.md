@@ -48,6 +48,7 @@
 | `Hair is built from a few big ribbon locks, wide and flat` と `Locks fan apart, with large gaps of background between them` | 髪が大きな束に分かれ、間に背景が抜ける | 束が一枚のリボンのように単純になり、毛流れの線が消える | 候補 | `runs/2026-12-24-backlit-cel-27` |
 | `Every lock has a crisp dark outline, even the palest ones` | 淡い毛先にも輪郭線が残る | 線の太さは均一 | 候補 | `runs/2026-12-24-backlit-cel-27` |
 | `Each mass splits into many locks, some wide, some thread-thin`、`Fine strand lines run along each lock, in uneven clusters`、`Ink pools into thick black wedges where locks split` | 髪の密度と黒が目標の水準まで戻る | 束の間の抜けは減る | 候補 | `runs/2026-12-24-backlit-cel-28` |
+| `Bangs, cut like thick paper, not like a comb`、`Only five or six broad slabs, each as wide as an eye`、`a stepped hemline` | 前髪が太い束に分かれ、先が不揃いになる | `hangs lowest, between the eyes` を足すと、中央の束が鼻の近くまで伸びる | 候補 | `runs/2026-12-24-backlit-cel-33` |
 
 ## 塗り・質感
 
@@ -114,6 +115,7 @@
 | `Eyes small for an anime face, relaxed and warm` と `a low, soft leaf shape, drooping at the outer end` | 目が小さく柔らかくなり、挑発的な鋭さが消える。鼻と口の高さも目標に並んだ | なし | 候補 | `runs/2026-12-24-backlit-cel-32` |
 | `sketched with a few loose pen strokes, no eyeliner wing` と `four loose single hairs, spread apart like a fan` | まつ毛が1本ずつ離れ、前髪にかかる | 目尻の毛は赤く長くなりやすい | 候補 | `runs/2026-12-24-backlit-cel-32` |
 | `a dark murky ground with no smooth gradient` と `Bright wavy ripples break across it, like light in a pool` | 虹彩の光が割れ、暗い地が残る | 瞳孔がはっきり描かれる | 候補 | `runs/2026-12-24-backlit-cel-32` |
+| `No pupil is drawn; the dark ground simply runs through` | 瞳孔が消える | なし | 候補 | `runs/2026-12-24-backlit-cel-33` |
 
 ## 未検証の問い
 
