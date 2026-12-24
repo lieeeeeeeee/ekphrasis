@@ -78,6 +78,7 @@
 | 影は、青紫に寄せた澄んだ色で置く | 白い布と髪の影が青紫になる。肌の影は変わらない | 題材に色の指定がないと、髪と瞳まで紫に寄る | 確認済み | `runs/2026-12-23-backlit-cel-9`、`runs/2026-12-23-backlit-cel-12` |
 | 明るい面を広く淡く残し、濃い影は細い筋に絞る | 2枚に1枚しか出ない | なし | 候補 | `runs/2026-12-23-backlit-cel-11` |
 | 画面全体が明るく澄む | 安定した変化が出ない | なし | 候補 | `runs/2026-12-23-backlit-cel-9` |
+| 肌を `flat cream` と書き、題材で `#FFEEE6` を指定する | 指定した色にならず、`#FEE4E3`〜`#FEE7E5` の桃色で顔から腕までそろう | 影の桃色 `#FFDEDC` と珊瑚色の頬も一緒に指定した場合 | 候補 | `runs/2026-12-24-backlit-cel-32`、`runs/2026-12-24-backlit-cel-34` |
 | `Hair never keeps one hue; it travels a third of the color wheel` と、頭頂部を青へ・毛先を赤へ寄せる指定 | 髪が青紫から赤紫へ移る | 題材の髪色も同じ幅に広げた場合。暗い所は青へ行きすぎる | 候補 | `runs/2026-12-24-backlit-cel-34` |
 | `The background color is saturated and mid-dark, never pastel` | 背景の色が濃くなる | 題材の背景色も濃くすると、画面全体が暗くなり逆光の明るさが消える | 候補 | `runs/2026-12-24-backlit-cel-34` |
 | `burns out to pure white across a third of the form` | 腕の白飛びが、面の3分の1ほどに広がる | なし | 候補 | `runs/2026-12-24-backlit-cel-17` |
