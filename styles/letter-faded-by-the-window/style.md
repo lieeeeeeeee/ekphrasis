@@ -1,4 +1,4 @@
-# bleached-webtoon
+# 窓辺で色あせた手紙
 
 - 状態: 完成
 

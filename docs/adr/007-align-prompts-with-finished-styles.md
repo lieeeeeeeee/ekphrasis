@@ -52,4 +52,4 @@ ADR-001 は、線・光・色の傾向を絵柄の文に、髪色・衣装・構
 
 - [構成をそろえた周の記録](../../runs/2026-12-24-backlit-cel-57/record.md)
 - [抽出ループの手順](../loop.md)
-- [完成済みの絵柄](../../styles/round-eye-editorial/style.md)
+- [完成済みの絵柄](../../styles/picture-book-from-the-attic/style.md)
