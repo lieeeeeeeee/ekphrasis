@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """絵柄の文面と題材を結合し、Codex の画像生成へ渡す。
 
-usage: tools/generate.py runs/<id> --subject subjects/cafe.txt [--variants a] [-n 1]
+usage: tools/generate.py runs/<id> --subject subjects/<題材>.txt [--variants a] [-n 1]
 
 runs/<id>/variants/<案>.txt を読み、画像を private/runs/<id>/<題材>/<案>-<番号>.png に置く。
 案に {subject} があればその位置へ題材を入れ、なければ題材の後ろに絵柄を続ける。
