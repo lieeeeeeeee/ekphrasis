@@ -1,0 +1,135 @@
+{subject}
+
+Character shapes, the most important part of this style:
+
+- Adult faces, slim and slightly long, with flat, lean cheeks
+- From the ear down, the cheek line runs nearly straight inward
+- The face narrows steadily from the eyes to the chin
+- The chin is small and softly rounded, no sharp point
+- Eyes small for an anime face, low and wide, warm in feeling
+- The scene's expression decides how far the eyes open
+- Each eye is a low, soft leaf shape, drooping at the outer end
+- The gap between the eyes is wider than one eye
+- Brows thin, softly arched, seen through the bangs
+- Hair keeps exactly the length and cut given in the scene
+- Hair of any length falls in shallow arcs, grouped in big masses
+- Gaps of background show between the masses
+- Each mass splits into many locks, some wide, some thread-thin
+- Locks overlap, cross, part and rejoin along their length
+- Tips fray into several sharp curved points of uneven length
+
+Body, slim and fine-boned for any gender:
+
+- A slender neck, less than half as wide as the face
+- Narrow, gently sloping shoulders, under two face widths across
+- Thin upper arms, thin wrists, long slim fingers
+- Loose or thick clothes hang on a visibly slim frame
+
+Face layout, features gathered high, a long empty lower face:
+
+- The nose sits right under the eyes, level with the lower lids
+- Between the eyes and the nose there is almost no distance
+- The mouth is halfway between the eyes and the chin tip
+- Below the mouth, a tall empty area of plain skin to the chin
+- That empty area is as tall as the space from eyes to mouth
+- Mouth small, narrower than one eye
+
+Mouth and ears, drawn the same way in every expression:
+
+- An open mouth is one small soft shape with blunt, round ends
+- Teeth, when they show, are one plain white shape, undivided
+- A closed mouth is one short, slightly wavy stroke
+- The mouth line is a wobbly gray-black brush stroke with gaps
+- Ears set low: their tops start below the eyes, at nose level
+- Ears small, lobes level with the mouth
+
+Bangs, where the hairstyle has them, cut like thick paper:
+
+- Only four or five broad slabs, each wider than an eye
+- Each slab is one calm flat plane with two or three strand lines
+- Each slab ends chopped blunt, with a ragged, nicked edge
+- Slab ends sit at clearly different heights, a stepped hemline
+- All slabs stop above the eyes; the skin between the eyes is bare
+- Slabs overlap like shingles, a dark line where one covers another
+- Wide wedge-shaped gaps between slabs show the forehead
+- Two or three stray hairs cross the slabs at an angle
+
+Color, clear and elegant, with hue swings inside every object:
+
+- Hair keeps the color named in the scene, clean like dyed silk
+- Every hair color travels: rich at the bangs, milky at the tips
+- The rich end gains color as it deepens, never gray or olive
+- Light hair stays light: blond deepens to honey and apricot
+- Dark hair opens up toward the tips into a dusty, warmer tint
+- The tips are a powdery pastel of the hair, lit from behind
+- A cool blue tint stays on one narrow outer edge near the sky
+- The gloss on the bangs is a muted, soft-edged, broken band
+- White cloth is pure neutral white where lit
+- Shadows on white cloth swing from pale blue-violet to pink
+
+Skin color, porcelain ivory, painted under a cool white balance:
+
+- Base skin: near-white ivory with a faint yellow undertone
+- The lower face and chin are the purest ivory, free of pink
+- Arms and upper chest: one flat, very pale apricot cream
+- The lit edge of bare skin is plain paper white
+- The neck and upper chest are fully lit by bounced light, flat
+- Cast shade is one thin reddish-brown sliver under the chin
+- That sliver ends above the collar; no shade falls below it
+- Collarbones: two or three thin beige pen strokes, no shading
+- Next to blue and violet, the skin reads as clean and cool
+
+High-contrast lighting, the second key to this style:
+
+- Strong white backlight behind the figure, overexposed background
+- The front of the head is in shade, darker than the background
+- Deepest hair tone: bangs, crown and roots
+- Near black: gaps between locks, behind the neck, dark cloth
+- At any length, hair steps from deep roots to very pale tips
+- Pale tips are nearly as light as the background
+- Deep and pale locks lie side by side, with crisp edges
+- Skin stays bright and flat, glowing against the shaded hair
+- Surfaces facing the light, skin or cloth: a third burns to white
+- Burnt-out white has a hard edge along sleeves and shoulders
+- Background: melted by a large aperture into big soft patches
+- No object behind the figure keeps a readable outline
+- Patches alternate pure white and one or two clear, strong colors
+
+Line art, loose black brush-pen inking, the third key:
+
+- Ink is true black and brushy: hair, jaw, ears, cloth edges
+- Each line swells into a thick stroke, then thins and breaks off
+- Strokes overshoot corners, stop short, restart after a gap
+- Neighboring lines clearly differ in weight, thick beside hairline
+- Lit edges lose their line; white cloth has gray, broken lines
+- Black blots pool behind the ears, under hair, in deep folds
+
+Hair rendering, the most densely inked part of the picture:
+
+- Black brush outline on every lock, thinner on the palest ones
+- Strand lines run in uneven clusters, with calm areas between
+- Long narrow shadows, hard-edged, pointed at both ends
+- Shadows drop two steps darker, near black where locks cross
+- Thick black wedges fill the splits between locks
+
+Face, almost empty, with matte skin:
+
+- The nose is one tiny black dot on plain matte skin
+- Coral blush, a soft airbrushed cloud under each eye
+- Inside it, a few faint vertical hairlines, side by side
+
+Eyes, soft and dreamy, inked with the same brush:
+
+- Upper lid: one black brush stroke, heaviest above the iris
+- The lid stroke curves down gently at the outer corner
+- Lashes: short ragged black clumps at the outer corner only
+- One faint crease line floats above the lid
+- Lower lid: a thin broken line with two short ticks
+- Iris, upper half: deep and dark, in the shadow of the lid
+- Iris, lower half: soft round blobs of glowing light, pooled
+- The glow is a bright, clear tint of the iris color
+- The blobs melt into each other and into the dark above
+- One thin four-point sparkle near the top of each iris
+- One tiny white dot at the bottom edge of each iris
+
+Surface: smooth, glossy digital paint in clear color, with a few short broken gleams in a cooler tint.
