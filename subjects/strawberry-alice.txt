@@ -1,0 +1,45 @@
+Storybook character illustration, strawberry-themed Wonderland.
+
+[LINEWORK APPLICATION]
+Fine interior detailing for lace edges, strawberry seeds and leaf veins.
+Sepia skin lines, dark russet hair lines, cool gray lines on white fabric.
+
+[LIGHTING]
+Bright garden daylight from behind.
+
+[COLOR]
+Dominant strawberry red and milky white, honey blonde.
+Fresh leaf-green background accents.
+Deep burgundy ribbons and bodice as dark-mass anchors.
+Isolated emerald iris accents.
+
+[ANATOMY]
+Slim adult build, modest bust.
+Fair skin.
+
+[CHARACTER]
+Adult woman in her twenties.
+Chest-length strawberry-blonde hair, honey gold fading to soft strawberry pink ends.
+Thick eye-length bangs, one slim side braid.
+Emerald green irises, rendered according to IRIS RENDERING.
+
+[FASHION]
+Wonderland-style strawberry red dress, high white collar, short puffed sleeves.
+White pinafore apron with a scalloped lace hem and small strawberry embroidery.
+Deep burgundy corset bodice, laced front.
+Large burgundy ribbon headband with a strawberry blossom and green calyx leaves.
+Small gold pocket watch shaped like a strawberry, hanging from the bodice.
+
+[ACTING]
+Seated at a tea table, one hand holding a teacup, the other resting on the table.
+Slightly tilted head, curious sidelong gaze at the viewer.
+Small closed-mouth smile.
+
+[COMPOSITION]
+Eye-level framing from the waist up, whole head inside the frame.
+Figure left of center, hair drifting toward the right.
+Horizontal 16:9, borderless.
+
+[BACKGROUND]
+Tea party in a strawberry garden.
+Oversized strawberries, white blossoms, checkered tablecloth, stacked teacups, playing cards.
