@@ -108,6 +108,7 @@
 | 両目の目尻から目尻までの幅を、画面の横幅に対する割合で書く | 効かない。`4分の1` で3割前後になり、`5分の1` に下げても変わらない | 題材の文に書いた場合 | 候補 | `runs/2026-12-24-backlit-cel-25`、`runs/2026-12-24-backlit-cel-29` |
 | `Hot coral blush fills each cheek from the lower lid down` | 赤みが目の下から広く濃く入る | 頬の斜線は残る | 候補 | `runs/2026-12-24-backlit-cel-29` |
 | `Eyes heavy-lidded but soft, the lower lid a gentle round curve` と `Large irises, cut by the upper lid, touching the lower lid` | 細長く鋭い目が柔らかくなる | 目が縦に開きすぎる | 候補 | `runs/2026-12-24-backlit-cel-29` |
+| 顔の配置を部位どうしの位置関係で書く (`The nose sits right under the eyes, level with the lower lids`、`The mouth is halfway between the eyes and the chin tip`、`Ears set low: their tops start below the eyes, at nose level`) | 鼻・口が上がり、耳が下がって髪に半分隠れる | 鼻は指定ほど上がらない | 候補 | `runs/2026-12-24-backlit-cel-30` |
 
 ## 未検証の問い
 
