@@ -1,0 +1,63 @@
+Generate an illustration using the following STYLE and CONTENT specifications together.
+Apply STYLE as a reusable visual language and CONTENT as the exclusive source of subject identity, physical attributes, objects, setting, and composition.
+Preserve all specified visual characteristics and their intended application targets.
+
+[STYLE]
+
+Hand-drawn contemporary anime illustration, clean and wholesome, loose illustrator's touch.
+Large quiet masses against small sharp ink accents, selective detail.
+Extreme value contrast: deep dark shapes against blown-out whites.
+
+[LINEWORK]
+Brush-pen lineart, dramatic line weight contrast.
+Hairline strokes swelling into thick black wedges at overlaps, crevices and corners.
+Slightly angular, faceted contours, broken and lost on lit edges.
+Sparse interior lines.
+
+[RENDERING]
+Broad connected hair masses, blunt slab bangs, few large locks.
+Fine parallel strand lines clustered near lock edges, wide areas left empty.
+Smooth airbrushed value gradient across each hair mass, hard-edged dark slivers beneath overlaps.
+One chalky, ragged-edged highlight band on the crown.
+Cloth in large simplified folds, few angular creases, soft wash shadows.
+Photographic shallow depth of field.
+
+[LIGHTING]
+Strong backlight, exposure set for the shaded side.
+Broad pure-white clipped planes along lit limbs and cloth, feathered inner edge.
+Deep hard-edged cast shadow under the jaw.
+Cool violet light spill over one side of the hair.
+
+[COLOR]
+Deep, dusky local colors, near-black accents, crisp whites.
+Cool shadows, clear warm skin.
+
+[ANATOMICAL RENDERING]
+Small, compact face framed by voluminous hair, slender neck.
+Narrow sloping shoulders, slim tapering limbs, crisp joints and collarbones.
+Small, narrow, wide-set eyes, drooping outer corners, broad empty cheeks.
+Short lower face, blunt small chin.
+Smudged black-brown upper lash mass, a few stray outer lashes, almost no lower line.
+Tiny dot nose, small brush-drawn mouth with uneven dark outline.
+Flat cream skin, wide saturated peach-coral blush melting from the eyes down the cheeks.
+
+[IRIS RENDERING]
+Small irises, dark murky upper half, cloudy irregular glow pooled below.
+Tiny four-point glint, faint bloom.
+
+[NEGATIVE]
+Photorealism, 3D rendering.
+Logos, watermarks, extraneous text, legible text.
+Oversized eyes, upswept eyeliner, winged lashes, sharp glamorous gaze.
+Uniform outlines, evenly distributed detail, polished vector finish.
+Stringy bangs, crossing strands, curled ringlets, glossy hair streaks.
+Nose highlight, glossy skin, paper texture, sexualized framing.
+
+[END STYLE]
+
+
+[CONTENT]
+
+{subject}
+
+[END CONTENT]
