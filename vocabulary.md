@@ -82,6 +82,8 @@
 | `porcelain ivory, painted under a cool white balance` と、部位ごとの色の一覧 (`The lower face and chin are the purest ivory, free of pink`、`Arms and chest shift slightly to pale peach`) | 顔が象牙色、腕が淡い桃色に分かれる。一色の桃色が消える | 題材の肌も部位ごとに色を分けた場合。顔は `#FFF3E4` の指定で `#FEEDE3` になり、少し黄色い | 候補 | `runs/2026-12-24-backlit-cel-35` |
 | `The lit edge of each arm and shoulder is plain paper white` | 腕と肩の光側が、硬い境目のある純白の面になる | 題材で光側を `#FFFFFF` とした場合 | 候補 | `runs/2026-12-24-backlit-cel-35` |
 | `Shade under the jaw: one clear reddish-brown shape, hard-edged` | 顎の下に濃い影が付く | 珊瑚色の影が胸元まで広がる | 候補 | `runs/2026-12-24-backlit-cel-35` |
+| `one thin reddish-brown sliver under the chin`、`no shade falls below it`、`Collarbones: two or three thin beige pen strokes, no shading` | 首と胸元の影が消え、鎖骨が細い線だけになる | 顎の下の影もほぼ消える | 候補 | `runs/2026-12-24-backlit-cel-36` |
+| 肌に `peach-pink`、題材に「淡い桃色」と書く | 肌全体が桃色に戻り、黄みが消える | `#FFE6DF` を指定しても `#FDD7DA` になる | 候補 | `runs/2026-12-24-backlit-cel-36` |
 | `Hair never keeps one hue; it travels a third of the color wheel` と、頭頂部を青へ・毛先を赤へ寄せる指定 | 髪が青紫から赤紫へ移る | 題材の髪色も同じ幅に広げた場合。暗い所は青へ行きすぎる | 候補 | `runs/2026-12-24-backlit-cel-34` |
 | `The background color is saturated and mid-dark, never pastel` | 背景の色が濃くなる | 題材の背景色も濃くすると、画面全体が暗くなり逆光の明るさが消える | 候補 | `runs/2026-12-24-backlit-cel-34` |
 | `burns out to pure white across a third of the form` | 腕の白飛びが、面の3分の1ほどに広がる | なし | 候補 | `runs/2026-12-24-backlit-cel-17` |
