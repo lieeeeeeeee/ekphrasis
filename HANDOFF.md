@@ -7,6 +7,7 @@
 - STYLE の出発点: `runs/2026-12-25-backlit-cel-63/variants/inverted-egg.txt`
 - CONTENT: `private/subjects/v58-content.txt` に固定する。`docs/loop.md` の「STYLE と CONTENT の両方を書き換える」より、この指示を優先する。
 - 虹彩の比較: `private/runs/2026-12-25-backlit-cel-63/iris.jpg` (左から目標・63周目・62周目)
+- 63周目の絵柄は、目標とは別の完成品として `styles/stained-glass-after-rain/` に保存済み。目標に向けた書き換えは `runs/` で行い、保存済みの絵柄は変えない。
 
 ## 進め方 (ユーザーの指示)
 
@@ -44,9 +45,5 @@
 - 背景のぼけが弱い。
 - 細かい粒子が出ない (書くと紙のざらつきになる)。
 - 肌の色が違うキャラは、まだ試していない。
-
-## 63周目の絵柄の保存 (別件)
-
-ユーザーは、目標とは別に63周目の絵柄そのものを気に入っている。別のキャラでも絵柄は保たれた (`runs/2026-12-25-backlit-cel-63/record.md`)。ユーザーが作例を見て名前を決めたら、`inverted-egg.txt` を `styles/<名前>/` に保存する。
 
 `backlit-cel` が片付いたら、このファイルを消す。
