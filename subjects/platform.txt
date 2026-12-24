@@ -1,1 +1,36 @@
-横長16:9のイラストを1枚。20代後半の成人男性が、昼の駅のホームで、片手にギターケースの肩紐を持ち、驚いた顔で振り向いている。口は小さく開いている。胸から上。無造作な黒髪の短髪。瞳は灰色。白いTシャツの上に、からし色の長袖のジャケット。背景は線路と電車。文字は入れない。
+Slice-of-life illustration.
+
+[LINEWORK APPLICATION]
+Fine interior detailing for jacket seams and the guitar case strap.
+Sepia skin lines, black hair lines, umber jacket lines.
+
+[LIGHTING]
+Midday daylight on an open platform.
+
+[COLOR]
+Mustard yellow, plain white, cool railway grays.
+Black hair as a dark-mass anchor.
+
+[ANATOMY]
+Slim adult male build.
+Pale ivory skin.
+
+[CHARACTER]
+Adult man in his late twenties.
+Tousled short black hair.
+Gray irises, rendered according to IRIS RENDERING.
+
+[FASHION]
+White T-shirt, mustard long-sleeved jacket.
+Guitar case on a shoulder strap.
+
+[ACTING]
+Turning back in surprise, one hand on the strap.
+Eyes wide open, lips slightly parted.
+
+[COMPOSITION]
+Chest-up framing.
+Horizontal 16:9, borderless.
+
+[BACKGROUND]
+Station platform, railway tracks and a train.

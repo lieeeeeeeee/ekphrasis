@@ -1,1 +1,35 @@
-横長16:9のイラストを1枚。朝のパン屋で、20代の成人女性がカウンターから身を乗り出し、パンの入った紙袋を差し出して、口を開けて明るく笑っている。やや高い角度からの近い構図で、首を傾け、上半身が画面いっぱいに入る。明るい金髪のショートヘアが風で揺れる。瞳は緑。深緑のセーターに生成りのエプロン。背景は朝日の差す店の棚。文字は入れない。
+Slice-of-life illustration.
+
+[LINEWORK APPLICATION]
+Fine interior detailing for knit ribbing, apron seams and bread crusts.
+Sepia skin lines, dark honey hair lines, deep green sweater lines.
+
+[LIGHTING]
+Morning sunlight entering the shop.
+
+[COLOR]
+Deep green, natural ecru, golden bread browns.
+Isolated green iris accents.
+
+[ANATOMY]
+Slim adult build, narrow shoulders.
+Pale ivory skin.
+
+[CHARACTER]
+Adult woman in her twenties.
+Light blond short hair, tousled by a breeze.
+Green irises, rendered according to IRIS RENDERING.
+
+[FASHION]
+Deep green sweater, ecru apron.
+
+[ACTING]
+Leaning over the counter, holding out a paper bag of bread.
+Tilted head, bright open-mouthed smile at the viewer.
+
+[COMPOSITION]
+High-angle close framing, upper body filling the frame.
+Horizontal 16:9, borderless.
+
+[BACKGROUND]
+Bakery shelves in morning sun.

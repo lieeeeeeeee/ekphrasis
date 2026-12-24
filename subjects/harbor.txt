@@ -1,1 +1,19 @@
-横長16:9のイラストを1枚。坂の上から見下ろす昼の港町。手前に石段と木、奥に家並みと海。人物は描かない。文字は入れない。
+Landscape illustration, no people.
+
+[LINEWORK APPLICATION]
+Fine interior detailing for stone steps, roof tiles and foliage.
+Umber stone lines, deep green foliage lines.
+
+[LIGHTING]
+Midday sunlight.
+
+[COLOR]
+Sea blue, leaf green, warm roof tones.
+
+[COMPOSITION]
+High-angle view from the top of a slope.
+Horizontal 16:9, borderless.
+
+[BACKGROUND]
+Harbor town by the sea.
+Stone steps and trees in the foreground, rows of houses and the sea beyond.

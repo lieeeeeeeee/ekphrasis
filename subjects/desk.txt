@@ -1,1 +1,19 @@
-横長16:9のイラストを1枚。木の机の上に、ガラスの花瓶に挿した花、開いた本、布のハンカチ、金属の懐中時計が置いてある。人物は描かない。文字は入れない。
+Still-life illustration, no people.
+
+[LINEWORK APPLICATION]
+Fine interior detailing for petals, page edges and watch hardware.
+Umber wood lines, cool gray glass and cloth lines.
+
+[LIGHTING]
+Soft daylight across the tabletop.
+
+[COLOR]
+Natural wood brown, white, muted metal.
+
+[COMPOSITION]
+Tabletop framing, all objects inside the frame.
+Horizontal 16:9, borderless.
+
+[BACKGROUND]
+Wooden desk.
+Glass vase of flowers, open book, cloth handkerchief, metal pocket watch.
