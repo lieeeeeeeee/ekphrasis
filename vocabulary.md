@@ -53,6 +53,9 @@
 | `Hair keeps exactly the length and cut given in the scene` と `Hair of any length falls in shallow arcs` | 題材どおりの長さに収まり、弧の流れは残る | なし | 確認済み | `runs/2026-12-24-backlit-cel-41`、`runs/2026-12-24-backlit-cel-42` |
 | `Ink is true black and brushy`、`Each line swells into a thick stroke, then thins and breaks off`、`Black blots pool behind the ears, under hair, in deep folds` | 線に太い所と細い所が出て、ほぼ黒の面積が3題材とも2倍以上に増える | 目つきが鋭くなり、鼻のつやと頬の網目が出た。線を触れた物の色にする指定は消した場合 | 確認済み | `runs/2026-12-24-backlit-cel-43` |
 | 前髪の束の数を `Only five or six` から `A few` に弱める | 前髪が細い束に割れる | `Only four or five` と `chopped blunt, with a ragged, nicked edge` で広い束に戻る | 候補 | `runs/2026-12-24-backlit-cel-41`、`runs/2026-12-24-backlit-cel-43` |
+| `Each line swells into a thick stroke` を絵柄全体に書く | 顎・首・服の輪郭まで太くなる | 別のキャラで目立つ | 確認済み | `runs/2026-12-24-backlit-cel-43`、`runs/2026-12-24-backlit-cel-46` |
+| `Lines are thin everywhere` と `a dark shade of the hair color` の輪郭 | 線が細くなる | 影の奥の黒まで消え、画面が淡くなる | 確認済み | `runs/2026-12-24-backlit-cel-49` |
+| `Lines are thin but crisp and near black` と `Weight comes from black shadow shapes, not from thick outlines` | 線の細さを保ったまま、影の奥に黒が戻る | なし | 確認済み | `runs/2026-12-24-backlit-cel-50` |
 
 ## 塗り・質感
 
@@ -101,6 +104,8 @@
 | `Dark hair is a deep, dusky version` と `Very dark: bangs, crown` を、明るい髪色の題材に使う | 金髪がくすんだオリーブ色に沈む | 紫と黒の髪では問題が出ない | 候補 | `runs/2026-12-24-backlit-cel-40` |
 | `Every hair color travels: rich at the bangs, milky at the tips`、`never gray or olive`、`blond deepens to honey and apricot` | 金髪の濁りが消え、紫と黒の髪も崩れない | 筆の線と併用すると、金髪が橙に寄る | 確認済み | `runs/2026-12-24-backlit-cel-42`、`runs/2026-12-24-backlit-cel-43`、`runs/2026-12-24-backlit-cel-44` |
 | `No object behind the figure keeps a readable outline` と `melted by a large aperture into big soft patches` | 人物の背景が大きなぼけになり、画面が明るくなる | 人物のいない遠景では効かない | 確認済み | `runs/2026-12-24-backlit-cel-42`、`runs/2026-12-24-backlit-cel-44` |
+| `overexposed background` と `a third burns to white` | 背景が白く飛び、髪・頬・服に白い縁が付く | 目標より逆光が強く見える | 確認済み | `runs/2026-12-24-backlit-cel-46` |
+| `Soft, even light fills the whole figure from the front` と `No glowing rim or halo runs around the figure` | 白い縁と白飛びが消える | 背景の白が目標より減り、少しくすむ | 確認済み | `runs/2026-12-24-backlit-cel-48`、`runs/2026-12-24-backlit-cel-50` |
 
 ## 顔
 
@@ -144,6 +149,8 @@
 | `slim and slightly long` と `narrows steadily from the eyes to the chin` | 顔が細くなる | 長くなりすぎ、顎がV字に尖る | 確認済み | `runs/2026-12-24-backlit-cel-45` |
 | `Below the mouth, the jaw turns in one smooth, soft curve` と `like the narrow end of an egg` | 細さを保ったまま、顎の尖りが取れる | 短髪の題材では顔が長めに残る | 確認済み | `runs/2026-12-24-backlit-cel-46` |
 | `Body, slim and fine-boned for any gender` の節 (細い首、狭いなで肩、細い腕) | 厚い服や長袖でも、首・肩・腕が細く見える | なし | 確認済み | `runs/2026-12-24-backlit-cel-45`、`runs/2026-12-24-backlit-cel-46` |
+| `a tall empty area of plain skin` を口の下に書く | 頬と顎が縦に長くなる | なし | 確認済み | `runs/2026-12-24-backlit-cel-46` |
+| `The mouth sits close below the nose, high on the face` と `Mouth to chin is shorter than eyes to mouth` | 頬と顎が縦に短くなり、細さは保たれる | 短髪と男性の題材では、まだ長め | 確認済み | `runs/2026-12-24-backlit-cel-47`、`runs/2026-12-24-backlit-cel-50` |
 
 ## 未検証の問い
 

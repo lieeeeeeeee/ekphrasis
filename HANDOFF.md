@@ -1,13 +1,13 @@
 # 引き継ぎ: backlit-cel を、どのキャラでも保てる STYLE にする
 
-40〜44周目で、STYLE からキャラ固有の指定を外した。45〜46周目で、太って見えるというユーザーの指摘を受け、顔と体を細くした。次はユーザーの判定を受ける。手順は `docs/loop.md` に従う。
+40〜44周目で、STYLE からキャラ固有の指定を外した。45〜46周目で、太って見えるというユーザーの指摘を受け、顔と体を細くした。47〜50周目で、別のキャラの頬が縦に広い、逆光が強い、線が太いという指摘を直した。次はユーザーの判定を受ける。手順は `docs/loop.md` に従う。
 
 ## 今の候補
 
-- STYLE: `runs/2026-12-24-backlit-cel-46/variants/soft-egg.txt`
+- STYLE: `runs/2026-12-24-backlit-cel-50/variants/crisp-dark.txt`
 - 今のキャラの CONTENT: `private/subjects/v41-content.txt`
 - 別のキャラ: `subjects/bakery.txt` (金髪の短髪の女性)、`subjects/platform.txt` (黒髪の男性)、`subjects/cafe.txt`
-- 44〜46周目の比較: `private/runs/2026-12-24-backlit-cel-46/compare.jpg`
+- 46周目と50周目の比較: `private/runs/2026-12-24-backlit-cel-50/before-after.jpg`
 - 38〜44周目の比較: `private/runs/2026-12-24-backlit-cel-44/compare-all.jpg`
 
 合格なら、名前を決めて `styles/` に保存する。不合格なら、挙がった差を次の方針にする。
@@ -20,7 +20,8 @@
 - 目尻: 目標は短く荒れたまつ毛の塊。今のキャラの出力は、滑らかで長い線になる。
 - 頬: 今のキャラ以外で赤みが薄い。43周目までの `Hot coral blush fills each cheek` のほうが濃い。
 - 口: 今のキャラで横に広く、八重歯が三角になる。
-- 輪郭: `bakery` の顔が、目標の比率より長い。
+- 輪郭: `bakery` と `platform` の顎が、目標の比率より長い。
+- 背景の白: 逆光を弱めてから、目標より少ない。
 - 白い布: 題材に影の色の指定がないと、藤色に寄る。
 - 目の開き: 題材に書かないと半目になる。
 - 金髪: 指定より橙に寄る。
