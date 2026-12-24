@@ -86,6 +86,7 @@
 | 肌に `peach-pink`、題材に「淡い桃色」と書く | 肌全体が桃色に戻り、黄みが消える | `#FFE6DF` を指定しても `#FDD7DA` になる | 候補 | `runs/2026-12-24-backlit-cel-36` |
 | 肌に `apricot cream`、題材に「淡い杏色 `#FFE8DB`」と書く | 腕と胸元が黄みを保った淡い色 `#FEE4DB` になる。`porcelain ivory` の顔と並べても桃色に寄らない | `peach-pink` を消した場合 | 候補 | `runs/2026-12-24-backlit-cel-37` |
 | `Every color is clear and saturated, free of gray haze` と `Dark hair is a rich, warm version of its color, like red wine` | 髪の濁りが消える | 紫の髪が赤紫まで行き、鮮やかすぎる。題材の髪色にも赤紫を多く書いた場合 | 候補 | `runs/2026-12-24-backlit-cel-37` |
+| `Hair color is subdued and elegant, like dyed silk, never neon` と `Dark hair is a deep, dusky version of its base color` | 鮮やかすぎる髪が落ち着き、色相が指定した色に近づく | 題材の髪色も「紫が主役、赤みは毛先だけ」とした場合 | 候補 | `runs/2026-12-24-backlit-cel-38` |
 | `Hair never keeps one hue; it travels a third of the color wheel` と、頭頂部を青へ・毛先を赤へ寄せる指定 | 髪が青紫から赤紫へ移る | 題材の髪色も同じ幅に広げた場合。暗い所は青へ行きすぎる | 候補 | `runs/2026-12-24-backlit-cel-34` |
 | `The background color is saturated and mid-dark, never pastel` | 背景の色が濃くなる | 題材の背景色も濃くすると、画面全体が暗くなり逆光の明るさが消える | 候補 | `runs/2026-12-24-backlit-cel-34` |
 | `burns out to pure white across a third of the form` | 腕の白飛びが、面の3分の1ほどに広がる | なし | 候補 | `runs/2026-12-24-backlit-cel-17` |
