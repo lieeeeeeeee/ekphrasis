@@ -111,6 +111,9 @@
 | 顔の配置を部位どうしの位置関係で書く (`The nose sits right under the eyes, level with the lower lids`、`The mouth is halfway between the eyes and the chin tip`、`Ears set low: their tops start below the eyes, at nose level`) | 鼻・口が上がり、耳が下がって髪に半分隠れる | 鼻は指定ほど上がらない | 候補 | `runs/2026-12-24-backlit-cel-30` |
 | `The lower face is a wide shallow bowl` と `The jaw is one continuous U-shaped arc from ear to ear` | 顎が広い弧になり、先の角がほぼ消える | 顔が画面の中で大きくなることがある | 候補 | `runs/2026-12-24-backlit-cel-31` |
 | `A small slanted lozenge with all its corners rounded off` と `Both ends are blunt and round, never tapering to a point` | 笑った口の両端が丸くなり、縦に開く | 線の太さは均一。八重歯を輪郭の切り欠きにする指定は効かない | 候補 | `runs/2026-12-24-backlit-cel-31` |
+| `Eyes small for an anime face, relaxed and warm` と `a low, soft leaf shape, drooping at the outer end` | 目が小さく柔らかくなり、挑発的な鋭さが消える。鼻と口の高さも目標に並んだ | なし | 候補 | `runs/2026-12-24-backlit-cel-32` |
+| `sketched with a few loose pen strokes, no eyeliner wing` と `four loose single hairs, spread apart like a fan` | まつ毛が1本ずつ離れ、前髪にかかる | 目尻の毛は赤く長くなりやすい | 候補 | `runs/2026-12-24-backlit-cel-32` |
+| `a dark murky ground with no smooth gradient` と `Bright wavy ripples break across it, like light in a pool` | 虹彩の光が割れ、暗い地が残る | 瞳孔がはっきり描かれる | 候補 | `runs/2026-12-24-backlit-cel-32` |
 
 ## 未検証の問い
 
