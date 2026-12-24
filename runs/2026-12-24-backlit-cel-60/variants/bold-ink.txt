@@ -1,0 +1,65 @@
+Generate an illustration using the following STYLE and CONTENT specifications together.
+Apply STYLE as a reusable visual language and CONTENT as the exclusive source of subject identity, physical attributes, objects, setting, and composition.
+Preserve all specified visual characteristics and their intended application targets.
+
+[STYLE]
+
+Hand-drawn contemporary anime illustration, clean and wholesome, loose illustrator's touch.
+Large quiet masses against small sharp ink accents, selective detail.
+Luminous, jewel-clear digital color, deep dark shapes against blown-out whites.
+
+[LINEWORK]
+Bold expressive ink drawing, rough brush-pen strokes, visible hand pressure.
+Heavy blackish-brown contours on jaw, ears, limbs and cloth, abruptly thinning to hairlines.
+Solid black ink pooled in overlaps, hair partings, fold pits and behind the ears.
+Angular, faceted turns, overshooting stroke ends, gaps on lit edges.
+
+[RENDERING]
+Broad connected hair masses, blunt slab bangs, few large locks.
+Dense clusters of dark parallel strand strokes near partings and lock edges, wide areas left empty.
+Smooth airbrushed value gradient across each hair mass, long blade-shaped near-black shadows beneath overlaps.
+One chalky, ragged-edged highlight band on the crown.
+Cloth in large simplified folds, few angular creases, soft wash shadows.
+Photographic shallow depth of field.
+
+[LIGHTING]
+Bright airy backlight, strong bounce light filling the face and skin.
+Skin stays the palest, cleanest tone after white.
+Broad pure-white clipped planes along lit limbs and cloth, feathered inner edge.
+One small reddish-brown cast shadow tucked under the jaw.
+Cool periwinkle light spill over one side of the hair.
+
+[COLOR]
+Rich, vivid local colors, each dark hue glowing into a brighter, more saturated neighbor hue.
+Cool-leaning violet and blue undertones in the darks, inky black accents, crisp whites, lavender-pink shadows on white cloth.
+
+[ANATOMICAL RENDERING]
+Small, compact face framed by voluminous hair, slender neck.
+Narrow sloping shoulders, slim tapering limbs, slight flat torso, pen-stroke collarbones.
+Modest-sized, wide-set eyes, softly arched upper lids, gently drooping outer corners, broad empty cheeks.
+Short, wide lower face, soft round jaw, blunt small chin.
+Thick, messy black upper lash strokes with dark red undertones, uneven spiky outer clumps, short broken lower lash ticks.
+Tiny dot nose, small mouth in one thick, wobbly brush outline.
+Flat, shadowless pale cream skin, wide airbrushed peach-coral blush melting from the eyes down the cheeks.
+
+[IRIS RENDERING]
+Self-luminous irises, dark upper half, cloudy irregular neon pools glowing below.
+Tiny four-point glint on the upper rim, soft bloom bleeding past the lower rim.
+
+[NEGATIVE]
+Photorealism, 3D rendering.
+Logos, watermarks, extraneous text, legible text.
+Gray or muddy color, dim skin, beige cast, dull eyes.
+Pointed chin, V-shaped jaw, oversized eyes, upswept eyeliner, winged lashes, flat straight eyelids, sharp glamorous gaze.
+Thin uniform outlines, pale lineart, reddish color cast, evenly distributed detail, polished vector finish.
+Stringy bangs, crossing strands, curled ringlets, glossy hair streaks.
+Nose highlight, glossy skin, paper texture, chest emphasis, sexualized framing.
+
+[END STYLE]
+
+
+[CONTENT]
+
+{subject}
+
+[END CONTENT]
