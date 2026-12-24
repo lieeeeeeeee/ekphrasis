@@ -99,6 +99,7 @@
 | `irregular glowing blots ... running together` | 光が虹彩の下半分に集まる | 雲のように連なる | 候補 | `runs/2026-12-24-backlit-cel-17`、`runs/2026-12-24-backlit-cel-19` |
 | `dark red strokes in the black lashes` | まつ毛が束に分かれ、赤茶が混じる | 長く伸び、赤が目立つことがある | 確認済み | `runs/2026-12-24-backlit-cel-14`、`runs/2026-12-24-backlit-cel-23` |
 | `coral blush laid on like airbrushed powder` | 赤みが広く濃くなる | 頬の斜線は薄くなるが消えない | 候補 | `runs/2026-12-24-backlit-cel-21` |
+| `cheeks are flat and lean: ... one clean, nearly straight line ... narrowing steadily into a V and ending in a small, fine, softly pointed chin` | 頬のふくらみが消え、顔が細くなる | 顎先がV字に尖りすぎる。題材の文から逆の輪郭の指定を消し、画角を引いた場合 | 候補 | `runs/2026-12-24-backlit-cel-24` |
 
 ## 未検証の問い
 

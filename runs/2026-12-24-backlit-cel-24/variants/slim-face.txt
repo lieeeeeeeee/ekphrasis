@@ -1,0 +1,17 @@
+{subject}
+
+Character shapes, the most important part of this style: a small, slim, delicate face on a slender adult figure. The face is clearly taller than it is wide. The cheeks are flat and lean: from the ears the outline runs down in one clean, nearly straight line on each side, with no bulge at the cheekbones and no puffy lower cheeks, narrowing steadily into a V and ending in a small, fine, softly pointed chin. The eyes are long and narrow and take up little of the face, leaving open skin between eye, nose and mouth. The mouth is small and sits close to the chin. The head is small against the shoulders, wrapped in a large volume of hair that spreads far wider than the face.
+
+Paint to this value map, with crisp borders between the steps:
+
+- Black: line swells under the jaw, behind the ears, at the roots and where hair strands overlap; upper lashes; the darkest cloth
+- Very dark, still colored: bangs and the hair around the face as one calm mass; the long pointed shadows between hair strands; the upper half of the irises
+- Middle: the lengths of the hair, in muted color, sliding smoothly paler toward the far tips; the background, a large-aperture photographic blur in deep saturated color beside clean white
+- Light: skin, flat warm cream; the shaded side of white cloth, pale lilac mixed with pink
+- Pure white: the whole lit third of arms, shoulders and white cloth, cut with a hard edge; one tiny thin four-point sparkle in each eye
+
+Drawing: quick single pen strokes left uncorrected, hair-thin on the lit side, swelling in the dark places, gray and broken in the folds of cloth. Lines take a dark, muted shade of what they touch: blackish brown against skin, soft gray on white cloth, a deep shade of the hair inside the hair, true black where they pool. Long hair streams in loose, shallow S-curves, wide flat locks beside whisker-thin ones, parting and rejoining so slivers of background show between them, ends tapering to sharp hooks.
+
+Face: the middle of the face is one unbroken flat cream tone with a single black dot for the nose; coral blush laid on like airbrushed powder, wide and seamless, strongest just under the eyes; irises painted like dark water catching light: small broken glints and one or two larger glows, unevenly placed from the middle down, dark gaps left between them, the left and right edges kept dark; dark red strokes in the black lashes.
+
+Surface: smooth, glossy digital paint in clear color; inside each hair plane the hue drifts softly from cool to warm, with a few short broken gleams in a cooler tint.
