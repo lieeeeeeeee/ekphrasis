@@ -65,6 +65,7 @@
 | `Broad connected hair masses, blunt slab bangs, few large locks` | 前髪が広い面に戻る | 後ろ髪の細い束も減る | 候補 | `runs/2026-12-24-backlit-cel-58`、`runs/2026-12-24-backlit-cel-59` |
 | `Bold expressive ink drawing, rough brush-pen strokes` と `Solid black ink pooled in overlaps` | ほぼ黒の面積が3倍に増え、髪の奥に黒が入る | 肌の輪郭まで均一に濃くなり、白飛びが減る | 候補 | `runs/2026-12-24-backlit-cel-60` |
 | 線は細い下描き風とし、墨を `lashes, mouth, jaw corner, ears` に限る | 口が、太さの揺れる筆の輪郭になる | もやの出た周での結果。もやを消した62周目では弱まる | 候補 | `runs/2026-12-24-backlit-cel-61`、`runs/2026-12-24-backlit-cel-62` |
+| `Angular, faceted turns` を絵柄全体に書く | 輪郭が角ばる | 顎まで尖る。`in hair and cloth only` と限ると、顎が丸くなる | 候補 | `runs/2026-12-25-backlit-cel-63`、`runs/2026-12-25-backlit-cel-65` |
 
 ## 塗り・質感
 
@@ -125,6 +126,8 @@
 | `Bright airy backlight, strong bounce light filling the face and skin` と `Skin stays the palest, cleanest tone after white` | 腕の白飛びを残したまま、肌が明るく澄む | 墨を増やす指定と併用すると、白飛びが硬い板になる | 候補 | `runs/2026-12-24-backlit-cel-59`、`runs/2026-12-24-backlit-cel-60` |
 | `Cool periwinkle light spill over one side of the hair` | 髪の片側が青紫に移る | `tint` と書くと、境目のある別の色に見える | 候補 | `runs/2026-12-24-backlit-cel-59`、`runs/2026-12-24-backlit-cel-62` |
 | `Hair stays fully dark and crisp against the bright background` | 毛先まで輪郭と黒が残る | 画面全体が暗くなる | 候補 | `runs/2026-12-24-backlit-cel-62` |
+| `Cool daylight white balance, reds shifted toward blue-violet` と `dusty luminous mid-tones between inky darks and crisp whites` | 暗い頭から淡い毛先へなめらかに移り、黒と白が同時に残る | 頭の髪が茶に濁る。逆光の行も同時に変えた | 候補 | `runs/2026-12-25-backlit-cel-67` |
+| `Cool periwinkle ambient light melting gradually into the outer hair` | 髪の片側の、境目のある青紫の帯が消える | 青紫そのものも弱まる | 候補 | `runs/2026-12-25-backlit-cel-67` |
 
 ## 顔
 
@@ -174,6 +177,11 @@
 | `Small, compact face framed by voluminous hair, slender neck` と `Narrow sloping shoulders` | 顔が小さくなり、首と肩に骨格が出る | `Short lower face, blunt small chin` だけでは顎が尖る | 候補 | `runs/2026-12-24-backlit-cel-58` |
 | `Small, narrow, wide-set eyes, drooping outer corners` | 目が細くなり、目尻が垂れる | 上まぶたが平らになり、意地悪な目つきになる | 候補 | `runs/2026-12-24-backlit-cel-58`、`runs/2026-12-24-backlit-cel-59` |
 | `softly arched upper lids` と `Thick, messy black upper lash strokes with dark red undertones, uneven spiky outer clumps` | 目つきが和らぎ、まつ毛が荒い束に分かれる | 赤いまつ毛が外へ長く跳ねる | 候補 | `runs/2026-12-24-backlit-cel-60`、`runs/2026-12-24-backlit-cel-61` |
+| `Petite inverted-egg face` の1行だけで輪郭を書き、`Short, wide lower face`・`wide-set eyes`・`broad empty cheeks` を消す | 横に広い顔が一度で細くなる | 角ばった線の指定と併用すると、顎がV字に尖る | 候補 | `runs/2026-12-25-backlit-cel-63` |
+| 輪郭の1行に `round chin tip, nose and mouth gathered high beneath the eyes` を足す | 効かない | 顔がまた横に広がり、目が横に長くなる | 候補 | `runs/2026-12-25-backlit-cel-64` |
+| `Petite, soft egg-shaped face` と `Small, gentle tareme eyes` | 細さを保ったまま顎先が丸くなり、目つきが柔らかくなる | 鼻と口が低く、間延びする | 候補 | `runs/2026-12-25-backlit-cel-65` |
+| `with a short midface` | 鼻と口の高さは、目測の誤差を超えて動かない | なし | 候補 | `runs/2026-12-25-backlit-cel-66` |
+| `Nose reduced to one tiny dark dot` | 鼻の菱形のつやが消える | なし | 候補 | `runs/2026-12-25-backlit-cel-66`、`runs/2026-12-25-backlit-cel-67` |
 
 ## 未検証の問い
 
