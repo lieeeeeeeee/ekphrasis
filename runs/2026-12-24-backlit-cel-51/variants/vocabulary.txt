@@ -1,0 +1,43 @@
+Generate an illustration using the following STYLE and CONTENT specifications together.
+Apply STYLE as a reusable visual language and CONTENT as the exclusive source of subject identity, physical attributes, objects, setting, and composition.
+
+[STYLE]
+Contemporary Japanese character illustration, mobile game key visual.
+Soft cel shading, airbrushed gradient overlays, hand-painted finish.
+Subtle film grain.
+
+[LINEWORK]
+Fluid G-pen lineart, pronounced thick-to-thin tapering.
+Hue-matched colored lineart, sepia on skin, gray on white fabric.
+Lost-and-found contours, crevice ink pooling.
+
+[RENDERING]
+Two-tone cel shadows, crisp tapered crescents.
+Hair as broad flowing ribbon locks, sparse strand lines, flicked tips.
+Root-to-tip ombre, hue-shifting into a warm pastel.
+Loose painterly fabric folds.
+
+[LIGHTING]
+High-key daylight, hard-edged clipped highlights on skin and white fabric.
+Reddish subsurface scattering at shadow edges, lavender ambient shadows.
+Photographic shallow depth of field, creamy bokeh.
+
+[COLOR]
+Rich jewel-tone subject against a clean, airy, cool background.
+Porcelain skin with peach undertones.
+
+[FACE]
+Delicate compact face, soft tapered jaw, slender adult proportions.
+Wide-set, horizontally long tareme eyes, feathery clumped lashes.
+Dot nose, small mouth with a brushy calligraphic outline.
+Broad feverish coral blush, faint vertical hatching.
+
+[IRIS]
+Luminous gem-like irises, shadowed top, glowing caustics pooled below.
+Neon color bleed at the rim, four-point star catchlight.
+
+[NEGATIVE]
+3D rendering, photorealism, uniform outlines, plastic gloss, stringy hair, stiff pose, legible text.
+
+[CONTENT]
+{subject}

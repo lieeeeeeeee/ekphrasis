@@ -1,0 +1,44 @@
+Generate an illustration using the following STYLE and CONTENT specifications together.
+Apply STYLE as a reusable visual language and CONTENT as the exclusive source of subject identity, physical attributes, objects, setting, and composition.
+
+[STYLE]
+Cute contemporary anime illustration, clean and wholesome.
+Crisp flat cel shading, planar color, minimal gradients.
+Subtle film grain.
+
+[LINEWORK]
+Fluid G-pen lineart, pronounced thick-to-thin tapering.
+Near-black plum lines, gray on white fabric.
+Lost-and-found contours, crevice ink pooling.
+
+[RENDERING]
+Two-tone cel shadows, crisp tapered crescents.
+Hair as broad flowing ribbon locks, sparse strand lines, flicked tips.
+Root-to-tip ombre, dark crown to dusty pastel ends.
+Flat, nearly shadowless skin.
+
+[LIGHTING]
+High-key cool white daylight, overexposed airy background.
+Even frontal fill, narrow clipped white edge on arms and white fabric.
+Pale lavender shadows on white.
+Photographic shallow depth of field.
+
+[COLOR]
+Deep jewel-tone subject against a bleached, cool, clean background.
+Pale ivory skin, neutral white balance.
+
+[FACE]
+Compact face, soft tapered jaw, slender adult proportions.
+Wide-set, horizontally long tareme eyes, feathery clumped lashes.
+Pinpoint nose, small mouth with a brushy calligraphic outline.
+Wide airbrushed coral blush, faint vertical hatching.
+
+[IRIS]
+Luminous gem-like irises, shadowed top, glowing caustics pooled below.
+Neon color bleed at the rim, four-point star catchlight.
+
+[NEGATIVE]
+Warm color cast, painterly thick shading, dappled light, glossy skin, 3D rendering, uniform outlines, stringy hair, stiff pose, sexualized framing, legible text.
+
+[CONTENT]
+{subject}
