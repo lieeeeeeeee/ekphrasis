@@ -109,6 +109,8 @@
 | `Hot coral blush fills each cheek from the lower lid down` | 赤みが目の下から広く濃く入る | 頬の斜線は残る | 候補 | `runs/2026-12-24-backlit-cel-29` |
 | `Eyes heavy-lidded but soft, the lower lid a gentle round curve` と `Large irises, cut by the upper lid, touching the lower lid` | 細長く鋭い目が柔らかくなる | 目が縦に開きすぎる | 候補 | `runs/2026-12-24-backlit-cel-29` |
 | 顔の配置を部位どうしの位置関係で書く (`The nose sits right under the eyes, level with the lower lids`、`The mouth is halfway between the eyes and the chin tip`、`Ears set low: their tops start below the eyes, at nose level`) | 鼻・口が上がり、耳が下がって髪に半分隠れる | 鼻は指定ほど上がらない | 候補 | `runs/2026-12-24-backlit-cel-30` |
+| `The lower face is a wide shallow bowl` と `The jaw is one continuous U-shaped arc from ear to ear` | 顎が広い弧になり、先の角がほぼ消える | 顔が画面の中で大きくなることがある | 候補 | `runs/2026-12-24-backlit-cel-31` |
+| `A small slanted lozenge with all its corners rounded off` と `Both ends are blunt and round, never tapering to a point` | 笑った口の両端が丸くなり、縦に開く | 線の太さは均一。八重歯を輪郭の切り欠きにする指定は効かない | 候補 | `runs/2026-12-24-backlit-cel-31` |
 
 ## 未検証の問い
 
