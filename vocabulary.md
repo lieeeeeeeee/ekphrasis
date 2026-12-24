@@ -118,6 +118,7 @@
 | `cheeks are flat and lean: ... one clean, nearly straight line ... narrowing steadily into a V and ending in a small, fine, softly pointed chin` | 頬のふくらみが消え、顔が細くなる | 顎先がV字に尖りすぎる。題材の文から逆の輪郭の指定を消し、画角を引いた場合 | 候補 | `runs/2026-12-24-backlit-cel-24` |
 | `Low on the face the jaw turns in one smooth wide curve` / `The chin tip is round and blunt, like the end of an egg` | V字の顎が広がる。頬のまっすぐな線は残る | 先端の角は消えきらない | 候補 | `runs/2026-12-24-backlit-cel-25` |
 | 両目の目尻から目尻までの幅を、画面の横幅に対する割合で書く | 効かない。`4分の1` で3割前後になり、`5分の1` に下げても変わらない | 題材の文に書いた場合 | 候補 | `runs/2026-12-24-backlit-cel-25`、`runs/2026-12-24-backlit-cel-29` |
+| 題材の構図に「カメラから2歩離れた中景」と、顔の左右に見える髪と背景を書く。絵柄に `The head is small for an anime figure` と `The face alone is much narrower than the shoulders` を足す | 顔が画面の中で大きく縮む。目尻から目尻までが約26%から約17%になる | 目標より小さくなりすぎる。顎の先が尖る。どちらの文が効いたかは分けていない | 候補 | `runs/2026-12-24-backlit-cel-39` |
 | `Hot coral blush fills each cheek from the lower lid down` | 赤みが目の下から広く濃く入る | 頬の斜線は残る | 候補 | `runs/2026-12-24-backlit-cel-29` |
 | `Eyes heavy-lidded but soft, the lower lid a gentle round curve` と `Large irises, cut by the upper lid, touching the lower lid` | 細長く鋭い目が柔らかくなる | 目が縦に開きすぎる | 候補 | `runs/2026-12-24-backlit-cel-29` |
 | 顔の配置を部位どうしの位置関係で書く (`The nose sits right under the eyes, level with the lower lids`、`The mouth is halfway between the eyes and the chin tip`、`Ears set low: their tops start below the eyes, at nose level`) | 鼻・口が上がり、耳が下がって髪に半分隠れる | 鼻は指定ほど上がらない | 候補 | `runs/2026-12-24-backlit-cel-30` |
