@@ -4,7 +4,7 @@
 
 ## 次にやること
 
-出発点は `runs/2026-12-24-backlit-cel-24/variants/slim-face.txt` と `private/subjects/v24-content.txt`。
+25周目から、確認を待たずに続けて回す (周回数は `docs/loop.md` の既定)。出発点は `runs/2026-12-24-backlit-cel-24/variants/slim-face.txt` と `private/subjects/v24-content.txt`。
 
 | 順 | 方針 | 目標との差 |
 | --- | --- | --- |
