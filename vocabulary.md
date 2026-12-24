@@ -100,6 +100,8 @@
 | `dark red strokes in the black lashes` | まつ毛が束に分かれ、赤茶が混じる | 長く伸び、赤が目立つことがある | 確認済み | `runs/2026-12-24-backlit-cel-14`、`runs/2026-12-24-backlit-cel-23` |
 | `coral blush laid on like airbrushed powder` | 赤みが広く濃くなる | 頬の斜線は薄くなるが消えない | 候補 | `runs/2026-12-24-backlit-cel-21` |
 | `cheeks are flat and lean: ... one clean, nearly straight line ... narrowing steadily into a V and ending in a small, fine, softly pointed chin` | 頬のふくらみが消え、顔が細くなる | 顎先がV字に尖りすぎる。題材の文から逆の輪郭の指定を消し、画角を引いた場合 | 候補 | `runs/2026-12-24-backlit-cel-24` |
+| `Low on the face the jaw turns in one smooth wide curve` / `The chin tip is round and blunt, like the end of an egg` | V字の顎が広がる。頬のまっすぐな線は残る | 先端の角は消えきらない | 候補 | `runs/2026-12-24-backlit-cel-25` |
+| 両目の目尻から目尻までの幅を、画面の横幅に対する割合で書く | 顔の大きさが指定に近づく | 題材の文に書いた場合 | 候補 | `runs/2026-12-24-backlit-cel-25` |
 
 ## 未検証の問い
 
