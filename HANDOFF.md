@@ -2,10 +2,11 @@
 
 ## 次のセッションの進め方 (ユーザーの指示)
 
-- CONTENT は `private/subjects/v57-content.txt` に固定する。`docs/loop.md` の「STYLE と CONTENT の両方を書き換える」より、この指示を優先する。
+- CONTENT は `private/subjects/v58-content.txt` に固定する。`docs/loop.md` の「STYLE と CONTENT の両方を書き換える」より、この指示を優先する。
 - STYLE は、どれだけ大きく変えてもよい。今の文を守らず、大胆に変えて、少しでも目標の絵柄に近づける。見出しの構成 (ADR-007) は保つ。
 - 絵柄だけを見て比べる。顔の大きさと骨格は、画面内の位置ではなく、頭・目・肩・首の比率と形の描き方で見る。
-- CONTENT の `[LIGHTING]` にも `even frontal fill on the face` がある。STYLE を大きく変えても顔の陰影が動かなければ、CONTENT の固定を外すかユーザーに確認する。
+- `v58-content.txt` は、57周目の CONTENT から絵柄の指定を除いたもの (まだ生成していない)。除いたのは、顔への均一な光、腕・肩・フリルの白飛び、狭い肩と細い腕、背景のぼかし。必要な描き方は STYLE に書く。
+- 57周目の STYLE には、題材の指定が混ざっている。`Tonal ombre ... deep crown to dusty pale ends` は今のキャラの髪色、`long, shallow windswept arcs` の `long` は髪の長さに当たる。書き直すときに除く。
 
 次は、下の指摘を `docs/loop.md` の順に直す。
 
@@ -24,7 +25,7 @@
 ## backlit-cel の現在地
 
 - STYLE: `runs/2026-12-24-backlit-cel-57/variants/restructured.txt`
-- CONTENT: `private/subjects/v57-content.txt`
+- CONTENT: `private/subjects/v58-content.txt`
 - 題材: 合格するまでは、今のキャラだけで回す。別のキャラの画像と題材の文は、出来が悪く手本にならないため、ユーザーの判断で消した。
 - 比較: `private/runs/2026-12-24-backlit-cel-57/compare.jpg` (左から目標・56周目・57周目)
 
