@@ -1,6 +1,6 @@
 ---
 id: "003"
-status: Accepted
+status: Superseded by ADR-006
 date: 2026-12-23
 ---
 
@@ -57,4 +57,4 @@ date: 2026-12-23
 
 - [1周目の記録](../../runs/2026-12-23-backlit-cel-1/record.md)
 - [1周目の判定](../../runs/2026-12-23-backlit-cel-1/judgments/)
-- [判定ツール](../../tools/judge.py)
+- [判定ツール](https://github.com/lieeeeeeeee/ekphrasis/blob/75899bf/tools/judge.py)

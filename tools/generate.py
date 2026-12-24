@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""絵柄の文面と題材を結合し、Codex の画像生成へ並列に渡す。
+"""絵柄の文面と題材を結合し、Codex の画像生成へ渡す。
 
-usage: tools/generate.py runs/<id> --subject subjects/cafe.txt [--variants a b] [-n 2]
+usage: tools/generate.py runs/<id> --subject subjects/cafe.txt [--variants a] [-n 1]
 
 runs/<id>/variants/<案>.txt を読み、画像を private/runs/<id>/<題材>/<案>-<番号>.png に置く。
 案に {subject} があればその位置へ題材を入れ、なければ題材の後ろに絵柄を続ける。
@@ -81,7 +81,7 @@ def main():
     parser.add_argument("run", type=pathlib.Path)
     parser.add_argument("--subject", type=pathlib.Path, required=True)
     parser.add_argument("--variants", nargs="*", help="省略時は全案")
-    parser.add_argument("-n", type=int, default=2, help="1案あたりの枚数")
+    parser.add_argument("-n", type=int, default=1, help="1案あたりの枚数")
     args = parser.parse_args()
 
     files = sorted((args.run / "variants").glob("*.txt"))
