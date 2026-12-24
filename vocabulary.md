@@ -45,6 +45,8 @@
 | `strands of mixed widths curling apart so the background shows between them` | 束の間から背景がのぞく | 毛束が輪のように巻く | 候補 | `runs/2026-12-24-backlit-cel-16`、`runs/2026-12-24-backlit-cel-20` |
 | `outer contours and overlaps thick and black` | 外側の線が太く黒くなる | 太さが均一になり、切り抜きのように見える | 候補 | `runs/2026-12-24-backlit-cel-16` |
 | `Lines take the color of what they touch` | 肌の線が赤茶、布の線が灰色になる | `dark wine red` では赤が鮮やかすぎる。`blackish brown` で収まる | 候補 | `runs/2026-12-24-backlit-cel-21`、`runs/2026-12-24-backlit-cel-22` |
+| `Hair is built from a few big ribbon locks, wide and flat` と `Locks fan apart, with large gaps of background between them` | 髪が大きな束に分かれ、間に背景が抜ける | 束が一枚のリボンのように単純になり、毛流れの線が消える | 候補 | `runs/2026-12-24-backlit-cel-27` |
+| `Every lock has a crisp dark outline, even the palest ones` | 淡い毛先にも輪郭線が残る | 線の太さは均一 | 候補 | `runs/2026-12-24-backlit-cel-27` |
 
 ## 塗り・質感
 
