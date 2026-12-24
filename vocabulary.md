@@ -78,6 +78,7 @@
 | `Hair does not glow` | 効かない。髪の縁に白い帯が出る | 光を先に詳しく書いた文での結果 | 候補 | `runs/2026-12-24-backlit-cel-17` |
 | `the shaded side of white cloth, pale lilac mixed with pink` | 布の影に藤色と桃色が混ざる | 白い布全体が藤色に寄ることがある | 確認済み | `runs/2026-12-24-backlit-cel-16`、`runs/2026-12-24-backlit-cel-23` |
 | `a soft veil of cool blue light` を髪の片側に置く | 髪の縁が水色に光る | 髪から浮いて見える | 候補 | `runs/2026-12-24-backlit-cel-19` |
+| `The head is a dark mass, its front in shade` と `The long hair fades from that dark to very pale at the ends` | 前髪が暗い面に沈み、毛先が背景の明るさまで抜ける | 髪の移りがエアブラシのようになり、淡い所の線と影が消える。題材の髪色も暗い色と淡い色に広げた場合 | 候補 | `runs/2026-12-24-backlit-cel-26` |
 
 ## 顔
 
