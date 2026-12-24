@@ -29,6 +29,7 @@
 | 部品の寸法と配置を文で説明し、指摘のたびに足す (134行・約1200語) | 個々のズレは動くが、仕上がりの質が低いままになる。別のキャラで特に崩れる | なし | 確認済み | `runs/2026-12-24-backlit-cel-50` |
 | 画法の用語を、`[LINEWORK]` などの見出しごとに短く並べる (約200〜300語) | 仕上がりの質が大きく上がり、別のキャラでも崩れない | 題材の文も、位置・割合・色番号を外して数文に縮めた場合 | 確認済み | `runs/2026-12-24-backlit-cel-51`、`runs/2026-12-24-backlit-cel-56` |
 | 日本語の1段落の題材を、英語の9見出し (`[FASHION]`・`[COMPOSITION]` など) に書き直す | 衣装の部品の大きさと構図が目標に近づく。絵柄は変わらない | 驚いた顔の題材で、漫画の記号が1つ出た | 候補 | `runs/2026-12-24-backlit-cel-57` |
+| `Large quiet masses against small sharp ink accents, selective detail` | 描き込みの均一さが減り、髪と肌の面が広く残る | 均一なセル塗りと顔の指定を消し、STYLE を丸ごと書き直した周での結果 | 候補 | `runs/2026-12-24-backlit-cel-58` |
 
 ## 線
 
@@ -61,6 +62,9 @@
 | `Lines are thin but crisp and near black` と `Weight comes from black shadow shapes, not from thick outlines` | 線の細さを保ったまま、影の奥に黒が戻る | なし | 確認済み | `runs/2026-12-24-backlit-cel-50` |
 | `Sketchy G-pen lineart, uneven pressure, pronounced thick-to-thin tapering` | 線に手描きの荒さと強弱が出る | なし | 確認済み | `runs/2026-12-24-backlit-cel-55`、`runs/2026-12-24-backlit-cel-56` |
 | `Sleek hair in long, shallow windswept arcs, overlapping ribbon locks with stray flyaways` | 髪がまっすぐ長く流れ、細い毛が混ざる | `broad flowing ribbon locks` だけでは毛先が巻く | 確認済み | `runs/2026-12-24-backlit-cel-54`、`runs/2026-12-24-backlit-cel-55`、`runs/2026-12-24-backlit-cel-56` |
+| `Broad connected hair masses, blunt slab bangs, few large locks` | 前髪が広い面に戻る | 後ろ髪の細い束も減る | 候補 | `runs/2026-12-24-backlit-cel-58`、`runs/2026-12-24-backlit-cel-59` |
+| `Bold expressive ink drawing, rough brush-pen strokes` と `Solid black ink pooled in overlaps` | ほぼ黒の面積が3倍に増え、髪の奥に黒が入る | 肌の輪郭まで均一に濃くなり、白飛びが減る | 候補 | `runs/2026-12-24-backlit-cel-60` |
+| 線は細い下描き風とし、墨を `lashes, mouth, jaw corner, ears` に限る | 口が、太さの揺れる筆の輪郭になる | もやの出た周での結果。もやを消した62周目では弱まる | 候補 | `runs/2026-12-24-backlit-cel-61`、`runs/2026-12-24-backlit-cel-62` |
 
 ## 塗り・質感
 
@@ -80,6 +84,7 @@
 | `Crisp flat cel shading` と `Two-tone cel shadows, crisp tapered crescents` | 髪と布の影が、縁の硬い三日月形にまとまる | なし | 確認済み | `runs/2026-12-24-backlit-cel-52`、`runs/2026-12-24-backlit-cel-56` |
 | `Visible fine film grain, hand-inked analog imperfection` | 紙のようなざらつきが出る | 透明感と瞳の光が弱まる | 確認済み | `runs/2026-12-24-backlit-cel-55` |
 | `Luminous, translucent digital color with a glossy finish` | 透明感のある色になる | 粒子は消える | 確認済み | `runs/2026-12-24-backlit-cel-56` |
+| `translucent watercolor shadows`、`airy and pale toward the ends`、`Dazzling overexposed backlight` | 階調が柔らかくなる | 白いもやがかかり、黒と彩度が落ちる | 候補 | `runs/2026-12-24-backlit-cel-61` |
 
 ## 光・色
 
@@ -116,6 +121,10 @@
 | `overexposed background` と `a third burns to white` | 背景が白く飛び、髪・頬・服に白い縁が付く | 目標より逆光が強く見える | 確認済み | `runs/2026-12-24-backlit-cel-46` |
 | `Soft, even light fills the whole figure from the front` と `No glowing rim or halo runs around the figure` | 白い縁と白飛びが消える | 背景の白が目標より減り、少しくすむ | 確認済み | `runs/2026-12-24-backlit-cel-48`、`runs/2026-12-24-backlit-cel-50` |
 | `Unspecified hair and eyes default to natural brown` | 髪色を書かない題材で、髪と瞳が紫に寄る漏れが止まる | なし | 候補 | `runs/2026-12-24-backlit-cel-56` |
+| `Strong backlight, exposure set for the shaded side` | 腕と肩に広い白飛びが出る | 肌と髪が灰色に濁る | 候補 | `runs/2026-12-24-backlit-cel-58` |
+| `Bright airy backlight, strong bounce light filling the face and skin` と `Skin stays the palest, cleanest tone after white` | 腕の白飛びを残したまま、肌が明るく澄む | 墨を増やす指定と併用すると、白飛びが硬い板になる | 候補 | `runs/2026-12-24-backlit-cel-59`、`runs/2026-12-24-backlit-cel-60` |
+| `Cool periwinkle light spill over one side of the hair` | 髪の片側が青紫に移る | `tint` と書くと、境目のある別の色に見える | 候補 | `runs/2026-12-24-backlit-cel-59`、`runs/2026-12-24-backlit-cel-62` |
+| `Hair stays fully dark and crisp against the bright background` | 毛先まで輪郭と黒が残る | 画面全体が暗くなる | 候補 | `runs/2026-12-24-backlit-cel-62` |
 
 ## 顔
 
@@ -162,6 +171,9 @@
 | `a tall empty area of plain skin` を口の下に書く | 頬と顎が縦に長くなる | なし | 確認済み | `runs/2026-12-24-backlit-cel-46` |
 | `The mouth sits close below the nose, high on the face` と `Mouth to chin is shorter than eyes to mouth` | 頬と顎が縦に短くなり、細さは保たれる | 短髪と男性の題材では、まだ長め | 確認済み | `runs/2026-12-24-backlit-cel-47`、`runs/2026-12-24-backlit-cel-50` |
 | `Short lower face, softly rounded blunt chin, full smooth cheek contour` と、`[NEGATIVE]` の `Pointed chin, long face, sultry expression` | 顎が短く丸くなり、色気のある大人びた顔が消える | 男性の題材では顎が長めに残る | 確認済み | `runs/2026-12-24-backlit-cel-54`、`runs/2026-12-24-backlit-cel-56` |
+| `Small, compact face framed by voluminous hair, slender neck` と `Narrow sloping shoulders` | 顔が小さくなり、首と肩に骨格が出る | `Short lower face, blunt small chin` だけでは顎が尖る | 候補 | `runs/2026-12-24-backlit-cel-58` |
+| `Small, narrow, wide-set eyes, drooping outer corners` | 目が細くなり、目尻が垂れる | 上まぶたが平らになり、意地悪な目つきになる | 候補 | `runs/2026-12-24-backlit-cel-58`、`runs/2026-12-24-backlit-cel-59` |
+| `softly arched upper lids` と `Thick, messy black upper lash strokes with dark red undertones, uneven spiky outer clumps` | 目つきが和らぎ、まつ毛が荒い束に分かれる | 赤いまつ毛が外へ長く跳ねる | 候補 | `runs/2026-12-24-backlit-cel-60`、`runs/2026-12-24-backlit-cel-61` |
 
 ## 未検証の問い
 
