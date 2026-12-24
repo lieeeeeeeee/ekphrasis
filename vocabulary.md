@@ -49,6 +49,10 @@
 | `Every lock has a crisp dark outline, even the palest ones` | 淡い毛先にも輪郭線が残る | 線の太さは均一 | 候補 | `runs/2026-12-24-backlit-cel-27` |
 | `Each mass splits into many locks, some wide, some thread-thin`、`Fine strand lines run along each lock, in uneven clusters`、`Ink pools into thick black wedges where locks split` | 髪の密度と黒が目標の水準まで戻る | 束の間の抜けは減る | 候補 | `runs/2026-12-24-backlit-cel-28` |
 | `Bangs, cut like thick paper, not like a comb`、`Only five or six broad slabs, each as wide as an eye`、`a stepped hemline` | 前髪が太い束に分かれ、先が不揃いになる | `hangs lowest, between the eyes` を足すと、中央の束が鼻の近くまで伸びる | 候補 | `runs/2026-12-24-backlit-cel-33` |
+| `Long hair sweeps out sideways` など、長さを決める動きの指定 | 耳が出る長さの短髪がボブまで伸び、毛先が外へなびく | なし | 候補 | `runs/2026-12-24-backlit-cel-40` |
+| `Hair keeps exactly the length and cut given in the scene` と `Hair of any length falls in shallow arcs` | 題材どおりの長さに収まり、弧の流れは残る | なし | 確認済み | `runs/2026-12-24-backlit-cel-41`、`runs/2026-12-24-backlit-cel-42` |
+| `Ink is true black and brushy`、`Each line swells into a thick stroke, then thins and breaks off`、`Black blots pool behind the ears, under hair, in deep folds` | 線に太い所と細い所が出て、ほぼ黒の面積が3題材とも2倍以上に増える | 目つきが鋭くなり、鼻のつやと頬の網目が出た。線を触れた物の色にする指定は消した場合 | 確認済み | `runs/2026-12-24-backlit-cel-43` |
+| 前髪の束の数を `Only five or six` から `A few` に弱める | 前髪が細い束に割れる | `Only four or five` と `chopped blunt, with a ragged, nicked edge` で広い束に戻る | 候補 | `runs/2026-12-24-backlit-cel-41`、`runs/2026-12-24-backlit-cel-43` |
 
 ## 塗り・質感
 
@@ -94,6 +98,9 @@
 | `the shaded side of white cloth, pale lilac mixed with pink` | 布の影に藤色と桃色が混ざる | 白い布全体が藤色に寄ることがある | 確認済み | `runs/2026-12-24-backlit-cel-16`、`runs/2026-12-24-backlit-cel-23` |
 | `a soft veil of cool blue light` を髪の片側に置く | 髪の縁が水色に光る | 髪から浮いて見える | 候補 | `runs/2026-12-24-backlit-cel-19` |
 | `The head is a dark mass, its front in shade` と `The long hair fades from that dark to very pale at the ends` | 前髪が暗い面に沈み、毛先が背景の明るさまで抜ける | 髪の移りがエアブラシのようになり、淡い所の線と影が消える。題材の髪色も暗い色と淡い色に広げた場合 | 候補 | `runs/2026-12-24-backlit-cel-26` |
+| `Dark hair is a deep, dusky version` と `Very dark: bangs, crown` を、明るい髪色の題材に使う | 金髪がくすんだオリーブ色に沈む | 紫と黒の髪では問題が出ない | 候補 | `runs/2026-12-24-backlit-cel-40` |
+| `Every hair color travels: rich at the bangs, milky at the tips`、`never gray or olive`、`blond deepens to honey and apricot` | 金髪の濁りが消え、紫と黒の髪も崩れない | 筆の線と併用すると、金髪が橙に寄る | 確認済み | `runs/2026-12-24-backlit-cel-42`、`runs/2026-12-24-backlit-cel-43`、`runs/2026-12-24-backlit-cel-44` |
+| `No object behind the figure keeps a readable outline` と `melted by a large aperture into big soft patches` | 人物の背景が大きなぼけになり、画面が明るくなる | 人物のいない遠景では効かない | 確認済み | `runs/2026-12-24-backlit-cel-42`、`runs/2026-12-24-backlit-cel-44` |
 
 ## 顔
 
@@ -128,6 +135,11 @@
 | `sketched with a few loose pen strokes, no eyeliner wing` と `four loose single hairs, spread apart like a fan` | まつ毛が1本ずつ離れ、前髪にかかる | 目尻の毛は赤く長くなりやすい | 候補 | `runs/2026-12-24-backlit-cel-32` |
 | `a dark murky ground with no smooth gradient` と `Bright wavy ripples break across it, like light in a pool` | 虹彩の光が割れ、暗い地が残る | 瞳孔がはっきり描かれる | 候補 | `runs/2026-12-24-backlit-cel-32` |
 | `No pupil is drawn; the dark ground simply runs through` | 瞳孔が消える | なし | 候補 | `runs/2026-12-24-backlit-cel-33` |
+| `half-closed` を絵柄に書く | 目を開けた指定でも、驚いた顔でも半目になる | なし | 確認済み | `runs/2026-12-24-backlit-cel-40` |
+| `The scene's expression decides how far the eyes open` | 題材の表情に応じて目が開く | 開き方を書かない題材では半目になる | 候補 | `runs/2026-12-24-backlit-cel-41`、`runs/2026-12-24-backlit-cel-44` |
+| 口を表情で分けず、`Teeth, when they show, are one plain white shape, undivided` と線の描き方だけを書く | 笑み・閉じた口・小さく開いた口のどれも崩れず、歯の区切り線が消える | なし | 候補 | `runs/2026-12-24-backlit-cel-41` |
+| `dark wine red` のまつ毛 | 目尻に赤いアイラインが付く | `short ragged black clumps at the outer corner only` で消える | 候補 | `runs/2026-12-24-backlit-cel-40`、`runs/2026-12-24-backlit-cel-43`、`runs/2026-12-24-backlit-cel-44` |
+| `Iris, lower half: soft round blobs of glowing light, pooled` | 瞳の下半分が明るくなる | なめらかな移りになり、光の塊は出ない | 候補 | `runs/2026-12-24-backlit-cel-44` |
 
 ## 未検証の問い
 
