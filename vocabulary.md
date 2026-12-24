@@ -184,6 +184,7 @@
 | `Dusky, smoky dark irises` と `Hard-edged, scalloped cloud-shaped light patches floating low, split left and right by dark gaps`。`[NEGATIVE]` に `Smooth iris gradient, round pupil, concentric iris rings` | 暗い地が残り、縁の硬い光が左右に分かれる | 光が雲の絵そのものになり、地が灰色で平らになる | 候補 | `runs/2026-12-25-backlit-cel-68` |
 | `White four-point glint with a colored halo` | 十字の光の縁に、瞳の色がにじむ | 十字が大きくなる | 候補 | `runs/2026-12-25-backlit-cel-68` |
 | `mottled jewel-dark local hue` と `Melted, marbled puddles of bright iris-colored light` | 地の灰色が消え、濃い紫になる | 光が宝石風の面に割れ、下半分が埋まる | 候補 | `runs/2026-12-25-backlit-cel-69` |
+| `Two pale, hard-edged paint blobs of glowing light floating low, lumpy and lopsided, dark swirls cutting into them` | 縁の硬い不定形の光が浮き、暗い渦が食い込む。暗い地も残る | 塊が大きく、細かい切れ込みは出ない | 候補 | `runs/2026-12-25-backlit-cel-70` |
 | `Nose reduced to one tiny dark dot` | 鼻の菱形のつやが消える | なし | 候補 | `runs/2026-12-25-backlit-cel-66`、`runs/2026-12-25-backlit-cel-67` |
 
 ## 未検証の問い
