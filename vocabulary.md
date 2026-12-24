@@ -47,6 +47,7 @@
 | `Lines take the color of what they touch` | 肌の線が赤茶、布の線が灰色になる | `dark wine red` では赤が鮮やかすぎる。`blackish brown` で収まる | 候補 | `runs/2026-12-24-backlit-cel-21`、`runs/2026-12-24-backlit-cel-22` |
 | `Hair is built from a few big ribbon locks, wide and flat` と `Locks fan apart, with large gaps of background between them` | 髪が大きな束に分かれ、間に背景が抜ける | 束が一枚のリボンのように単純になり、毛流れの線が消える | 候補 | `runs/2026-12-24-backlit-cel-27` |
 | `Every lock has a crisp dark outline, even the palest ones` | 淡い毛先にも輪郭線が残る | 線の太さは均一 | 候補 | `runs/2026-12-24-backlit-cel-27` |
+| `Each mass splits into many locks, some wide, some thread-thin`、`Fine strand lines run along each lock, in uneven clusters`、`Ink pools into thick black wedges where locks split` | 髪の密度と黒が目標の水準まで戻る | 束の間の抜けは減る | 候補 | `runs/2026-12-24-backlit-cel-28` |
 
 ## 塗り・質感
 
