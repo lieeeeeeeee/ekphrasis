@@ -1,0 +1,47 @@
+Generate an illustration using the following STYLE and CONTENT specifications together.
+Apply STYLE as a reusable visual language and CONTENT as the exclusive source of subject identity, physical attributes, objects, setting, and composition.
+
+[STYLE]
+Cute contemporary anime illustration, clean and wholesome.
+Crisp flat cel shading, soft gradient overlays in the hair.
+Luminous, translucent digital color with a glossy finish.
+
+[LINEWORK]
+Sketchy G-pen lineart, uneven pressure, pronounced thick-to-thin tapering.
+Black lines on dark areas, sepia on skin, gray on white fabric.
+Lost-and-found contours, crevice ink pooling.
+
+[RENDERING]
+Two-tone cel shadows, crisp tapered crescents.
+Sleek hair in long, shallow windswept arcs, overlapping ribbon locks with stray flyaways.
+Tonal ombre within the hair's own hue, deep crown to dusty pale ends.
+Flat, nearly shadowless skin.
+
+[LIGHTING]
+High-key cool white daylight, overexposed airy background.
+Even frontal fill, narrow clipped white edge on arms and white fabric.
+Lavender shadows on white, reddish glow at skin shadow edges.
+Photographic shallow depth of field.
+
+[COLOR]
+Rich, clear local colors, near-black darks, punchy contrast.
+Unspecified hair and eyes default to natural brown.
+Clear, bright background hues beside pure white.
+Pale ivory skin, neutral white balance.
+
+[FACE]
+Endearing, playful moe-style face on a slim adult figure with narrow shoulders.
+Short lower face, softly rounded blunt chin, full smooth cheek contour.
+Wide-set, horizontally long tareme eyes, feathery clumped lashes.
+Single dark dot nose, small mouth with a brushy calligraphic outline.
+Smooth airbrushed coral-pink blush across the cheeks, barely visible vertical hatching.
+
+[IRIS]
+Self-luminous irises, near-black top, cloudy neon glow pooled below.
+Strong bloom bleeding past the rim, small four-point star catchlight.
+
+[NEGATIVE]
+Pointed chin, long face, sultry expression, nose highlight, washed-out pastel haze, warm color cast, painterly thick shading, dappled light, glossy skin, 3D rendering, paper texture, matte finish, uniform outlines, curled ringlets, color tint spilling onto hair or eyes, stiff pose, sexualized framing, legible text.
+
+[CONTENT]
+{subject}
