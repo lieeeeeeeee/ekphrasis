@@ -193,6 +193,7 @@
 | `Wide, squat, disc-shaped irises, slightly broader than tall` | 虹彩の幅が広がる | 縁の弧は縦長のまま | 候補 | `runs/2026-12-25-backlit-cel-79` |
 | `heavy low upper lids in a soft curve` と `Round irises, as wide as they are tall, the low upper lid covering the top half` | まぶたに切られた丸に見え、左右に太い弧が出る | 目尻に赤いアイラインが付く | 候補 | `runs/2026-12-25-backlit-cel-80` |
 | `heavy low upper lids` に `Perfectly circular irises, as wide as they are tall` と `No pupil, the dark ground running straight through the center` を合わせる | 丸いまま、見えている帯がさらに低くなる。瞳孔は出ない | 光が橙色の雲になり、地に細い線が一面に入る | 候補 | `runs/2026-12-25-backlit-cel-81` |
+| `Two hard-edged paint blobs in a pale, glowing tint of the iris color floating low` | 光が虹彩の色のまま、ぎざぎざした不定形で下に広がる | 十字の光のにじみが消える | 候補 | `runs/2026-12-25-backlit-cel-82` |
 | `Modest round irises, upper and lower thirds hidden behind the lids, only a short, wide middle band showing between near-vertical side rims` | 虹彩の幅が目標に近づく | 目の開きの高さは変わらず、縁の弧は縦長のまま | 候補 | `runs/2026-12-25-backlit-cel-75` |
 | `One low, wide splash of pale glowing light` と `dark curling notches biting deep into it from above` | 切れ込みが縦長の瞳孔になり、猫の目に見える | 光はなめらかなグラデーションになる | 候補 | `runs/2026-12-25-backlit-cel-76` |
 | `paint blobs of light floating low, scalloped, lumpy and lopsided, split left and right by dark swirls` | 光が左右に分かれ、中央がくぼむ | 丸を積んだ雲の形になり、地に渦の線が一面に入る | 候補 | `runs/2026-12-25-backlit-cel-77` |
