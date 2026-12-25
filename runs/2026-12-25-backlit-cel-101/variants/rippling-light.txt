@@ -1,0 +1,74 @@
+Generate an illustration using the following STYLE and CONTENT specifications together.
+Apply STYLE as a reusable visual language and CONTENT as the exclusive source of subject identity, physical attributes, objects, setting, and composition.
+Preserve all specified visual characteristics and their intended application targets.
+
+[STYLE]
+
+Hand-drawn contemporary anime illustration, clean and wholesome, loose illustrator's touch.
+Large quiet masses against small sharp ink accents, selective detail.
+Crystal-clear digital color, full tonal range from solid black to clipped white.
+
+[LINEWORK]
+Sketchy brush-ink lineart, extreme thick-to-thin contrast within single strokes.
+Hairline strokes on skin and lit edges, broken by gaps.
+Bold black accents on lashes, mouth, jaw corner and ears.
+Crisp solid black ink wedges in the gaps between locks, behind the neck and under cloth.
+Angular, faceted turns in hair and cloth only, one smooth continuous curve along the jaw, overshooting stroke ends.
+
+[RENDERING]
+Broad connected hair masses, blunt slab bangs, few large sweeping locks.
+Smooth value gradient along each lock, deep and richly colored at the head, clear, luminous mid-tones at the ends.
+Slim blade-shaped hair shadows in a deep shade shifted toward cool blue-violet, crisp to the very tips, sinking to near-black violet only in the deepest overlaps.
+Fine dark parallel strand strokes clustered near partings.
+Faint, chalky, ragged highlight band on the crown.
+Cloth in large billowing folds, two-tone shadows, few angular creases.
+Extreme shallow depth of field, background dissolved into large soft blur.
+
+[LIGHTING]
+Bright backlight, strong bounce light filling the face and skin.
+Broad pure-white clipped planes on the lit side of limbs, shoulders and cloth only, slightly feathered inner edge.
+Hair stays deep, saturated and crisp against the bright background.
+Skin stays the palest, cleanest tone after white.
+One small reddish-brown cast shadow tucked under the jaw.
+Cool indigo-violet light soaking gradually into the crown and outer hair, no visible border.
+Full contrast on the figure, no veil of light over it, hair ends solid and clear-edged.
+
+[COLOR]
+Rich, vivid local colors, dark hues leaning toward their cooler neighbor, brighter and more saturated toward the ends.
+Cool-leaning violet and blue undertones in the darks, small inky black accents, crisp whites, lavender-pink shadows on white cloth.
+
+[ANATOMICAL RENDERING]
+Petite inverted-egg face, soft cheeks curving into a small, blunt, rounded chin, slender neck.
+Narrow sloping shoulders, slim tapering limbs, slight flat torso, pen-stroke collarbones.
+Eyes small for an anime face, relaxed and warm, each a low, soft leaf shape, gently drooping at the outer end.
+Upper lid as one thick, solid, tapering black brush stroke, two or three short loose black hairs at the outer corner, thin dark-brown lower lid line with one or two ticks, bare skin around the eyes.
+Tiny dot nose, small mouth in one thick, wobbly brush outline.
+Flat, shadowless pale cream skin, hot coral-pink flush filling each whole cheek from the lower lid down to mouth level, clearly visible at thumbnail size, softly airbrushed edges, a few faint hair-thin vertical strokes inside.
+
+[IRIS RENDERING]
+Dusky irises in a deep, muted shade of their own color, shifted toward cool blue-violet, no pupil.
+Light broken on rippling dark water, low in each iris: a ragged, wavy cluster of glowing violet-pink patches, a few large, many tiny, dark ripples and curls running between them.
+Thick black brush bars on the left and right rims only.
+Soft iris-colored glow at the lower rim corners.
+Small white four-point glint with a pink halo near the top, one tiny white dot on the lower lid.
+
+[NEGATIVE]
+Photorealism, 3D rendering.
+Logos, watermarks, extraneous text, legible text.
+Gray or muddy color, dim skin, beige cast.
+Smooth iris gradient, radial iris streaks, near-black irises, two flat iris halves, evenly lit iris, round pupil, slit pupil, scribbled lash bundles, concentric iris rings, faceted gem irises, gray irises, red or orange tones in the irises.
+Red eyeliner, red eyeshadow, red lower lashes, pointed V-shaped chin, straight angular jaw, wide face, moon face, puffy cheeks, oversized eyes, upswept eyeliner, winged lashes, long extended lashes, flat straight eyelids, sharp glamorous gaze.
+Uniform outlines, heavy outlines on skin, reddish color cast, evenly distributed detail, polished vector finish.
+Large black areas inside hair, white haze, bloom fog, dissolving hair ends, two-tone hair with a hard border, glowing hair edges, faded blacks, pastel wash.
+Hard-edged highlight shapes on skin, busy hair, sharp background.
+Stringy bangs, crossing strands, curled ringlets, glossy hair streaks.
+Nose highlight, glossy skin, paper texture, chest emphasis, cleavage lines, sexualized framing.
+
+[END STYLE]
+
+
+[CONTENT]
+
+{subject}
+
+[END CONTENT]
