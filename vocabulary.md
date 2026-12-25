@@ -126,6 +126,7 @@
 | `Bright airy backlight, strong bounce light filling the face and skin` と `Skin stays the palest, cleanest tone after white` | 腕の白飛びを残したまま、肌が明るく澄む | 墨を増やす指定と併用すると、白飛びが硬い板になる | 候補 | `runs/2026-12-24-backlit-cel-59`、`runs/2026-12-24-backlit-cel-60` |
 | `Cool periwinkle light spill over one side of the hair` | 髪の片側が青紫に移る | `tint` と書くと、境目のある別の色に見える。金髪の題材にも青紫が入る | 確認済み | `runs/2026-12-24-backlit-cel-59`、`runs/2026-12-24-backlit-cel-62`、`runs/2026-12-25-backlit-cel-63` |
 | `Hair stays fully dark and crisp against the bright background` | 毛先まで輪郭と黒が残る | 画面全体が暗くなる | 候補 | `runs/2026-12-24-backlit-cel-62` |
+| `near-black shadows` と `Hair stays fully dark` を外し、`Slim blade-shaped hair shadows in a deep, saturated shade of the hair color, one step darker than the lock` と、`[NEGATIVE]` の `Black hair shadows` を書く | 髪の黒い影が消え、明るさと白の面積が目標に並ぶ | 黒が目標の半分以下に減り、紫の髪が赤紫に寄る | 候補 | `runs/2026-12-25-backlit-cel-92` |
 | `Cool daylight white balance, reds shifted toward blue-violet` と `dusty luminous mid-tones between inky darks and crisp whites` | 暗い頭から淡い毛先へなめらかに移る | コントラストが下がり、ユーザーの期待から外れる。頭の髪が茶に濁る。逆光の行も同時に変えた | 候補 | `runs/2026-12-25-backlit-cel-67` |
 | `Cool periwinkle ambient light melting gradually into the outer hair` | 髪の片側の、境目のある青紫の帯が消える | 青紫そのものも弱まる | 候補 | `runs/2026-12-25-backlit-cel-67` |
 
