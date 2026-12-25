@@ -127,6 +127,7 @@
 | `Cool periwinkle light spill over one side of the hair` | 髪の片側が青紫に移る | `tint` と書くと、境目のある別の色に見える。金髪の題材にも青紫が入る | 確認済み | `runs/2026-12-24-backlit-cel-59`、`runs/2026-12-24-backlit-cel-62`、`runs/2026-12-25-backlit-cel-63` |
 | `Hair stays fully dark and crisp against the bright background` | 毛先まで輪郭と黒が残る | 画面全体が暗くなる | 候補 | `runs/2026-12-24-backlit-cel-62` |
 | `near-black shadows` と `Hair stays fully dark` を外し、`Slim blade-shaped hair shadows in a deep, saturated shade of the hair color, one step darker than the lock` と、`[NEGATIVE]` の `Black hair shadows` を書く | 髪の黒い影が消え、明るさと白の面積が目標に並ぶ | 黒が目標の半分以下に減り、紫の髪が赤紫に寄る | 候補 | `runs/2026-12-25-backlit-cel-92` |
+| 髪の影を `in a deep shade shifted toward cool blue-violet`、`sinking to near-black violet only in the deepest overlaps` と書く | 赤紫に寄った髪が紫に戻り、奥の締まりも戻る | 同じ周で白の面積が減り、虹彩が赤橙に寄った。揺れとは分けていない | 候補 | `runs/2026-12-25-backlit-cel-93` |
 | `Cool daylight white balance, reds shifted toward blue-violet` と `dusty luminous mid-tones between inky darks and crisp whites` | 暗い頭から淡い毛先へなめらかに移る | コントラストが下がり、ユーザーの期待から外れる。頭の髪が茶に濁る。逆光の行も同時に変えた | 候補 | `runs/2026-12-25-backlit-cel-67` |
 | `Cool periwinkle ambient light melting gradually into the outer hair` | 髪の片側の、境目のある青紫の帯が消える | 青紫そのものも弱まる | 候補 | `runs/2026-12-25-backlit-cel-67` |
 
@@ -153,6 +154,8 @@
 | `cheeks are flat and lean: ... one clean, nearly straight line ... narrowing steadily into a V and ending in a small, fine, softly pointed chin` | 頬のふくらみが消え、顔が細くなる | 顎先がV字に尖りすぎる。題材の文から逆の輪郭の指定を消し、画角を引いた場合 | 候補 | `runs/2026-12-24-backlit-cel-24` |
 | `Low on the face the jaw turns in one smooth wide curve` / `The chin tip is round and blunt, like the end of an egg` | V字の顎が広がる。頬のまっすぐな線は残る | 先端の角は消えきらない | 候補 | `runs/2026-12-24-backlit-cel-25` |
 | 両目の目尻から目尻までの幅を、画面の横幅に対する割合で書く | 効かない。`4分の1` で3割前後になり、`5分の1` に下げても変わらない | 題材の文に書いた場合 | 候補 | `runs/2026-12-24-backlit-cel-25`、`runs/2026-12-24-backlit-cel-29` |
+| 題材に `Tilted head` とだけ書く | 頭の傾く向きが1枚ごとに変わる。38枚中、右が14枚、左が24枚 | なし | 候補 | `runs/2026-12-25-backlit-cel-93` |
+| 題材に `Head tilted slightly toward the right edge of the image, the eye on the right sitting a little lower` と書く | 頭が画面の右へ傾く | `slightly` でも約23度まで傾く。1枚だけの確認 | 候補 | `runs/2026-12-25-backlit-cel-93` |
 | 題材の構図を `High-angle close framing, upper body filling the frame` から `High-angle medium framing from two steps back, background visible on both sides of the figure` に替える。`Crown cropped by the top edge` は残す | 髪を含む頭の幅が画面の38%から32%に、肩幅が50%から46%に縮む | 39周目のような引きすぎは起きない | 候補 | `runs/2026-12-25-backlit-cel-91` |
 | 題材の構図に「カメラから2歩離れた中景」と、顔の左右に見える髪と背景を書く。絵柄に `The head is small for an anime figure` と `The face alone is much narrower than the shoulders` を足す | 顔が画面の中で大きく縮む。目尻から目尻までが約26%から約17%になる | 目標より小さくなりすぎる。顎の先が尖る。どちらの文が効いたかは分けていない | 候補 | `runs/2026-12-24-backlit-cel-39` |
 | `Hot coral blush fills each cheek from the lower lid down` | 赤みが目の下から広く濃く入る | 頬の斜線は残る | 候補 | `runs/2026-12-24-backlit-cel-29` |
