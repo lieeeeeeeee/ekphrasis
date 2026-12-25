@@ -184,16 +184,16 @@
 | `Dusky, smoky dark irises` と `Hard-edged, scalloped cloud-shaped light patches floating low, split left and right by dark gaps`。`[NEGATIVE]` に `Smooth iris gradient, round pupil, concentric iris rings` | 暗い地が残り、縁の硬い光が左右に分かれる | 光が雲の絵そのものになり、地が灰色で平らになる | 候補 | `runs/2026-12-25-backlit-cel-68` |
 | `White four-point glint with a colored halo` | 十字の光の縁に、瞳の色がにじむ | 十字が大きくなる | 候補 | `runs/2026-12-25-backlit-cel-68` |
 | `mottled jewel-dark local hue` と `Melted, marbled puddles of bright iris-colored light` | 地の灰色が消え、濃い紫になる | 光が宝石風の面に割れ、下半分が埋まる | 候補 | `runs/2026-12-25-backlit-cel-69` |
-| `Two pale, hard-edged paint blobs of glowing light floating low, lumpy and lopsided, dark swirls cutting into them` | 縁の硬い不定形の光が浮き、暗い渦が食い込む。暗い地も残る | 塊が大きく、細かい切れ込みは出ない。同じ文でも、75周目ではなめらかな山になった | 候補 | `runs/2026-12-25-backlit-cel-70`、`runs/2026-12-25-backlit-cel-75` |
+| `Two pale, hard-edged paint blobs of glowing light floating low, lumpy and lopsided, dark swirls cutting into them` | 縁の硬い不定形の光が浮き、暗い渦が食い込む。暗い地も残る | 塊が大きく、細かい切れ込みは出ない。同じ文面の3枚のうち1枚でしか出なかった。75周目でもなめらかな山になった | 候補 | `runs/2026-12-25-backlit-cel-70`、`runs/2026-12-25-backlit-cel-75`、`runs/2026-12-25-backlit-cel-83` |
 | `the upper half shifted toward cool blue-violet shadow` | 虹彩の地が、青みのある暗い紫になる | 72周目では、光が橙色の芯を持つなめらかな楕円に戻った。瞳が紫以外の題材では未確認 | 候補 | `runs/2026-12-25-backlit-cel-71`、`runs/2026-12-25-backlit-cel-72` |
 | `broken into splashes by dark swirls` と `Vivid iris-colored light smears spilling past both lower corners` | 光が花の形になり、目尻に桃色のアイラインが付く | どちらの文が花にしたかは分けていない | 候補 | `runs/2026-12-25-backlit-cel-71` |
-| `Perfectly circular irises, as wide as they are tall, top and bottom hidden behind the lids` | 虹彩が横に広く丸くなる | 丸い瞳孔となめらかな光が戻り、不定形の光が消える | 候補 | `runs/2026-12-25-backlit-cel-73` |
+| `Perfectly circular irises, as wide as they are tall, top and bottom hidden behind the lids` | 虹彩が横に広く丸くなる | 丸い瞳孔となめらかな光が出たが、この文がなくても出るため、副作用とは言えない | 候補 | `runs/2026-12-25-backlit-cel-73`、`runs/2026-12-25-backlit-cel-83` |
 | `Wide, shallow eye openings` と `Large round irises, much bigger than the eye opening, cropped by both lids to a broad horizontal band` | 縦長に見えた虹彩が、まぶたに切られた正円に見える。暗い地と光の塊は残る | 虹彩の幅が目標より広くなる | 候補 | `runs/2026-12-25-backlit-cel-74` |
 | 虹彩の文に `perfectly circular` の1語を差し込む | 効かない。縦長のまま | 大きな瞳孔が出る | 候補 | `runs/2026-12-25-backlit-cel-78` |
 | `Wide, squat, disc-shaped irises, slightly broader than tall` | 虹彩の幅が広がる | 縁の弧は縦長のまま | 候補 | `runs/2026-12-25-backlit-cel-79` |
-| `heavy low upper lids in a soft curve` と `Round irises, as wide as they are tall, the low upper lid covering the top half` | まぶたに切られた丸に見え、左右に太い弧が出る | 目尻に赤いアイラインが付く | 候補 | `runs/2026-12-25-backlit-cel-80` |
+| `heavy low upper lids in a soft curve` と `Round irises, as wide as they are tall, the low upper lid covering the top half` | まぶたに切られた丸に見え、左右に太い弧が出る | 目尻に赤いアイラインが付いたが、この文がなくても出るため、副作用とは言えない | 候補 | `runs/2026-12-25-backlit-cel-80`、`runs/2026-12-25-backlit-cel-83` |
 | `heavy low upper lids` に `Perfectly circular irises, as wide as they are tall` と `No pupil, the dark ground running straight through the center` を合わせる | 丸いまま、見えている帯がさらに低くなる。瞳孔は出ない | 光が橙色の雲になり、地に細い線が一面に入る | 候補 | `runs/2026-12-25-backlit-cel-81` |
-| `Two hard-edged paint blobs in a pale, glowing tint of the iris color floating low` | 光が虹彩の色のまま、ぎざぎざした不定形で下に広がる | 十字の光のにじみが消える | 候補 | `runs/2026-12-25-backlit-cel-82` |
+| `Two hard-edged paint blobs in a pale, glowing tint of the iris color floating low` | 光が虹彩の色のまま、ぎざぎざした不定形で下に広がる | 十字の光のにじみが消えたが、この文がなくても消えることがある | 候補 | `runs/2026-12-25-backlit-cel-82`、`runs/2026-12-25-backlit-cel-83` |
 | `Modest round irises, upper and lower thirds hidden behind the lids, only a short, wide middle band showing between near-vertical side rims` | 虹彩の幅が目標に近づく | 目の開きの高さは変わらず、縁の弧は縦長のまま | 候補 | `runs/2026-12-25-backlit-cel-75` |
 | `One low, wide splash of pale glowing light` と `dark curling notches biting deep into it from above` | 切れ込みが縦長の瞳孔になり、猫の目に見える | 光はなめらかなグラデーションになる | 候補 | `runs/2026-12-25-backlit-cel-76` |
 | `paint blobs of light floating low, scalloped, lumpy and lopsided, split left and right by dark swirls` | 光が左右に分かれ、中央がくぼむ | 丸を積んだ雲の形になり、地に渦の線が一面に入る | 候補 | `runs/2026-12-25-backlit-cel-77` |
