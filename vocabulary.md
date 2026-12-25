@@ -177,6 +177,7 @@
 | `Small, compact face framed by voluminous hair, slender neck` と `Narrow sloping shoulders` | 顔が小さくなり、首と肩に骨格が出る | `Short lower face, blunt small chin` だけでは顎が尖る | 候補 | `runs/2026-12-24-backlit-cel-58` |
 | `Small, narrow, wide-set eyes, drooping outer corners` | 目が細くなり、目尻が垂れる | 上まぶたが平らになり、意地悪な目つきになる | 候補 | `runs/2026-12-24-backlit-cel-58`、`runs/2026-12-24-backlit-cel-59` |
 | `softly arched upper lids` と `Thick, messy black upper lash strokes with dark red undertones, uneven spiky outer clumps` | 目つきが和らぎ、まつ毛が荒い束に分かれる | 赤いまつ毛が外へ長く跳ねる | 候補 | `runs/2026-12-24-backlit-cel-60`、`runs/2026-12-24-backlit-cel-61` |
+| `Modest-sized eyes reaching the face edges, softly arched upper lids` を消し、`Eyes small for an anime face, relaxed and warm, each a low, soft leaf shape` を書く | 縦の開きが下がり、目の間が空く。目つきは柔らかい | 片目の横幅は動かない。虹彩が赤く平らになったが、揺れとは分けていない | 候補 | `runs/2026-12-25-backlit-cel-89` |
 | `Petite inverted-egg face` の1行だけで輪郭を書き、`Short, wide lower face`・`wide-set eyes`・`broad empty cheeks` を消す | 横に広い顔が一度で細くなる | 角ばった線の指定と併用すると、顎がV字に尖る | 候補 | `runs/2026-12-25-backlit-cel-63` |
 | 輪郭の1行に `round chin tip, nose and mouth gathered high beneath the eyes` を足す | 効かない | 顔がまた横に広がり、目が横に長くなる | 候補 | `runs/2026-12-25-backlit-cel-64` |
 | `Petite, soft egg-shaped face` と `Small, gentle tareme eyes` | 細さを保ったまま顎先が丸くなり、目つきが柔らかくなる | 鼻と口が低く、間延びする | 候補 | `runs/2026-12-25-backlit-cel-65` |

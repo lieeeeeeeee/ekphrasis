@@ -5,15 +5,15 @@
 70周目の文面を出発点に、目をもう少し小さめに表現する (ユーザーの指示)。虹彩を正円に近づける周回 (73〜82、84〜88周目) は、どれも70周目に及ばず、いったん止める。
 
 - STYLE の出発点: `runs/2026-12-25-backlit-cel-70/variants/paint-blobs.txt`
-- 目標と70周目の顔: `private/runs/2026-12-25-backlit-cel-70/face-vs-target.jpg` (左が目標)。目の横幅はほぼ同じで、70周目は縦の開きが目標より大きい。目を低くすれば、縦長に見える虹彩も同時に直る見込みがある (未確認)。
-- 書き換える候補: `[ANATOMICAL RENDERING]` の `Modest-sized eyes reaching the face edges, softly arched upper lids`。`reaching the face edges` は横幅を、`softly arched` は縦の開きを広げている疑いがある。
+- 目標と70周目の顔: `private/runs/2026-12-25-backlit-cel-70/face-vs-target.jpg` (左が目標)。70周目は、片目の横幅が約1割広く、縦の開きが約4割大きく、目の間が狭い。数値は89周目の `record.md` にある。
+- 89周目 (1枚): 目の行を `Eyes small for an anime face, relaxed and warm, each a low, soft leaf shape, gently drooping at the outer end.` に替えた。縦の開きと目の間は、目標との差の半分ほどが縮まった。片目の横幅は動いていない。虹彩は70周目より後退したが、揺れとは分けられない。ユーザーの判定待ち。
 - 同じ文面でも、髪・顎・目尻の赤み・光の形は1枚ごとに変わる (83周目)。1枚の差を文面の効果と決めつけない。有力な文面は2枚を追加し、3枚で見る。
 
 目の大きさについて、過去に試した表現。
 
 | 表現 | 結果 |
 | --- | --- |
-| `Eyes small for an anime face, relaxed and warm` と `a low, soft leaf shape, drooping at the outer end` (32周目) | 小さく柔らかくなった。副作用は見えていない。今の見出しの構成では未確認 |
+| `Eyes small for an anime face, relaxed and warm` と `a low, soft leaf shape, drooping at the outer end` (32周目) | 小さく柔らかくなった。今の見出しの構成でも、89周目に縦の開きが下がった |
 | `Small, gentle tareme eyes` (65周目) | 目つきが柔らかくなる。輪郭の変更と同時に試したため、間延びの原因は分けていない |
 | `Small, narrow, wide-set eyes` (58・59周目) | 上まぶたが平らになり、意地悪な目つきになる |
 | `shallow eyes` と `heavy low upper lids` (80〜82、88周目) | 縦の開きは下がる。88周目では、光がハートに近い形になり、桃色の化粧が入った |
