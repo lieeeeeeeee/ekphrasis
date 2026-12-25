@@ -189,7 +189,10 @@
 | `broken into splashes by dark swirls` と `Vivid iris-colored light smears spilling past both lower corners` | 光が花の形になり、目尻に桃色のアイラインが付く | どちらの文が花にしたかは分けていない | 候補 | `runs/2026-12-25-backlit-cel-71` |
 | `Perfectly circular irises, as wide as they are tall, top and bottom hidden behind the lids` | 虹彩が横に広く丸くなる | 丸い瞳孔となめらかな光が戻り、不定形の光が消える | 候補 | `runs/2026-12-25-backlit-cel-73` |
 | `Wide, shallow eye openings` と `Large round irises, much bigger than the eye opening, cropped by both lids to a broad horizontal band` | 縦長に見えた虹彩が、まぶたに切られた正円に見える。暗い地と光の塊は残る | 虹彩の幅が目標より広くなる | 候補 | `runs/2026-12-25-backlit-cel-74` |
-| `Modest round irises, upper and lower thirds hidden behind the lids, only a short, wide middle band showing between near-vertical side rims` | 虹彩の幅が目標に近づき、正円に見える | 目の開きの高さは変わらない | 候補 | `runs/2026-12-25-backlit-cel-75` |
+| 虹彩の文に `perfectly circular` の1語を差し込む | 効かない。縦長のまま | 大きな瞳孔が出る | 候補 | `runs/2026-12-25-backlit-cel-78` |
+| `Wide, squat, disc-shaped irises, slightly broader than tall` | 虹彩の幅が広がる | 縁の弧は縦長のまま | 候補 | `runs/2026-12-25-backlit-cel-79` |
+| `heavy low upper lids in a soft curve` と `Round irises, as wide as they are tall, the low upper lid covering the top half` | まぶたに切られた丸に見え、左右に太い弧が出る | 目尻に赤いアイラインが付く | 候補 | `runs/2026-12-25-backlit-cel-80` |
+| `Modest round irises, upper and lower thirds hidden behind the lids, only a short, wide middle band showing between near-vertical side rims` | 虹彩の幅が目標に近づく | 目の開きの高さは変わらず、縁の弧は縦長のまま | 候補 | `runs/2026-12-25-backlit-cel-75` |
 | `One low, wide splash of pale glowing light` と `dark curling notches biting deep into it from above` | 切れ込みが縦長の瞳孔になり、猫の目に見える | 光はなめらかなグラデーションになる | 候補 | `runs/2026-12-25-backlit-cel-76` |
 | `paint blobs of light floating low, scalloped, lumpy and lopsided, split left and right by dark swirls` | 光が左右に分かれ、中央がくぼむ | 丸を積んだ雲の形になり、地に渦の線が一面に入る | 候補 | `runs/2026-12-25-backlit-cel-77` |
 | `Nose reduced to one tiny dark dot` | 鼻の菱形のつやが消える | なし | 候補 | `runs/2026-12-25-backlit-cel-66`、`runs/2026-12-25-backlit-cel-67` |
