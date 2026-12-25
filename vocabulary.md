@@ -188,6 +188,7 @@
 | `the upper half shifted toward cool blue-violet shadow` | 虹彩の地が、青みのある暗い紫になる | 72周目では、光が橙色の芯を持つなめらかな楕円に戻った。瞳が紫以外の題材では未確認 | 候補 | `runs/2026-12-25-backlit-cel-71`、`runs/2026-12-25-backlit-cel-72` |
 | `broken into splashes by dark swirls` と `Vivid iris-colored light smears spilling past both lower corners` | 光が花の形になり、目尻に桃色のアイラインが付く | どちらの文が花にしたかは分けていない | 候補 | `runs/2026-12-25-backlit-cel-71` |
 | `Perfectly circular irises, as wide as they are tall, top and bottom hidden behind the lids` | 虹彩が横に広く丸くなる | 丸い瞳孔となめらかな光が戻り、不定形の光が消える | 候補 | `runs/2026-12-25-backlit-cel-73` |
+| `Wide, shallow eye openings` と `Large round irises, much bigger than the eye opening, cropped by both lids to a broad horizontal band` | 縦長に見えた虹彩が、まぶたに切られた正円に見える。暗い地と光の塊は残る | 虹彩の幅が目標より広くなる | 候補 | `runs/2026-12-25-backlit-cel-74` |
 | `Nose reduced to one tiny dark dot` | 鼻の菱形のつやが消える | なし | 候補 | `runs/2026-12-25-backlit-cel-66`、`runs/2026-12-25-backlit-cel-67` |
 
 ## 未検証の問い
