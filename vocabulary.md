@@ -195,6 +195,7 @@
 | `small hard-edged puddles ..., irregular like spilled paint` と `Flat-painted irises` | 虹彩が、上下2色のベタ塗りになる | なし | 候補 | `runs/2026-12-25-backlit-cel-100` |
 | `Luminous iris-colored spill bleeding past both lower corners onto the eye white` | 目尻の下に、桃色の宝石のような印が付くことがある | `Soft iris-colored glow at the lower rim corners` で消える | 候補 | `runs/2026-12-25-backlit-cel-97`、`runs/2026-12-25-backlit-cel-98` |
 | 虹彩の光に `violet-pink` や `pink glow` と色を直接書く | 紫の瞳では目標の色になる | 緑の瞳に、桃色の粒と赤い瞳孔が出る。`a vivid, paler tint of the same iris color` と `its cooler neighbor hue` に替えると漏れが止まり、紫の瞳の質も落ちない | 候補 | `runs/2026-12-25-backlit-cel-94`、`runs/2026-12-25-backlit-cel-107`、`runs/2026-12-25-backlit-cel-108` |
+| `shoulder line only slightly wider than the head, sloping steeply down from the neck, small shoulder caps`、または `head slightly large for the body, narrow sloping shoulders tucked in close beneath it` | 効かない。肩幅は顔の2.0〜2.15倍のまま (目標は1.8倍) | 題材に `both arms straight down` とある場合。比率の文では、目が少し大きく開いた | 候補 | `runs/2026-12-25-backlit-cel-109`、`runs/2026-12-25-backlit-cel-110` |
 | `Petite inverted-egg face` の1行だけで輪郭を書き、`Short, wide lower face`・`wide-set eyes`・`broad empty cheeks` を消す | 横に広い顔が一度で細くなる | 角ばった線の指定と併用すると、顎がV字に尖る | 候補 | `runs/2026-12-25-backlit-cel-63` |
 | 輪郭の1行に `round chin tip, nose and mouth gathered high beneath the eyes` を足す | 効かない | 顔がまた横に広がり、目が横に長くなる | 候補 | `runs/2026-12-25-backlit-cel-64` |
 | `Petite, soft egg-shaped face` と `Small, gentle tareme eyes` | 細さを保ったまま顎先が丸くなり、目つきが柔らかくなる | 鼻と口が低く、間延びする | 候補 | `runs/2026-12-25-backlit-cel-65` |
