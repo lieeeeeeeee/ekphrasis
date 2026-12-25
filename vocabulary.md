@@ -29,6 +29,7 @@
 | 部品の寸法と配置を文で説明し、指摘のたびに足す (134行・約1200語) | 個々のズレは動くが、仕上がりの質が低いままになる。別のキャラで特に崩れる | なし | 確認済み | `runs/2026-12-24-backlit-cel-50` |
 | 画法の用語を、`[LINEWORK]` などの見出しごとに短く並べる (約200〜300語) | 仕上がりの質が大きく上がり、別のキャラでも崩れない | 題材の文も、位置・割合・色番号を外して数文に縮めた場合 | 確認済み | `runs/2026-12-24-backlit-cel-51`、`runs/2026-12-24-backlit-cel-56` |
 | 日本語の1段落の題材を、英語の9見出し (`[FASHION]`・`[COMPOSITION]` など) に書き直す | 衣装の部品の大きさと構図が目標に近づく。絵柄は変わらない | 驚いた顔の題材で、漫画の記号が1つ出た | 候補 | `runs/2026-12-24-backlit-cel-57` |
+| 858語まで増えた STYLE を、1行60字以内の画法の用語へ圧縮する (約270語) | 髪の束の重なりと動きが良くなり、同じ文面の画像どうしがそろう | 圧縮で消えた特徴 (白飛び・彩度・瞳の割れた光) は消える。明暗と色は用語の入れ替えで戻る | 確認済み | `runs/2026-12-26-backlit-cel-118`、`runs/2026-12-26-backlit-cel-120` |
 | `Large quiet masses against small sharp ink accents, selective detail` | 描き込みの均一さが減り、髪と肌の面が広く残る | 均一なセル塗りと顔の指定を消し、STYLE を丸ごと書き直した周での結果 | 候補 | `runs/2026-12-24-backlit-cel-58` |
 
 ## 線
@@ -122,6 +123,8 @@
 | `overexposed background` と `a third burns to white` | 背景が白く飛び、髪・頬・服に白い縁が付く | 目標より逆光が強く見える | 確認済み | `runs/2026-12-24-backlit-cel-46` |
 | `Soft, even light fills the whole figure from the front` と `No glowing rim or halo runs around the figure` | 白い縁と白飛びが消える | 背景の白が目標より減り、少しくすむ | 確認済み | `runs/2026-12-24-backlit-cel-48`、`runs/2026-12-24-backlit-cel-50` |
 | `Unspecified hair and eyes default to natural brown` | 髪色を書かない題材で、髪と瞳が紫に寄る漏れが止まる | なし | 候補 | `runs/2026-12-24-backlit-cel-56` |
+| `High-key backlight` と `overexposed melted background` | 白飛びと肌の明るさが出る | 彩度が0.28から0.21へ、ほぼ黒が1%前後へ落ちる。`Bright backlight` と `bright melted background` に替えると、白を保って色が戻る | 確認済み | `runs/2026-12-26-backlit-cel-119`、`runs/2026-12-26-backlit-cel-120` |
+| `Punchy contrast, clipped whites, solid inky blacks` と `Rich, saturated local color` | 短い文面で、黒・白・彩度が目標に並ぶ | 2つを同時に試した | 確認済み | `runs/2026-12-26-backlit-cel-120` |
 | `Strong backlight, exposure set for the shaded side` | 腕と肩に広い白飛びが出る | 肌と髪が灰色に濁る | 候補 | `runs/2026-12-24-backlit-cel-58` |
 | `Bright airy backlight, strong bounce light filling the face and skin` と `Skin stays the palest, cleanest tone after white` | 腕の白飛びを残したまま、肌が明るく澄む | 墨を増やす指定と併用すると、白飛びが硬い板になる | 候補 | `runs/2026-12-24-backlit-cel-59`、`runs/2026-12-24-backlit-cel-60` |
 | `Cool periwinkle light spill over one side of the hair` | 髪の片側が青紫に移る | `tint` と書くと、境目のある別の色に見える。金髪の題材にも青紫が入る | 確認済み | `runs/2026-12-24-backlit-cel-59`、`runs/2026-12-24-backlit-cel-62`、`runs/2026-12-25-backlit-cel-63` |
@@ -224,6 +227,8 @@
 | `Modest round irises, upper and lower thirds hidden behind the lids, only a short, wide middle band showing between near-vertical side rims` | 虹彩の幅が目標に近づく | 目の開きの高さは変わらず、縁の弧は縦長のまま | 候補 | `runs/2026-12-25-backlit-cel-75` |
 | `One low, wide splash of pale glowing light` と `dark curling notches biting deep into it from above` | 切れ込みが縦長の瞳孔になり、猫の目に見える | 光はなめらかなグラデーションになる | 候補 | `runs/2026-12-25-backlit-cel-76` |
 | `paint blobs of light floating low, scalloped, lumpy and lopsided, split left and right by dark swirls` | 光が左右に分かれ、中央がくぼむ | 丸を積んだ雲の形になり、地に渦の線が一面に入る | 候補 | `runs/2026-12-25-backlit-cel-77` |
+| `Water-caustic light pooled low`、または `Ragged glowing water-light patches, dark ink curls` | 効かない。割れた光が出ず、なめらかな2色の虹彩になる | - | 候補 | `runs/2026-12-26-backlit-cel-118`、`runs/2026-12-26-backlit-cel-121` |
+| `[NEGATIVE]` に `pupils` と書く | 瞳孔は消えず、かえって4枚中3枚以上に出た | 虹彩とまつ毛の文も同時に変えた | 候補 | `runs/2026-12-26-backlit-cel-121` |
 | `Nose reduced to one tiny dark dot` | 鼻の菱形のつやが消える | なし | 候補 | `runs/2026-12-25-backlit-cel-66`、`runs/2026-12-25-backlit-cel-67` |
 
 ## 未検証の問い
