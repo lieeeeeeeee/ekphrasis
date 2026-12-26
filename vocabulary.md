@@ -73,6 +73,7 @@
 | 上の行の毛先を `Ends raveling like silk thread into single fine hairs` に替え、`long shallow windswept arcs` と `Fine strand lines running the full length of each sheet` を足す | 広い面の中に長い筋が通り、毛先が一本ずつほどける。抜けと前髪の面も残る | 浮いた細い毛がやや多く、毛先で淡い桃色になる | 候補 | `runs/2026-12-26-backlit-cel-161` |
 | 上の行の毛先を `a few single hairs apart`、`Loose hairs few, darker than the sheets` に弱め、筋と影の行を1行にまとめる | 浮いた毛が減り、髪に近い色になる | 幅の広い尖った束に戻る | 候補 | `runs/2026-12-26-backlit-cel-162` |
 | 161周目の文面を、別の人物・静物・風景の題材に使う | 色と逆光は共通して出る | 外側の輪郭が均一に太い黒になり、小物と背景に写実的な質感と細かい描き込みが付く。瞳の描き方もそろわない | 候補 | `runs/2026-12-26-backlit-cel-163` |
+| `Thin, crisp, near-black pen lineart, delicate sketchy taper`、`Outer contours as thin as interior lines, on figure and objects alike`、`Weight from black shadow shapes, not from outlines` と、`[NEGATIVE]` の `Thick outlines, bold silhouette contours` | 別の題材に出ていた太い黒の輪郭と、布の斜線が消える | ほぼ黒とほぼ白の面積が減る。`extreme thick-to-thin tapering` と `Brushy dark contour` を消した場合 | 候補 | `runs/2026-12-26-backlit-cel-164` |
 | `Bold expressive ink drawing, rough brush-pen strokes` と `Solid black ink pooled in overlaps` | ほぼ黒の面積が3倍に増え、髪の奥に黒が入る | 肌の輪郭まで均一に濃くなり、白飛びが減る | 候補 | `runs/2026-12-24-backlit-cel-60` |
 | 線は細い下描き風とし、墨を `lashes, mouth, jaw corner, ears` に限る | 口が、太さの揺れる筆の輪郭になる | もやの出た周での結果。もやを消した62周目では弱まる | 候補 | `runs/2026-12-24-backlit-cel-61`、`runs/2026-12-24-backlit-cel-62` |
 | `Angular, faceted turns` を絵柄全体に書く | 輪郭が角ばる | 顎まで尖る。`in hair and cloth only` と限ると、顎が丸くなる | 候補 | `runs/2026-12-25-backlit-cel-63`、`runs/2026-12-25-backlit-cel-65` |
