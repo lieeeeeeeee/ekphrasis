@@ -2,22 +2,23 @@
 
 ## 状態
 
-土台は、ユーザーが157周目で採用した `runs/2026-12-26-backlit-cel-157/variants/swirled-iris.txt`。`styles/` にはまだ保存していない。
+ユーザーが採用した土台は、157周目の `runs/2026-12-26-backlit-cel-157/variants/swirled-iris.txt`。毛先を直した候補は、161周目の `runs/2026-12-26-backlit-cel-161/variants/silk-ends.txt` で、ユーザーの判定を待っている。`styles/` にはまだ保存していない。
 
 - 題材: `private/subjects/v115-content.txt`。
-- 見る画像: `private/runs/2026-12-26-backlit-cel-157/` の `hair-ends.jpg` (左上と右下が目標、残りが157周目の4枚の毛先) と `set.jpg` (左上から右へ、目標・156周目の3枚目・157周目の4枚)。
+- 見る画像: `private/runs/2026-12-26-backlit-cel-162/` の `rounds-hair-ends.jpg` と `rounds.jpg` (どちらも左上から右へ、目標・157周目の2枚目・158〜162周目)。
+- 158〜162周目は、`v115-content` で1枚ずつの結果。別の題材では試していない。
 
 ## 次にやること
 
-1. 157周目から、毛束感を弱め、毛先に細い毛の一本一本が見えるようにする (ユーザーの指示)。
-   - 並べて見た差: 157周目は、束が平塗りのリボンになり、三角の影と尖った先で終わる。目標は、束の中に毛流れに沿う細い筋が通り、髪と同じ色の1本ずつの毛が束から離れて、間の背景にかかる。
-   - 束を強めている見込みの行: `Slim flat locks fanning apart, background showing between`、`Black ink wedges at lock roots, solid clear-edged tips`、`Sleek, lightweight hair, slab bangs, few flyaways`、`Cel-shaded hair and cloth, tapered blade-shaped shadows`、`[NEGATIVE]` の `glossy hair streaks`。
-   - 保つもの: 髪の軽さと束の間の抜け (153周目)、髪の奥の黒 (154周目)、面のままの前髪。
-   - 過去の副作用: 細い束と毛流れの線を増やす文では、前髪の毛先まで割れた。`stray flyaways` の153周目では、細い毛が白くかすんだ。`vocabulary.md` の「線」を見る。
+1. 161周目の毛先の判定をユーザーから受ける。
+   - 毛が多すぎると言われたら: 161周目から、筋の2行 (`Fine strand lines running the full length of each sheet`、`Hair shadows as long thin streaks following the flow`) を残したまま、浮いた毛の行だけを弱める。両方を同時に変えた162周目では、幅の広い束に戻った。
+   - 毛束感がまだ強いと言われたら: 158周目の `Long hair drawn in fine strands` を戻し、前髪は `broad flat slab bangs` で面に保つ。
 2. 合格したら、`docs/loop.md` の「終了」の2と3に従う。名前はユーザーが決める。
 
 ## 残る差
 
+- 161周目は、毛先の浮いた毛が髪より淡い桃色になる。目標は髪と同じか濃い色。
+- 161・162周目は、ほぼ白が10.8%と8.2% (目標13.8%)。1枚ずつなので、揺れとは分けていない。
 - 虹彩の光が渦で割れず、下に溜まる半円になる。下まぶたの白い粒が出ない。
 - 目尻のくさび形が、4枚中1枚に残る。
 - 線が目標より硬く均一。細かい粒子は出ない (書くと紙のざらつきになる)。
