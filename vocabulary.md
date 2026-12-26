@@ -34,6 +34,8 @@
 | `Large quiet masses against small sharp ink accents, selective detail` | 描き込みの均一さが減り、髪と肌の面が広く残る | 均一なセル塗りと顔の指定を消し、STYLE を丸ごと書き直した周での結果 | 候補 | `runs/2026-12-24-backlit-cel-58` |
 | 題材の `[COLOR]` を淡い2色と暗い1色に絞り、`[ACTING]` に身を乗り出す姿勢、`[COMPOSITION]` に見下ろす画角・頭頂の切れ・端へ流れる布、`[BACKGROUND]` に大きな縞の壁と物1つを書く | 絵柄の文を変えずに、画面の流れと広い面が出て、合格した画像に近づく | 籠とパンの質感は残る | 候補 | `runs/2026-12-26-backlit-cel-169` |
 | 題材の `[LINEWORK APPLICATION]` と `[FASHION]` で、質感のある素材 (パンの皮、籠、ニット) を、平らな模様 (フリル、ギンガム、縞) に替える | 服の質感が消え、面が平らになる | これだけでは、背景と構図の印象は変わらない | 候補 | `runs/2026-12-26-backlit-cel-169` |
+| 題材から `[LINEWORK APPLICATION]` (`Fine interior detailing for bread crusts, basket weave and apron stitching` と部位ごとの線の色) を丸ごと外す | 籠の編み目、縫い目、パンの皮の質感が平らになる | 輪郭の太さは変わらない | 候補 | `runs/2026-12-27-backlit-cel-190` |
+| 上の行に加えて、題材の配色を淡くし、身を乗り出す姿勢、見下ろす画角、端へ流れる布、縞の壁と棚1つを書く | 黄色い色かぶりと説明的な背景が消え、元の題材の明るさと彩度に並ぶ | どの見出しが効いたかは分けていない | 候補 | `runs/2026-12-27-backlit-cel-195` |
 
 ## 線
 
@@ -109,6 +111,10 @@
 | `Heavy lens blur on the whole background, wide feathered edges, soft bokeh` と `Background lettering and small objects blurred beyond recognition` | 人物の背景が写真のようにぼけ、文字もにじむ | 人物のいない遠景では効かない | 確認済み | `runs/2026-12-26-backlit-cel-179`、`runs/2026-12-26-backlit-cel-180`、`runs/2026-12-26-backlit-cel-181` |
 | `Ink on the figure and foreground only, background entirely lineless` と `Background as an out-of-focus 85mm f/1.2 photograph, focus locked on the face`、`Every background edge smeared into a wide gradient, shapes reduced to glowing color patches`、`Background lettering reduced to faint, pale smudges` | 上の行より背景のぼけが強まり、文字が淡いにじみになる。人物の線は保たれる | `Ink on the figure` を含む187周目で、紫の髪の題材の顎の線が太い黒になった。明るい庭の背景で、ほぼ白の面積が減った。1枚ずつなので揺れとは分けていない | 確認済み | `runs/2026-12-27-backlit-cel-187` |
 | 上の行の `Ink on the figure and foreground only` を外し、`Small solid black ink accents only in the deepest hair hollows and under cloth` と `Smooth jawline, hair-thin sepia-brown contour, fading out in places` を書く | 太い黒だった顎の線が、細い焦げ茶に戻る。金髪の線も茶になる | ほぼ黒の面積が減る。褐色の肌では顎の線が黒いまま。`fading out in places` と書いても途切れない。3行を同時に変えた | 候補 | `runs/2026-12-27-backlit-cel-189` |
+| 上の行の細い線の指定を顎の行から外し、`Outer contours hair-thin, as thin as interior lines, on figure, clothing and props alike, broken here and there` と `Contour color one shade deeper than the surface it borders, sepia on any skin tone` を書く | 短く横に広がった顔の形が戻る。褐色の肌の題材でも輪郭が細い焦げ茶になる | 髪の奥とまつ毛の黒が消え、ほぼ黒が0.1%まで減る | 候補 | `runs/2026-12-27-backlit-cel-191` |
+| 上の行に `Black as filled shadow shapes, never as outlines: solid ink pooled where hair falls behind the neck and ears, in the roots of tied or parted hair, in the deepest cloth folds`、`Black upper lashes` を書き、線の色を `in a very dark shade of the surface they border` にする | 輪郭は細いまま、髪の奥とまつ毛の黒が戻る。3題材で同じ | - | 確認済み | `runs/2026-12-27-backlit-cel-192` |
+| `Cool, clear daylight white balance in every scene` と、`[NEGATIVE]` の `yellow-orange color cast, golden glow, sepia tint` | ほとんど効かない。茶と黄の多い題材の色かぶりが残る | - | 候補 | `runs/2026-12-27-backlit-cel-193` |
+| `Background pared down to three or four large, flat, pale color masses` と `Repeated background objects fused into one pale, blurred shape, far lighter than the figure` | 題材に棚・窓・ランプとある背景は減らない | 背景の白が灰青に濁る | 候補 | `runs/2026-12-27-backlit-cel-194` |
 | `Flat, untextured cel color on every surface, one shadow tone`、`Props and ornaments simplified to a few plain shapes`、`Large-aperture blur behind the figure: big, soft, bright color patches, no readable outlines` と、`[NEGATIVE]` の `Material texture, intricate ornament, busy patterns, crowded detail` | 小物の質感と柄が減り、背景が大きなぼけになる。境目の密度が17.3%から11.5%へ下がる | 髪にも効き、筋とほどける毛先が消えて平塗りのリボンになる。白飛びと黒が減る | 確認済み | `runs/2026-12-26-backlit-cel-165`、`runs/2026-12-26-backlit-cel-168` |
 
 ## 光・色
