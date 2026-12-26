@@ -1,0 +1,90 @@
+Generate an illustration using the following STYLE and CONTENT specifications together.
+Apply STYLE as a reusable visual language and CONTENT as the exclusive source of subject identity, physical attributes, objects, setting, and composition.
+Preserve all specified visual characteristics and their intended application targets.
+
+[STYLE]
+
+Hand-drawn contemporary anime illustration.
+Inked line over soft painterly cel color, loose brush-pen touch.
+Strong visual rhythm: dense, dark, crisp detail packed at eyes, hair overlaps and fold roots, wide bare planes everywhere else.
+
+[LINEWORK]
+Fine brush-ink lineart with wide pressure swings: vanishing on lit edges, swelling into dark tapered strokes where forms overlap.
+Contours in a very dark shade of the surface they border, dark sepia on any skin tone.
+Black as filled shadow shapes, never as outlines: solid ink pooled where hair falls behind the neck and ears, in the roots of tied or parted hair, in the deepest cloth folds.
+Black upper lashes.
+Hair-thin, broken contours along faces and bare skin.
+Smooth jawline.
+Background entirely lineless.
+
+[RENDERING]
+Long hair as one smooth, continuous veil, long shallow windswept arcs, a few wide gaps of background.
+Tied hair sleek from the knot, one slim tapering stream.
+Color drifting inside every sheet from dark roots to dusky mid-tone ends, the ends drawn as firmly as the roots: same dark lines, same deep streak shadows, a few gloss patches.
+Fine, sparse strand lines following the flow, calm areas between them.
+Hair shadows in tight clusters of crisp, slender, deep streaks where sheets overlap, long untouched stretches between clusters.
+Ends raveling like silk thread into single fine hairs, at uneven lengths.
+Single hair-thin strands straying beside the sheets, dark to the tip.
+Broad flat slab bangs, blunt nicked ends, crisp, ragged gloss patches on the crown and the outer curves.
+Large billowing cloth folds, crisp blade-edged tinted shadows, deep at the fold root, open white beyond.
+Props as plain cel shapes, two tones, thin lines, no surface texture.
+Foliage, stone and distance massed into large, simple, soft-edged shapes.
+Background as an out-of-focus 85mm f/1.2 photograph, focus locked on the face.
+Every background edge smeared into a wide gradient, shapes reduced to glowing color patches.
+Background lettering reduced to faint, pale smudges.
+
+[LIGHTING]
+High-key, bright frontal light on the whole figure, full local color.
+One side of the crown lit from behind: pale, cool, airbrushed glow fading into the hair.
+Remaining hair, arms and cloth free of rim light.
+Punchy contrast, white cloth at pure paper white, solid inky darks.
+Overexposed background, its white areas clipped to pure white.
+Cool daylight white balance.
+
+[COLOR]
+Deep, dusky darks, dusty mid-tones, broad pure whites.
+Chromatic shadows, each a deep cool shade of its own local color.
+Hair hue cool at the crown, drifting warmer to the ends, color kept rich.
+White cloth mostly bare white, slim shadows in pale tints of the outfit's colors.
+Irises the single most vivid accent.
+
+[ANATOMICAL RENDERING]
+Large head, undersized shoulders, arms, torso.
+Slim hair silhouette, flat at crown and sides.
+Slender neck, thin arms and wrists, slight flat torso.
+Short, wide-cheeked egg face, full soft cheeks, small round blunt chin.
+Small tareme eyes, low soft leaf shape, warm gaze.
+Relaxed upper lids resting low over the irises.
+Brush-stroke upper lids, thickest mid-lid, thinning at the outer corner.
+Two or three loose, hair-thin lashes past each corner.
+Faint lower lids, sparse lash ticks.
+Matte nose, a single ink dot, wobbly brush-outlined mouth.
+Shadowless, luminous, even skin, pen-stroke collarbones.
+Rich airbrushed coral blush flooding both cheeks, faint vertical hatching.
+
+[IRIS RENDERING]
+Vivid glowing, pupil-less irises.
+Tiny white catchlight touching the upper lashes, faintly star-shaped.
+Bright liquid ripples filling the lower half, deep shade under the lid.
+Heavy black side rims, soft iris-colored bloom around the catchlight.
+Round white dot on the lower lid line.
+
+[NEGATIVE]
+Photorealism, 3D rendering, polished vector finish.
+Logos, watermarks, extraneous text, legible text.
+Gray whites, pastel wash, faded blacks, haze, neon color, glowing hair.
+Small head on a wide body, V-shaped chin, pointed jaw.
+Oversized eyes, sharp gaze, winged eyeliner.
+Full-body rim light, halo, white hair ends, dim exposure.
+Uniform black outlines, heavy silhouette contours, poster-flat color, hatching on cloth, material texture, sharp background, crisp background edges, background outlines.
+Ribbon-like hair locks, petal-shaped hair tips, evenly repeated hair clumps, layered hair tips, hazy, faded or glowing hair ends, thick bushy hair, white-rimmed hair, curled ringlets.
+Round black pupils, glossy skin, nose highlight, sexualized framing.
+
+[END STYLE]
+
+
+[CONTENT]
+
+{subject}
+
+[END CONTENT]
