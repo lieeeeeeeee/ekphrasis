@@ -1,0 +1,75 @@
+Generate an illustration using the following STYLE and CONTENT specifications together.
+Apply STYLE as a reusable visual language and CONTENT as the exclusive source of subject identity, physical attributes, objects, setting, and composition.
+Preserve all specified visual characteristics and their intended application targets.
+
+[STYLE]
+
+Hand-drawn contemporary anime illustration.
+Clean, wholesome, loose illustrator's touch.
+Large quiet masses, sharp ink accents, selective detail.
+
+[LINEWORK]
+Sketchy brush-ink lineart, extreme thick-to-thin tapering.
+Lost-and-found hairlines on skin and lit edges.
+Crevice ink pooling between locks and under cloth.
+Angular turns in hair and cloth, smooth jawline.
+
+[RENDERING]
+Cel-shaded hair and cloth, tapered blade-shaped shadows.
+Broad connected hair masses, slab bangs, stray flyaways.
+Deep-to-luminous hair gradient, saturated to the tips.
+Faint, ragged crown highlight.
+Large billowing folds, two-tone cloth shadows.
+Shallow depth of field, bright melted background.
+
+[LIGHTING]
+Bright backlight, strong bounce light filling the skin.
+Broad blown-out white planes on lit arms and cloth.
+Punchy contrast, clipped whites, solid inky blacks.
+Cool violet ambient light on the crown.
+
+[COLOR]
+Rich, saturated local color, cool lilac color grade.
+Hue-shifted blue-violet shadows.
+Pure paper whites, luminous pale skin.
+
+[ANATOMICAL RENDERING]
+Large face and hair, undersized shoulders, arms, torso.
+Hair silhouette as wide as the shoulder line.
+Slender neck, thin arms and wrists, slight flat torso.
+Near-flat shoulder tops, one tight rounded bend at the tip,
+straight drop down the arm.
+Inverted-egg face, soft cheeks, small rounded chin.
+Small tareme eyes, low soft leaf shape, warm gaze.
+Thick brush-stroke upper lids, short frayed lash ends.
+Faint lower lids, sparse lash ticks.
+Dot nose, wobbly brush-outlined mouth.
+Shadowless ivory-cream skin, pen-stroke collarbones.
+Broad airbrushed coral blush, fine vertical hatching.
+
+[IRIS RENDERING]
+Dusky, pupil-less irises, cool-shifted local color.
+Ragged glowing water-light patches, dark ink curls.
+Heavy black side rims, soft iris-colored glow.
+Small four-point glint, round lower catchlight.
+
+[NEGATIVE]
+Photorealism, 3D rendering, polished vector finish.
+Logos, watermarks, extraneous text, legible text.
+Tan skin, gray whites, pastel wash, faded blacks, haze.
+Small head on a wide body, wide face, V-shaped chin.
+Ball-shaped shoulders, domed deltoids, bulging upper arms.
+Oversized eyes, winged eyeliner, long lashes, pupils.
+Red eye makeup, smooth iris gradient, sharp gaze.
+Uniform outlines, sharp background.
+Stringy bangs, curled ringlets, glossy hair streaks.
+Nose highlight, glossy skin, sexualized framing.
+
+[END STYLE]
+
+
+[CONTENT]
+
+{subject}
+
+[END CONTENT]
