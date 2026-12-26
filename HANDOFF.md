@@ -2,31 +2,30 @@
 
 ## 状態
 
-161周目の `runs/2026-12-26-backlit-cel-161/variants/silk-ends.txt` に、`v115-content` の絵柄としてユーザーが合格を出した。同じ文面をほかの題材に使うと、絵柄が変わる (163周目)。`styles/` への保存と名前決めは、絵柄がそろうまで待つ。
+161周目の `runs/2026-12-26-backlit-cel-161/variants/silk-ends.txt` に、`v115-content` の絵柄としてユーザーが合格を出した。同じ文面をほかの題材に使うと、絵柄が変わる (163周目)。164〜168周目で題材どうしは近づいたが、`v115-content` が161周目から離れた。`styles/` への保存と名前決めは、絵柄がそろうまで待つ。
 
 - 基準の画像: `private/runs/2026-12-26-backlit-cel-161/v115-content/silk-ends-1.png`。
-- 差を見る画像: `private/runs/2026-12-26-backlit-cel-163/` の `line-density.jpg` (同じ倍率の切り出し)、`subjects.jpg`、`faces.jpg`。
+- 最新の文面: `runs/2026-12-26-backlit-cel-168/variants/star-for-pupil.txt`。ユーザーの判定待ち。
+- 差を見る画像: `private/runs/2026-12-26-backlit-cel-168/` の `rounds.jpg`、`subjects.jpg`、`line-density.jpg`。
 
 ## 次にやること
 
 目的は、161周目の絵柄が、ほかの題材でも必ず統一されること (ユーザーの指示)。
 
-1. 差の大きい順に直す。
-   - 線: 外側の輪郭が均一に太い黒になる。161周目は、肌も布も細い線。
-   - 密度と写実性: 小物・布・背景に、質感と細かい描き込みが付く。161周目は、平らな面で単純に描かれる。
-   - 背景: 物の輪郭が読める。161周目は、ぼけた大きな面。
-   - 瞳: 瞳孔が出て、虹彩の下の光と十字の光が弱い。
-2. 差が一番大きい `subjects/strawberry-alice.txt` で1周1枚ずつ回し、161周目の画像と並べて見る。
-3. そろったら、`v115-content` で161周目の見え方が崩れていないかを見る。続けて `subjects/` の全題材で確かめる。
+1. 168周目の文面から、差の大きい順に直す。
+   - 髪: 細い筋と、ほどける毛先を戻す。`Flat, untextured cel color on every surface` を、肌・布・小物に限る案から試す。
+   - まつ毛と虹彩: 硬いくさびを、細い毛に割れる筆の線へ戻す。虹彩の下の光と、十字の光のにじみを強める。
+   - 頭頂部の藤色の塊: `Cool violet ambient light on the crown` を弱めるか消す。
+   - パンの皮・籠・手前の苺に残る質感を減らす。
+2. 髪は `v115-content` と `subjects/strawberry-alice.txt` の両方で見る。片方だけで進めると、もう片方が崩れる。
+3. そろったら、`subjects/` の全題材で確かめる。
 4. ユーザーの合格を受けてから、名前を決めて保存する。
 
-原因の見込み (どれも未検証):
+分かったこと:
 
-- STYLE の `[RENDERING]` は、大半が髪の行。小物と背景の描き方は、ぼけの1行しかなく、モデルの既定の描き方が出る。
-- 161周目の線の細さと背景の単純さは、題材に支えられている。`v115-content` の背景は無地の市松模様だけ。
-- 公開の題材は、`[LINEWORK APPLICATION]` の `Fine interior detailing for ...` と、多くの小物で描き込みを増やす。
-- `extreme thick-to-thin tapering`、`Brushy dark contour`、`solid inky blacks` が、輪郭を太くする。
-- 線の太さには、`vocabulary.md` の `Lines are thin but crisp and near black` と `Weight comes from black shadow shapes, not from thick outlines` が使える見込み (50周目)。
+- 太い輪郭は、線の行と `[NEGATIVE]` の書き換えで消えた (164周目)。
+- 小物と背景の描き込みは、平らな面・単純な形・大きなぼけの指定で減った (165周目)。
+- 白の面積は、背景を人物より明るくする指定で戻った (167周目)。
 
 ## 残る差
 

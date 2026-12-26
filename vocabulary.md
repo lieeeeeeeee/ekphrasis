@@ -73,7 +73,7 @@
 | 上の行の毛先を `Ends raveling like silk thread into single fine hairs` に替え、`long shallow windswept arcs` と `Fine strand lines running the full length of each sheet` を足す | 広い面の中に長い筋が通り、毛先が一本ずつほどける。抜けと前髪の面も残る | 浮いた細い毛がやや多く、毛先で淡い桃色になる | 候補 | `runs/2026-12-26-backlit-cel-161` |
 | 上の行の毛先を `a few single hairs apart`、`Loose hairs few, darker than the sheets` に弱め、筋と影の行を1行にまとめる | 浮いた毛が減り、髪に近い色になる | 幅の広い尖った束に戻る | 候補 | `runs/2026-12-26-backlit-cel-162` |
 | 161周目の文面を、別の人物・静物・風景の題材に使う | 色と逆光は共通して出る | 外側の輪郭が均一に太い黒になり、小物と背景に写実的な質感と細かい描き込みが付く。瞳の描き方もそろわない | 候補 | `runs/2026-12-26-backlit-cel-163` |
-| `Thin, crisp, near-black pen lineart, delicate sketchy taper`、`Outer contours as thin as interior lines, on figure and objects alike`、`Weight from black shadow shapes, not from outlines` と、`[NEGATIVE]` の `Thick outlines, bold silhouette contours` | 別の題材に出ていた太い黒の輪郭と、布の斜線が消える | ほぼ黒とほぼ白の面積が減る。`extreme thick-to-thin tapering` と `Brushy dark contour` を消した場合 | 候補 | `runs/2026-12-26-backlit-cel-164` |
+| `Thin, crisp, near-black pen lineart, delicate sketchy taper`、`Outer contours as thin as interior lines, on figure and objects alike`、`Weight from black shadow shapes, not from outlines` と、`[NEGATIVE]` の `Thick outlines, bold silhouette contours` | 別の題材に出ていた太い黒の輪郭と、布の斜線が消える | ほぼ黒とほぼ白の面積が減る。`extreme thick-to-thin tapering` と `Brushy dark contour` を消した場合 | 確認済み | `runs/2026-12-26-backlit-cel-164`、`runs/2026-12-26-backlit-cel-168` |
 | `Bold expressive ink drawing, rough brush-pen strokes` と `Solid black ink pooled in overlaps` | ほぼ黒の面積が3倍に増え、髪の奥に黒が入る | 肌の輪郭まで均一に濃くなり、白飛びが減る | 候補 | `runs/2026-12-24-backlit-cel-60` |
 | 線は細い下描き風とし、墨を `lashes, mouth, jaw corner, ears` に限る | 口が、太さの揺れる筆の輪郭になる | もやの出た周での結果。もやを消した62周目では弱まる | 候補 | `runs/2026-12-24-backlit-cel-61`、`runs/2026-12-24-backlit-cel-62` |
 | `Angular, faceted turns` を絵柄全体に書く | 輪郭が角ばる | 顎まで尖る。`in hair and cloth only` と限ると、顎が丸くなる | 候補 | `runs/2026-12-25-backlit-cel-63`、`runs/2026-12-25-backlit-cel-65` |
@@ -97,7 +97,7 @@
 | `Visible fine film grain, hand-inked analog imperfection` | 紙のようなざらつきが出る | 透明感と瞳の光が弱まる | 確認済み | `runs/2026-12-24-backlit-cel-55` |
 | `Luminous, translucent digital color with a glossy finish` | 透明感のある色になる | 粒子は消える | 確認済み | `runs/2026-12-24-backlit-cel-56` |
 | `translucent watercolor shadows`、`airy and pale toward the ends`、`Dazzling overexposed backlight` | 階調が柔らかくなる | 白いもやがかかり、黒と彩度が落ちる | 候補 | `runs/2026-12-24-backlit-cel-61` |
-| `Flat, untextured cel color on every surface, one shadow tone`、`Props and ornaments simplified to a few plain shapes`、`Large-aperture blur behind the figure: big, soft, bright color patches, no readable outlines` と、`[NEGATIVE]` の `Material texture, intricate ornament, busy patterns, crowded detail` | 小物の質感と柄が減り、背景が大きなぼけになる。境目の密度が17.3%から11.5%へ下がる | 髪の筋と、ほどける毛先も減る。白飛びと黒が減る | 候補 | `runs/2026-12-26-backlit-cel-165` |
+| `Flat, untextured cel color on every surface, one shadow tone`、`Props and ornaments simplified to a few plain shapes`、`Large-aperture blur behind the figure: big, soft, bright color patches, no readable outlines` と、`[NEGATIVE]` の `Material texture, intricate ornament, busy patterns, crowded detail` | 小物の質感と柄が減り、背景が大きなぼけになる。境目の密度が17.3%から11.5%へ下がる | 髪にも効き、筋とほどける毛先が消えて平塗りのリボンになる。白飛びと黒が減る | 確認済み | `runs/2026-12-26-backlit-cel-165`、`runs/2026-12-26-backlit-cel-168` |
 
 ## 光・色
 
@@ -259,6 +259,8 @@
 | 圧縮した文面に `Thick brush-stroke upper lids, dry-brush tips splitting into loose hairs` と書き、`[NEGATIVE]` の `winged eyeliner, long lashes` などの顔の禁止語を外す | 目尻のくさび形が、細い毛の束にほどける | 4枚中1枚は尖りが残る | 候補 | `runs/2026-12-26-backlit-cel-156`、`runs/2026-12-26-backlit-cel-157` |
 | `Soft-arched brush-stroke upper lids, ending at the eye corner`、`Three loose, hair-thin lashes fanning past the corner` と、`[NEGATIVE]` の `solid wedge-shaped eye corners` を書く | 効かない。くさび形が残る | 上まぶたの線が細くなる | 候補 | `runs/2026-12-26-backlit-cel-155` |
 | `pupil-less` を外し、`one continuous dark ground` で代える | 瞳孔が出る。`pupil-less` を戻すと、紫の瞳の4枚すべてで消えた | 緑の瞳では、`pupil-less` があっても出る | 候補 | `runs/2026-12-26-backlit-cel-156`、`runs/2026-12-26-backlit-cel-157` |
+| `White four-point star at the iris center in place of a pupil` と `Dusky, pupil-less irises, near-black upper half` | 緑・琥珀・赤紫の3つの瞳すべてで瞳孔が消え、十字の光が出る | 虹彩の下の光と、十字の光のにじみが弱まる | 確認済み | `runs/2026-12-26-backlit-cel-168` |
+| `Heavy black upper lash band, the boldest stroke in the picture` | まつ毛の黒が戻る | 硬く太いくさびになり、細い毛に割れない。目つきが鋭くなる | 確認済み | `runs/2026-12-26-backlit-cel-168` |
 | `Glowing puddles low in the iris, split by dark ink swirls` と `Four-point glint high in the iris, iris-colored bloom` | 十字の光が4枚とも入る。光は下に溜まる半円になり、渦では割れない | - | 候補 | `runs/2026-12-26-backlit-cel-157` |
 | `Round white dot on the lower lid line` | 効かない。下まぶたの白い粒は出ない | - | 候補 | `runs/2026-12-26-backlit-cel-157` |
 | `Nose reduced to one tiny dark dot` | 鼻の菱形のつやが消える | なし | 候補 | `runs/2026-12-25-backlit-cel-66`、`runs/2026-12-25-backlit-cel-67` |
