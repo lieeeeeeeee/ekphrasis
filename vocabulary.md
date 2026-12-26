@@ -65,6 +65,8 @@
 | `Sketchy G-pen lineart, uneven pressure, pronounced thick-to-thin tapering` | 線に手描きの荒さと強弱が出る | なし | 確認済み | `runs/2026-12-24-backlit-cel-55`、`runs/2026-12-24-backlit-cel-56` |
 | `Sleek hair in long, shallow windswept arcs, overlapping ribbon locks with stray flyaways` | 髪がまっすぐ長く流れ、細い毛が混ざる | `broad flowing ribbon locks` だけでは毛先が巻く | 確認済み | `runs/2026-12-24-backlit-cel-54`、`runs/2026-12-24-backlit-cel-55`、`runs/2026-12-24-backlit-cel-56` |
 | `Broad connected hair masses, blunt slab bangs, few large locks` | 前髪が広い面に戻る | 後ろ髪の細い束も減る | 候補 | `runs/2026-12-24-backlit-cel-58`、`runs/2026-12-24-backlit-cel-59` |
+| 圧縮した文面に `Sleek, lightweight hair, slab bangs`、`Slim flat locks fanning apart, background showing between`、`Slim hair silhouette, flat at crown and sides` と、`[NEGATIVE]` の `Thick bushy hair` を書く | 背中に広がる髪の束が細くなり、間から背景がのぞく。頭まわりの膨らみも減る。前髪は面のまま残る。肩幅は広がらない | ほぼ黒の面積が3分の1以下に減り、毛先に白い縁が付いてかすむ | 候補 | `runs/2026-12-26-backlit-cel-153` |
+| 前の行の文に `few flyaways`、`Black ink wedges at lock roots, solid clear-edged tips` と、`[NEGATIVE]` の `white-rimmed hair` を足す | 束の細さを保ったまま、ほぼ黒の面積が目標に並び、毛先が締まる | 細い毛の白い縁は、まれに残る | 候補 | `runs/2026-12-26-backlit-cel-154` |
 | `Bold expressive ink drawing, rough brush-pen strokes` と `Solid black ink pooled in overlaps` | ほぼ黒の面積が3倍に増え、髪の奥に黒が入る | 肌の輪郭まで均一に濃くなり、白飛びが減る | 候補 | `runs/2026-12-24-backlit-cel-60` |
 | 線は細い下描き風とし、墨を `lashes, mouth, jaw corner, ears` に限る | 口が、太さの揺れる筆の輪郭になる | もやの出た周での結果。もやを消した62周目では弱まる | 候補 | `runs/2026-12-24-backlit-cel-61`、`runs/2026-12-24-backlit-cel-62` |
 | `Angular, faceted turns` を絵柄全体に書く | 輪郭が角ばる | 顎まで尖る。`in hair and cloth only` と限ると、顎が丸くなる | 候補 | `runs/2026-12-25-backlit-cel-63`、`runs/2026-12-25-backlit-cel-65` |
@@ -243,6 +245,11 @@
 | `paint blobs of light floating low, scalloped, lumpy and lopsided, split left and right by dark swirls` | 光が左右に分かれ、中央がくぼむ | 丸を積んだ雲の形になり、地に渦の線が一面に入る | 候補 | `runs/2026-12-25-backlit-cel-77` |
 | `Water-caustic light pooled low`、または `Ragged glowing water-light patches, dark ink curls` | 効かない。割れた光が出ず、なめらかな2色の虹彩になる | - | 候補 | `runs/2026-12-26-backlit-cel-118`、`runs/2026-12-26-backlit-cel-121` |
 | `[NEGATIVE]` に `pupils` と書く | 瞳孔は消えず、かえって4枚中3枚以上に出た | 虹彩とまつ毛の文も同時に変えた | 候補 | `runs/2026-12-26-backlit-cel-121` |
+| 圧縮した文面に `Thick brush-stroke upper lids, dry-brush tips splitting into loose hairs` と書き、`[NEGATIVE]` の `winged eyeliner, long lashes` などの顔の禁止語を外す | 目尻のくさび形が、細い毛の束にほどける | 4枚中1枚は尖りが残る | 候補 | `runs/2026-12-26-backlit-cel-156`、`runs/2026-12-26-backlit-cel-157` |
+| `Soft-arched brush-stroke upper lids, ending at the eye corner`、`Three loose, hair-thin lashes fanning past the corner` と、`[NEGATIVE]` の `solid wedge-shaped eye corners` を書く | 効かない。くさび形が残る | 上まぶたの線が細くなる | 候補 | `runs/2026-12-26-backlit-cel-155` |
+| `pupil-less` を外し、`one continuous dark ground` で代える | 瞳孔が出る。`pupil-less` を戻すと、紫の瞳の4枚すべてで消えた | 緑の瞳では、`pupil-less` があっても出る | 候補 | `runs/2026-12-26-backlit-cel-156`、`runs/2026-12-26-backlit-cel-157` |
+| `Glowing puddles low in the iris, split by dark ink swirls` と `Four-point glint high in the iris, iris-colored bloom` | 十字の光が4枚とも入る。光は下に溜まる半円になり、渦では割れない | - | 候補 | `runs/2026-12-26-backlit-cel-157` |
+| `Round white dot on the lower lid line` | 効かない。下まぶたの白い粒は出ない | - | 候補 | `runs/2026-12-26-backlit-cel-157` |
 | `Nose reduced to one tiny dark dot` | 鼻の菱形のつやが消える | なし | 候補 | `runs/2026-12-25-backlit-cel-66`、`runs/2026-12-25-backlit-cel-67` |
 
 ## 未検証の問い
