@@ -122,6 +122,9 @@
 | `Props and food as quick, simplified anime shorthand: one pale matte fill, one flat shadow shape, a few loose thin ink marks, large areas left blank, far less detail than the face` と、`[NEGATIVE]` の `realistic food, glossy or browned crusts` | パンの照り・粉・焼き色が消える。人物の色の移りは残る | 苺と食器の柄は細かいまま | 候補 | `runs/2026-12-27-backlit-cel-207` |
 | `only two or three big, long shadow shapes per garment, crisp on one edge, melting into the lit plane on the other, wide unbroken cloth between them` と、影の色の名指し (`yellow into apricot and coral, red into wine, green into teal, blue into indigo, white into pale lilac and pink`) | 細かく割れた布の影が大きくまとまり、黄色い布の焦げ茶の影が黄土色へ澄む | 杏色や珊瑚色までは転ばない | 候補 | `runs/2026-12-27-backlit-cel-208` |
 | 上の行に、`broad solid ink masses where hair falls behind the neck, ears and shoulders, tapering ink wedges between overlapping hair sheets` と `Hair shadows sinking to near black under every overlap, tinted by the hair color` を足す | 紫の髪で影の形が締まる | ほぼ黒の面積は増えない。紺の短い髪は灰色に寄り、色の移りが消える | 候補 | `runs/2026-12-27-backlit-cel-209` |
+| 206・208周目の行の指定を絵柄全体にかけず、`Bare skin and plain, unpatterned cloth drifting in hue`、`Plain garments gathered into a few big, long shadow shapes`、`Frills and pleats full and springy, each gather sharply shaded at its root`、`Long, deep streak shadows running through every sheet down to the tips` と部位を分ける | 長い髪の奥の黒と毛先までの影、フリルの立体感が戻る。無地の布の色の移りも残る | 全体にかけると、毛先が明るい桃色の平塗りになり、フリルとプリーツが均される | 候補 | `runs/2026-12-27-backlit-cel-210` |
+| `Airbrushed overexposure ... melting gradually into near white, no edge between them` と、`[NEGATIVE]` の `hard-edged white highlight shapes on cloth or skin` | 腕の白飛びが柔らかくなる | 黄色い服の白飛びが消え、平塗りに戻る | 候補 | `runs/2026-12-27-backlit-cel-211` |
+| 髪の色相を `drifting warmer to the ends` から `drifting to a smoky, still cool tint at the ends` に替える | 紫の髪の毛先が桃色から藤色へ移る | ほぼ黒が減ることがある。金髪の毛先の桃色は変わらない | 候補 | `runs/2026-12-27-backlit-cel-211`、`runs/2026-12-27-backlit-cel-212` |
 
 ## 光・色
 
@@ -301,6 +304,7 @@
 | `Heavy black upper lash band, the boldest stroke in the picture` | まつ毛の黒が戻る | 硬く太いくさびになり、細い毛に割れない。目つきが鋭くなる | 確認済み | `runs/2026-12-26-backlit-cel-168` |
 | `Glowing puddles low in the iris, split by dark ink swirls` と `Four-point glint high in the iris, iris-colored bloom` | 十字の光が4枚とも入る。光は下に溜まる半円になり、渦では割れない | - | 候補 | `runs/2026-12-26-backlit-cel-157` |
 | `Round white dot on the lower lid line` | 効かない。下まぶたの白い粒は出ない | - | 候補 | `runs/2026-12-26-backlit-cel-157` |
+| `Bright liquid ripples filling the lower half` を `Iris glowing brightest directly below the glint, one soft pool of light filling the lower half` に替える | 虹彩の同心円の輪と瞳孔が消え、小さな星が上まぶたの際に乗る | 琥珀では、光が丸みを帯びる | 候補 | `runs/2026-12-27-backlit-cel-213` |
 | `Nose reduced to one tiny dark dot` | 鼻の菱形のつやが消える | なし | 候補 | `runs/2026-12-25-backlit-cel-66`、`runs/2026-12-25-backlit-cel-67` |
 
 ## 未検証の問い
