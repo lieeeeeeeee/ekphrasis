@@ -30,6 +30,7 @@
 | 画法の用語を、`[LINEWORK]` などの見出しごとに短く並べる (約200〜300語) | 仕上がりの質が大きく上がり、別のキャラでも崩れない | 題材の文も、位置・割合・色番号を外して数文に縮めた場合 | 確認済み | `runs/2026-12-24-backlit-cel-51`、`runs/2026-12-24-backlit-cel-56` |
 | 日本語の1段落の題材を、英語の9見出し (`[FASHION]`・`[COMPOSITION]` など) に書き直す | 衣装の部品の大きさと構図が目標に近づく。絵柄は変わらない | 驚いた顔の題材で、漫画の記号が1つ出た | 候補 | `runs/2026-12-24-backlit-cel-57` |
 | 858語まで増えた STYLE を、1行60字以内の画法の用語へ圧縮する (約270語) | 髪の束の重なりと動きが良くなり、同じ文面の画像どうしがそろう | 圧縮で消えた特徴 (白飛び・彩度・瞳の割れた光) は消える。明暗と色は用語の入れ替えで戻る | 確認済み | `runs/2026-12-26-backlit-cel-118`、`runs/2026-12-26-backlit-cel-120` |
+| 体の一部の輪郭を、線の動き (平らに伸びる、曲がる、まっすぐ落ちる) で説明する | 用語では動かない形が動く | 衣装の形や体のつながりまで変わり、不自然になる | 候補 | `runs/2026-12-26-backlit-cel-133`、`runs/2026-12-26-backlit-cel-146` |
 | `Large quiet masses against small sharp ink accents, selective detail` | 描き込みの均一さが減り、髪と肌の面が広く残る | 均一なセル塗りと顔の指定を消し、STYLE を丸ごと書き直した周での結果 | 候補 | `runs/2026-12-24-backlit-cel-58` |
 
 ## 線
@@ -208,7 +209,7 @@
 | 圧縮した文面に `Large face and hair, undersized shoulders, arms, torso`、`Hair silhouette as wide as the shoulder line`、`Slender neck, thin arms and wrists, slight flat torso` と、`[NEGATIVE]` の `Small head on a wide body` を書く | 顔と比べた肩幅が2.5倍から2.2倍へ縮み、胴が薄くなる (目標は1.8倍) | 袖の膨らんだ金髪の題材では、縮んだとは言えない。遠近の用語を足しても変わらない | 候補 | `runs/2026-12-26-backlit-cel-127`、`runs/2026-12-26-backlit-cel-128` |
 | 圧縮した文面に、117周目の頭・首・肩・腕の説明文5行をそのまま戻す | 顔と比べた肩幅が2.5倍から2.0倍へ縮む | 約55語増える。1.9〜2.2倍と、1枚ごとの差が大きい | 候補 | `runs/2026-12-26-backlit-cel-126` |
 | 圧縮した文面に `Shoulder contour breaks at one sharp corner, then drops in a straight line down the arm` と、`[NEGATIVE]` の `Ball-shaped shoulders, domed deltoids, bulging upper arms` を書く | 4枚とも肩先が角で折れ、腕がまっすぐ細く落ちる。肩幅は広がらない | ユーザーは「カクカクすぎる」と不採用。禁止の行を外すと、はっきりした角は4枚中2枚に減る | 候補 | `runs/2026-12-26-backlit-cel-133`、`runs/2026-12-26-backlit-cel-136` |
-| 圧縮した文面に `Compact, softly turned shoulders, slim arms` と、`[NEGATIVE]` の `Bulky shoulders, thick upper arms` を書く | 肩が小さくまとまり、角が立たない。膨らんだ袖も自然な形になる | 肩先に丸みは残る | 候補 | `runs/2026-12-26-backlit-cel-150`、`runs/2026-12-26-backlit-cel-152` |
+| 圧縮した文面に `Compact, softly turned shoulders, slim arms` と、`[NEGATIVE]` の `Bulky shoulders, thick upper arms` を書く | 肩が小さくまとまり、角が立たない。膨らんだ袖も自然な形になる | ユーザーは「体の構造が変になった」と不採用。肩先に丸みは残る | 候補 | `runs/2026-12-26-backlit-cel-150`、`runs/2026-12-26-backlit-cel-152` |
 | 同じ `[NEGATIVE]` と `Willowy frame, dainty shoulders, slim arms` か `Lithe, fine-boned build, neat slim shoulders` を書く | 角は立たないが、肩の丸みが150周目より大きい | - | 候補 | `runs/2026-12-26-backlit-cel-149`、`runs/2026-12-26-backlit-cel-151` |
 | `sharp ink accents` と `Pure paper whites, luminous pale skin` を戻す | ほぼ黒が平均1.5%から3.3%へ、ほぼ白が平均12.0%から14.6%へ戻る (目標は3.2%と13.8%) | - | 候補 | `runs/2026-12-26-backlit-cel-152` |
 | 同じ `[NEGATIVE]` と `Shoulder top runs nearly flat out to the tip, turns down in one tight rounded bend, then drops in a straight line down the arm` を書く | 肩の上が平らに伸び、先端で小さく曲がり、腕がまっすぐ落ちる。角は立たない。ユーザーが選んだ肩に、8枚中6枚がそろう | ユーザーは「少し角ばっている」「服をきたら衣装が変」と不採用。残りは少し丸い。`Near-flat shoulder tops, one tight rounded bend at the tip, straight drop down the arm` へ短くすると、丸みが戻る。`[LINEWORK]` に置いても効かない | 候補 | `runs/2026-12-26-backlit-cel-143`、`runs/2026-12-26-backlit-cel-145`〜`148` |
