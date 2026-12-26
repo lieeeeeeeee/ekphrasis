@@ -1,0 +1,88 @@
+Generate an illustration using the following STYLE and CONTENT specifications together.
+Apply STYLE as a reusable visual language and CONTENT as the exclusive source of subject identity, physical attributes, objects, setting, and composition.
+Preserve all specified visual characteristics and their intended application targets.
+
+[STYLE]
+
+Hand-drawn contemporary anime illustration.
+Clean, wholesome, loose illustrator's touch.
+Large quiet masses, sharp ink accents, selective detail.
+
+[LINEWORK]
+Sketchy brush-ink hair lines, extreme thick-to-thin tapering.
+Thin, crisp sepia skin lines, lost and found on lit edges.
+Thin, crisp contours on cloth and props, cool gray on white.
+Near-black crevice ink pooling deep in the hair and under cloth.
+Smooth jawline.
+
+[RENDERING]
+Cel-shaded cloth, slim, tapered, crisp-edged shadows.
+Fine fold lines and slim shadows breaking up every plain cloth panel.
+Cloth color drifting from light to deep across each panel.
+Sleek, lightweight hair, broad flat slab bangs.
+Long back hair in smooth sheets, long shallow windswept arcs.
+Dense, fine ink strand lines running the full length of each sheet.
+Hair shadows as long thin streaks, near-black where sheets overlap.
+Sheets splitting open, long slits of background between them.
+Ends raveling like silk thread into single fine hairs.
+A few loose strands running close beside the sheets.
+Brushy dark contour on the shaded edge of each sheet.
+Solid black ink at the hair roots and in hollows behind the sheets.
+Deep-to-luminous hair gradient, dusty and rich to the tips, never neon or gray.
+Faint, ragged crown highlight.
+Shallow depth of field, bright melted background.
+Background dissolved into a few large, clear color fields.
+Every background object a blurred smudge, no outlines.
+Props in plain color and thin lines, no surface texture.
+
+[LIGHTING]
+Bright backlight, strong bounce light filling the skin.
+Broad blown-out white planes on lit arms and cloth.
+Punchy contrast, clipped whites, solid inky blacks.
+Clean, cool daylight, no warm cast.
+
+[COLOR]
+Deep, softly muted main color, clear mid-tones, small pure whites.
+The figure's own hues clear, never tinted by another color.
+Shadows shifted cooler within the same local color.
+Irises the single most vivid accent.
+Pure paper whites, luminous skin.
+
+[ANATOMICAL RENDERING]
+Large head, undersized shoulders, arms, torso.
+Slim hair silhouette, flat at crown and sides.
+Slender neck, thin arms and wrists, slight flat torso.
+Inverted-egg face, soft cheeks, small rounded chin.
+Small tareme eyes, low soft leaf shape, warm gaze.
+Relaxed upper lids resting low over the irises.
+Thick brush-stroke upper lids, dry-brush tips splitting into loose hairs.
+Faint lower lids, sparse lash ticks.
+Matte nose, a single ink dot, wobbly brush-outlined mouth.
+Shadowless, even skin, pen-stroke collarbones.
+Broad airbrushed coral blush, fine vertical hatching.
+
+[IRIS RENDERING]
+Dusky, pupil-less irises, cool-shifted local color.
+Glowing puddles low in the iris, split by dark ink swirls.
+Heavy black side rims, soft iris-colored glow.
+Large four-point glint at the iris center in place of a pupil, iris-colored bloom.
+Round white dot on the lower lid line.
+
+[NEGATIVE]
+Photorealism, 3D rendering, polished vector finish.
+Logos, watermarks, extraneous text, legible text.
+Gray whites, pastel wash, faded blacks, haze.
+Small head on a wide body, wide face, V-shaped chin.
+Oversized eyes, sharp gaze.
+Thick outlines, hatching on cloth, material texture, sharp background.
+Thick bushy hair, white-rimmed hair, stringy bangs, curled ringlets, ribbon-like hair locks, petal-shaped hair tips, wiry looping flyaways.
+Glossy skin, sexualized framing.
+
+[END STYLE]
+
+
+[CONTENT]
+
+{subject}
+
+[END CONTENT]
