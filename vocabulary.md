@@ -118,6 +118,8 @@
 | `Cool, clear daylight white balance in every scene` と、`[NEGATIVE]` の `yellow-orange color cast, golden glow, sepia tint` | ほとんど効かない。茶と黄の多い題材の色かぶりが残る | - | 候補 | `runs/2026-12-27-backlit-cel-193` |
 | `Background pared down to three or four large, flat, pale color masses` と `Repeated background objects fused into one pale, blurred shape, far lighter than the figure` | 題材に棚・窓・ランプとある背景は減らない | 背景の白が灰青に濁る | 候補 | `runs/2026-12-27-backlit-cel-194` |
 | `Flat, untextured cel color on every surface, one shadow tone`、`Props and ornaments simplified to a few plain shapes`、`Large-aperture blur behind the figure: big, soft, bright color patches, no readable outlines` と、`[NEGATIVE]` の `Material texture, intricate ornament, busy patterns, crowded detail` | 小物の質感と柄が減り、背景が大きなぼけになる。境目の密度が17.3%から11.5%へ下がる | 髪にも効き、筋とほどける毛先が消えて平塗りのリボンになる。白飛びと黒が減る | 確認済み | `runs/2026-12-26-backlit-cel-165`、`runs/2026-12-26-backlit-cel-168` |
+| `Every plane of skin, cloth and props drifting in hue like the hair: light-bleached tint at one end, full local color, then a neighboring hue at the other end`、`Wide, soft overexposed patches on shoulders, upper arms and cloth crests`、影の色相を暖色は珊瑚とワイン、寒色は藍、白は藤色と桃色へ転ばせる指定 | 1色で塗られた布・肌・短い髪に色の移りと白飛びが出て、褐色の頬にも赤みが見える | 小物まで含めると、パンの照りと焼き色が写実的になる。鼻に白いつやが出ることがある。黄色い布の影には茶が残る | 確認済み | `runs/2026-12-27-backlit-cel-206` |
+| `Props and food as quick, simplified anime shorthand: one pale matte fill, one flat shadow shape, a few loose thin ink marks, large areas left blank, far less detail than the face` と、`[NEGATIVE]` の `realistic food, glossy or browned crusts` | パンの照り・粉・焼き色が消える。人物の色の移りは残る | 苺と食器の柄は細かいまま | 候補 | `runs/2026-12-27-backlit-cel-207` |
 
 ## 光・色
 
