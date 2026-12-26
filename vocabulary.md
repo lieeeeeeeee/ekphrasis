@@ -97,6 +97,7 @@
 | `Visible fine film grain, hand-inked analog imperfection` | 紙のようなざらつきが出る | 透明感と瞳の光が弱まる | 確認済み | `runs/2026-12-24-backlit-cel-55` |
 | `Luminous, translucent digital color with a glossy finish` | 透明感のある色になる | 粒子は消える | 確認済み | `runs/2026-12-24-backlit-cel-56` |
 | `translucent watercolor shadows`、`airy and pale toward the ends`、`Dazzling overexposed backlight` | 階調が柔らかくなる | 白いもやがかかり、黒と彩度が落ちる | 候補 | `runs/2026-12-24-backlit-cel-61` |
+| `Flat, untextured cel color on every surface, one shadow tone`、`Props and ornaments simplified to a few plain shapes`、`Large-aperture blur behind the figure: big, soft, bright color patches, no readable outlines` と、`[NEGATIVE]` の `Material texture, intricate ornament, busy patterns, crowded detail` | 小物の質感と柄が減り、背景が大きなぼけになる。境目の密度が17.3%から11.5%へ下がる | 髪の筋と、ほどける毛先も減る。白飛びと黒が減る | 候補 | `runs/2026-12-26-backlit-cel-165` |
 
 ## 光・色
 
