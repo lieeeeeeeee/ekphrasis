@@ -1,16 +1,12 @@
 Everyday-life character illustration, neighborhood bakery.
 
-[LINEWORK APPLICATION]
-Fine interior detailing for bread crusts, basket weave and apron stitching.
-Deep umber skin lines, blue-black hair lines, warm gray lines on white fabric.
-
 [LIGHTING]
 Morning sunlight through the shop window behind.
 
 [COLOR]
-Dominant mustard yellow and warm white, toasted bread brown.
-Soft teal background accents.
-Dark forest-green apron as the dark-mass anchor.
+Dominant butter yellow and pure white, pale cream.
+Clear soft-teal background accents.
+Dark forest-green apron and ribbons as dark-mass anchors.
 Isolated amber iris accents.
 
 [ANATOMY]
@@ -29,15 +25,18 @@ White cotton scarf tied at the neck.
 Small round gold earrings.
 
 [ACTING]
-Holding a basket of fresh bread in both arms.
-Head tilted slightly, looking at the viewer.
-Bright open-mouthed smile.
+Leaning in toward the viewer, a basket of fresh bread in both arms.
+Head tipped just a touch to one side.
+Relaxed half-lidded gaze at the viewer.
+Playful, proud toothy grin.
 
 [COMPOSITION]
-Eye-level framing from the waist up, whole head inside the frame.
-Figure right of center.
+High-angle medium framing from two steps back, background visible on both sides of the figure.
+Crown cropped by the top edge.
+Face right of center, scarf ends and apron ribbon sweeping to the left edge.
+Waist and apron receding into the lower left corner.
 Horizontal 16:9, borderless.
 
 [BACKGROUND]
-Small bakery interior.
-Wooden shelves of bread, a teal-framed window, hanging lamps.
+Shop wall of large white and soft-teal striped panels.
+Two or three pale loaf shapes on one shelf at the far left.
