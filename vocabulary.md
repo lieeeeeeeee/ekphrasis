@@ -287,6 +287,7 @@
 | `White four-point star at the iris center in place of a pupil` と `Dusky, pupil-less irises, near-black upper half` | 緑・琥珀・赤紫の3つの瞳すべてで瞳孔が消え、十字の光が出る | 虹彩の下の光と、十字の光のにじみが弱まる | 確認済み | `runs/2026-12-26-backlit-cel-168` |
 | `Large four-point glint at the iris center in place of a pupil, iris-colored bloom` と `Relaxed upper lids resting low over the irises` | 赤紫・緑・琥珀の瞳で瞳孔が消え、にじむ十字の光が出る | なし | 確認済み | `runs/2026-12-26-backlit-cel-174`、`runs/2026-12-26-backlit-cel-175`、`runs/2026-12-26-backlit-cel-176` |
 | `Tiny white catchlight touching the upper lashes, faintly star-shaped` と `Vivid glowing, pupil-less irises` | 光が小さくなり、上まぶたの際に収まる | 五角の星マークになり、にじみが消える。緑と琥珀では縦長の菱形になる。赤紫と緑で瞳孔が戻る | 候補 | `runs/2026-12-27-backlit-cel-198` |
+| `a tiny four-point glint in place of a pupil` と `Glint high under the lashes, a white dot with short soft tips` | 光が虹彩の見えている高さの半分ほどに縮み、上まぶたの際に収まる。赤紫では瞳孔も出ない | 緑と琥珀では、光の下に瞳孔が薄くのぞく。縁のにじみは出ない | 候補 | `runs/2026-12-27-backlit-cel-199` |
 | `Short, wide-cheeked egg face, full soft cheeks, small round blunt chin` と `Rich airbrushed coral blush flooding both cheeks` | 顔が丸くなり、頬の赤みが広がる | - | 確認済み | `runs/2026-12-26-backlit-cel-180`、`runs/2026-12-26-backlit-cel-181` |
 | `Heavy black upper lash band, the boldest stroke in the picture` | まつ毛の黒が戻る | 硬く太いくさびになり、細い毛に割れない。目つきが鋭くなる | 確認済み | `runs/2026-12-26-backlit-cel-168` |
 | `Glowing puddles low in the iris, split by dark ink swirls` と `Four-point glint high in the iris, iris-colored bloom` | 十字の光が4枚とも入る。光は下に溜まる半円になり、渦では割れない | - | 候補 | `runs/2026-12-26-backlit-cel-157` |
