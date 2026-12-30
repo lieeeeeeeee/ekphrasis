@@ -1,0 +1,59 @@
+Generate an illustration using the following STYLE and CONTENT specifications together.
+Apply STYLE as a reusable visual language and CONTENT as the exclusive source of subject identity, physical attributes, objects, setting, and composition.
+Preserve all specified visual characteristics and their intended application targets.
+
+[STYLE]
+
+Cute, stylized 2D hand-drawn anime editorial illustration.
+Large quiet masses against small sharp ink accents, selective detail.
+Clean matte digital finish.
+
+[LINEWORK]
+Fine sketchy lineart, fluid tapered strokes, lost-and-found broken contours.
+Line color drawn from the bordering surface, crevice occlusion pooling.
+Fine parallel contour hatching on cloth folds.
+
+[RENDERING]
+Crisp flat cel shading, one shadow tone, hard-edged shadow shapes.
+Unified planar hair masses split into thin ribbon locks, darker undersides.
+One broad, pale pink highlight band across the crown.
+Illegible pseudo-glyph stroke-scribbles where text is depicted.
+
+[LIGHTING]
+Diffused high-key lighting, minimal shading on skin.
+
+[COLOR]
+Skin as the coolest, cleanest pale tone, cooler than the surrounding creams.
+Desaturated pale base, a few clear warm accents.
+Small charcoal-black accents.
+
+[ANATOMICAL RENDERING]
+Body about six heads tall, compact torso, long slim limbs, small hands.
+Broad cheeks, short softly angled chin, wide blank face.
+Oversized round eyes set wide apart, large open whites.
+Three or four separate, thick, curled lash spikes at each outer corner, thin upper lid line.
+Small crimson dots trailing beneath the lower lids.
+Round flat apricot blush patches, each crossed by a few curved horizontal hatch lines.
+Tiny flat pink nose blush, dot nostril, tiny line mouth.
+Coral-flushed ears and fingertips.
+
+[IRIS RENDERING]
+Perfectly circular irises, as wide as they are tall, floating in the whites.
+Flat muted fill, thin broken dark rim, tiny pinpoint pupil.
+Round white catchlight on the upper rim, pale peach crescent at the base.
+
+[NEGATIVE]
+Photorealism, 3D rendering.
+Logos, watermarks, legible text.
+Tall oval irises, dark gradient irises, continuous thick lash band.
+Beige or tan skin, sepia tint, paper grain, faded print look.
+Malformed anatomy.
+
+[END STYLE]
+
+
+[CONTENT]
+
+{subject}
+
+[END CONTENT]
