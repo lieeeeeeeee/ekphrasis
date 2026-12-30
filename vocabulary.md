@@ -330,6 +330,10 @@
 | `Iris filled with one flat, opaque, pale grayish-taupe, dull and warm, like matte paint`、`Iris rim as a single hair-thin sketchy line ... fading out along the lower edge` と、`[NEGATIVE]` の `reflections inside the iris, double iris rings, mauve or pink irises`。題材の瞳も `Pale grayish-taupe` にする | 藤色のガラス玉が、筋も映り込みもない灰茶の平らな面になる。縁は下側で消える | 縁の途切れと黒・赤の混ざりは出ない | 候補 | `runs/2026-12-31-porcelain-cutout-12` |
 | `Lowest quarter of the iris a flat, very pale peach half-disc without outline, contained inside the circle` | 底の半円が虹彩の中に収まる | `very pale` では灰茶に沈み、杏色に見えない | 候補 | `runs/2026-12-31-porcelain-cutout-12` |
 | `Pupil as a tiny, faint, hollow reddish circle with two or three scribbled strokes inside` | 瞳孔が小さな線画になる | 円にならず、波形の落書きになる | 候補 | `runs/2026-12-31-porcelain-cutout-12` |
+| `Exactly three stubby lash spikes per eye, spread wide apart ...: one near the top, one at the side, one at the outer corner`、`Each spike a fat little thorn, as wide as it is long, rounded tip, fused into the band`、`filled with visible parallel pen lines` | 鋭いまつ毛が、先の丸い太い棘3つになる。中に平行な筋が入る | `broad, rough brush-pen band` と書くと、まぶたの帯が太く黒くなり虹彩にかかる | 候補 | `runs/2026-12-31-porcelain-cutout-13` |
+| `Slim crescent of near-black ink scribbles streaked with wine red, hugging only the top rim` | 虹彩の上に筆跡の見える黒い影が付き、縁の線も黒茶に途切れる | 赤は混ざらない | 候補 | `runs/2026-12-31-porcelain-cutout-13` |
+| 虹彩の底に `light apricot-peach half-disc`、`clearly warmer than the taupe` | 杏色がはっきり出る | 虹彩の下半分を覆い、半円の形が崩れる | 候補 | `runs/2026-12-31-porcelain-cutout-13` |
+| `Three or four tiny, uneven dark-crimson dots, some hollow, strung wide apart along the lower curve of the eye` | 固まっていた赤い点が、目の丸みに沿って間を空けて並ぶ | 輪だけの点は出ない。虹彩の真下まで並ぶ | 候補 | `runs/2026-12-31-porcelain-cutout-13` |
 
 ## 未検証の問い
 
