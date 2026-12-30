@@ -337,6 +337,8 @@
 | `Lid arc slim, only three or four pen strokes thick, slightly wider at the outer corner`、`soft, mid-tone mauve-brown, a few darker pen lines running lengthwise inside` | まぶたの弧が細くなり、長さに沿った筋が見える | 棘を `taller than the arc is thick` と書くと、先が尖る | 候補 | `runs/2026-12-31-porcelain-cutout-14` |
 | `One small, smooth-edged pale peach dome rising from the bottom rim, half the iris width and a quarter of its height, taupe on both sides of it` | 虹彩の底に、小さな杏色の半円が収まる | なし | 候補 | `runs/2026-12-31-porcelain-cutout-14` |
 | `Pupil as one tiny, faint, hair-thin dusty-red circle, filled with two or three short straight hatch strokes` | 斜線の入った小さな円の瞳孔になる | 色は赤より茶に寄る | 候補 | `runs/2026-12-31-porcelain-cutout-14` |
+| `Apricot-orange blush, yellower than pink, pooled under each eye` の1行だけを替える | 頬が目標と同じ杏色になる | 肌の桃色化と太い輪郭線は出ない | 候補 | `runs/2026-12-31-porcelain-cutout-15` |
+| `Bottom rim under that dome turning saturated crimson red`、`one bold wine-red streak along its outer side` | 虹彩の下に赤がはっきり出る | 朱色のリボンや牙に見える。瞳孔も赤く塗られ、杏色の底とペンの筋が消える | 候補 | `runs/2026-12-31-porcelain-cutout-15` |
 
 ## 未検証の問い
 
