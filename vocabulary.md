@@ -339,6 +339,7 @@
 | `Pupil as one tiny, faint, hair-thin dusty-red circle, filled with two or three short straight hatch strokes` | 斜線の入った小さな円の瞳孔になる | 色は赤より茶に寄る | 候補 | `runs/2026-12-31-porcelain-cutout-14` |
 | `Apricot-orange blush, yellower than pink, pooled under each eye` の1行だけを替える | 頬が目標と同じ杏色になる | 肌の桃色化と太い輪郭線は出ない | 候補 | `runs/2026-12-31-porcelain-cutout-15` |
 | `Bottom rim under that dome turning saturated crimson red`、`one bold wine-red streak along its outer side` | 虹彩の下に赤がはっきり出る | 朱色のリボンや牙に見える。瞳孔も赤く塗られ、杏色の底とペンの筋が消える | 候補 | `runs/2026-12-31-porcelain-cutout-15` |
+| `the outer lashes reaching right to the edges of the cheeks`、`Mouth low on the face, close above the chin, half as far from the chin tip as from the eyes`、`Soft cheeks rounding inward at mouth level, then one short slant into a small, blunt, faintly angled chin`、`Ears half covered by hair, short slender neck` と、`[NEGATIVE]` の `Long lower face, long straight jawline, broad flat chin, bare cheek margins outside the eyes` | 口の下が短くなり、頬の幅が目尻に並ぶ。耳が髪に隠れ、首も短く見える | 顎先の浅い角は出ず、丸くなる。どの文が効いたかは分けていない | 候補 | `runs/2026-12-31-porcelain-cutout-16` |
 
 ## 未検証の問い
 
