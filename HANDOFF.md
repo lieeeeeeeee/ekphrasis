@@ -1,8 +1,10 @@
-# 引き継ぎ: backlit-cel の絵柄を、どの題材でもそろえる
+# 引き継ぎ: backlit-cel の絵柄を、どの題材でもそろえる (保留中)
+
+2026-12-30 に、ユーザーが「埒が開かない」として保留にした。「続けて」だけでは再開しない。`backlit-cel` の再開を名指しで頼まれたら、「次にやること」から始める。
 
 ## 状態
 
-213周目の `runs/2026-12-27-backlit-cel-213/variants/clean-face.txt` が最新の候補で、ユーザーの判定を待っている。208周目までにパン屋の AI らしさを減らし、その副作用で落ちた元の題材の品質を210〜213周目で戻した。元の題材は `private/subjects/v186-content.txt` を使う。
+213周目の `runs/2026-12-27-backlit-cel-213/variants/clean-face.txt` が最新の候補。合否の判定は受けていない。208周目までにパン屋の AI らしさを減らし、その副作用で落ちた元の題材の品質を210〜213周目で戻した。元の題材は `private/subjects/v186-content.txt` を使う。
 
 - 今回の経過: `private/runs/2026-12-27-backlit-cel-213/progress.jpg` (1段目は目標と203周目、2段目からは左が208周目、右が213周目)。3題材の比較は同じ場所の `set.jpg`。
 - 基準は目標の画像 `private/targets/backlit-cel.png`。
