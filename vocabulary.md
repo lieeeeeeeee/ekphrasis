@@ -125,6 +125,8 @@
 | 206・208周目の行の指定を絵柄全体にかけず、`Bare skin and plain, unpatterned cloth drifting in hue`、`Plain garments gathered into a few big, long shadow shapes`、`Frills and pleats full and springy, each gather sharply shaded at its root`、`Long, deep streak shadows running through every sheet down to the tips` と部位を分ける | 長い髪の奥の黒と毛先までの影、フリルの立体感が戻る。無地の布の色の移りも残る | 全体にかけると、毛先が明るい桃色の平塗りになり、フリルとプリーツが均される | 候補 | `runs/2026-12-27-backlit-cel-210` |
 | `Airbrushed overexposure ... melting gradually into near white, no edge between them` と、`[NEGATIVE]` の `hard-edged white highlight shapes on cloth or skin` | 腕の白飛びが柔らかくなる | 黄色い服の白飛びが消え、平塗りに戻る | 候補 | `runs/2026-12-27-backlit-cel-211` |
 | 髪の色相を `drifting warmer to the ends` から `drifting to a smoky, still cool tint at the ends` に替える | 紫の髪の毛先が桃色から藤色へ移る | ほぼ黒が減ることがある。金髪の毛先の桃色は変わらない | 候補 | `runs/2026-12-27-backlit-cel-211`、`runs/2026-12-27-backlit-cel-212` |
+| `unglazed white bisque`、題材の `paper collage`・`paper white`、`Fine parallel contour hatching on cloth folds` | 全面に紙のざらつきが付き、布と髪の影が斜線になる | `[NEGATIVE]` に `paper grain` があっても出る | 候補 | `runs/2026-12-31-porcelain-cutout-3` |
+| 上の行の語を消し、`Smooth, clean digital flats, screen-sharp and grain-free`、`Cloth shadows as a few big, irregular, hard-edged patches, slightly deeper and more saturated`、`Wide smooth hair planes in two pale tones, darker taupe undersides as solid shapes` と、`[NEGATIVE]` の `Hatched or cross-hatched shadows, engraving lines` を書く | ざらつきと斜線が消え、髪が広い面と濃い裏側に分かれる | 境目の密度が下がる。頬の斜線は残る | 候補 | `runs/2026-12-31-porcelain-cutout-4` |
 
 ## 光・色
 
