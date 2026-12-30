@@ -1,47 +1,50 @@
-# 引き継ぎ: porcelain-cutout の顔の形を目標に寄せる
+# 引き継ぎ: porcelain-cutout の顔の形と目を両立させる
 
-目は14周目でユーザーの合格を受けた。次は顔の形 (輪郭と配置) に絞って直す。16周目から始める。
+16〜20周目で顔の形を直した。ユーザーの判定待ち。次は21周目から始める。
 
-## 出発点
+## 判定してもらうこと
 
-- 絵柄: `runs/2026-12-31-porcelain-cutout-14/variants/slim-arc.txt`
-- 題材: `private/subjects/post-office-taupe-eyes.txt`
-- 目標: `private/targets/porcelain-cutout.png`
-- 顔の形の比較: `private/runs/2026-12-31-porcelain-cutout-14/face-shape.jpg` (左が目標、右が14周目)
+顔の形は17周目でよいか。
 
-目の文 (`[IRIS RENDERING]` と、`[ANATOMICAL RENDERING]` の白目・まぶた・まつ毛・瞳の行) は14周目のまま保つ。15周目は採らない。
+比較は `private/runs/2026-12-31-porcelain-cutout-20/` の `faces.png` (左から目標、14・17・18・20周目)、`eyes.png` (上段が目標と14周目、下段が18周目と20周目)、`progress.png` (目標、14周目、16〜20周目の順)。
 
-## 顔の形の差
+## 今の最良
 
-ユーザーは、どこが違うかを指定していない。次は並べて見た目測で、比は両目の目尻の間を1とした値。
-
-| 見る所 | 目標 | 14周目 |
+| 見る所 | 最良 | 文 |
 | --- | --- | --- |
-| 目から顎先まで | 短い (約0.53) | 長い (約0.59) |
-| 口から顎先まで | 短い (約0.19) | 長い (約0.25)。目から口まではほぼ同じ |
-| 頬の幅 | 目尻のまつ毛が、頬の輪郭とほぼ同じ位置まで届く | 目尻の外に頬の余白が残る |
-| 頬から顎の線 | 頬に丸みがあり、口の横から短く斜めに顎へ向かう | 耳の下から顎まで、長くまっすぐ下りる |
-| 顎先 | 小さく、浅い角がある | 底が平らで幅がある |
-| 耳 | 髪に半分隠れる | 大きく丸ごと見える |
-| 首 | 髪と手に隠れ、短く見える | 長く見える |
+| 顔の形 | 17周目 | `runs/2026-12-31-porcelain-cutout-17/variants/round-thorn-apricot.txt` |
+| 目 | 14周目 (ユーザーの合格済み) | `runs/2026-12-31-porcelain-cutout-14/variants/slim-arc.txt` |
+| 頬の色 | 17〜20周目 | `Apricot-orange blush, yellower than pink, ...` の1行 |
 
-今の文で顔の形を決めているのは `Broad cheeks, short softly angled chin, wide blank face.` の1行と、`Oversized eyes set wide apart` である。`wide blank face` が頬の余白を招いていると見ている (未確認)。
+両方がそろった1枚は、まだない。目標は `private/targets/porcelain-cutout.png`、題材は `private/subjects/post-office-taupe-eyes.txt`。
+
+## 分かったこと
+
+目から顎先までの長さは、両目の目尻の間を1とした目測。
+
+| 周 | 輪郭の文 | 目から顎先 | 目 |
+| --- | --- | --- | --- |
+| 目標 | - | 約0.50 | - |
+| 14 | 元の1行 | 約0.60 | 合格 |
+| 16 | 4行、目の文の前 | 約0.49 | 底が赤い半円、瞳孔が菱形 |
+| 17 | 16周目と同じ | 約0.48 | 虹彩が上下2色、三角が虹彩の中 |
+| 18 | 短い1行、目の文の後ろ | 約0.53 | 三角はよい。底がなく、瞳孔は斜線だけ |
+| 19 | 3行、目の文の後ろ | 約0.55 | 虹彩に濃淡、大きな三角1つ |
+| 20 | 短い1行、元の位置 | 約0.53 | 棘は丸い。三角がなく、瞳孔は塗りつぶし |
+
+- 顔の形は、16周目の4行を目の文の前に置くと、2枚とも目標に並んだ。
+- 目の文は14周目と同じでも、瞳孔・杏色の底・赤い三角・まぶたの筋が毎回変わる。14周目の目は、この文で安定して出るものではない。
 
 ## 次にやること
 
-1. 口の下を短くし、頬の幅を目尻に合わせる。`vocabulary.md` の「顔」では、別の絵柄 (`backlit-cel`) で次の語が効いた。
-   - `Mouth to chin is shorter than eyes to mouth`: 頬と顎が縦に短くなる。
-   - `soft cheeks curving into a small, blunt, rounded chin`: 顎が丸くなり、間延びしない。
-   - `narrows steadily from the eyes to the chin` は、長くなりすぎて顎がV字に尖るため避ける。
-2. 14周目の文に、15周目の頬の1行 (`Apricot-orange blush, yellower than pink, ...`) だけを移す。この組み合わせはまだ生成していない。
-3. 目に残る小さな差を直す。まつ毛の先が尖る (目標は丸い)。下の赤い三角が茶色で四角く崩れる。
-4. 背景を平らな紙面にする。題材 `private/subjects/post-office-stationery.txt` の `no room or scenery` を参考にする。
-5. ユーザーの合格を受けてから、別の人物の題材で確かめ、名前を決めて保存する (`docs/loop.md` の「終了」)。
+1. 17周目の輪郭の4行を土台に、目の文を絞って安定させる。まぶた・棘・瞳孔・底・三角の説明で重複する行と、効いていない `[NEGATIVE]` の語をまとめる。
+2. 背景を平らな紙面にする。題材 `private/subjects/post-office-stationery.txt` の `no room or scenery` を参考にする。16〜20周目は、5枚とも部屋や街並みが出た。
+3. ユーザーの合格を受けてから、別の人物の題材で確かめ、名前を決めて保存する (`docs/loop.md` の「終了」)。
 
 ## 目の語で分かっていること
 
 - 虹彩は `perfectly circular` と書く。モデルが少し縦長に描くため、目標 (わずかに縦長) に合う (ユーザーの判定)。
-- まつ毛の先は、13周目の `as wide as it is long, rounded tip` では丸くなった。14周目で足した `taller than the arc is thick` が尖らせたと見ている。
+- 棘の先の丸さは、`taller than the arc is thick` の有無では決まらない (17周目で消しても尖り、20周目は残しても丸い)。
 - 赤を強める語 (`saturated crimson red`、`bold wine-red streak`) を入れた15周目では、朱色が目の全体に広がり、底とペンの筋が消えた。
 - 詳しくは `vocabulary.md` の「顔」の、`porcelain-cutout` を根拠に持つ行にある。
 
