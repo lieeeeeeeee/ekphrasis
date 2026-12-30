@@ -324,6 +324,9 @@
 | `tops tucked under the upper lid`、`Pale, milky, low-contrast fill`、`luminous peach pool filling the bottom third` と `soft, dreamy doll gaze` | 睨むような目が柔らかくなる | `Small` を外すと虹彩が大きくなる。階調がつき、ガラス玉に見える | 候補 | `runs/2026-12-31-porcelain-cutout-7` |
 | `Small, perfectly circular irises, as wide as they are tall, tops touching the upper lid`、`Wide empty whites left and right of each iris`、`One flat, matte fill`、`small hard-edged peach patch at the base` と、`[NEGATIVE]` の `Gradient irises, glassy irises, oversized irises` | 小さく平らな丸い虹彩が、上まぶたに接して収まる。左右の白目が広く残り、目つきは柔らかい | 虹彩の上端がまぶたの帯に隠れる。まぶたから離れて浮く虹彩の絵柄には合わない | 候補 | `runs/2026-12-31-porcelain-cutout-8`、`runs/2026-12-31-porcelain-cutout-9` |
 | `Apricot-orange blush, yellower than pink, pooled under each eye` と、肌の暖色を `leaning apricot` とする指定 | 桃色に寄る頬が杏色になる | 肌全体が桃色に戻り、輪郭線が太くなった。題材の背景も同時に変えたため、原因は分けていない | 候補 | `runs/2026-12-31-porcelain-cutout-10` |
+| `Eye whites left open and unoutlined, the same flat white as the skin, melting straight into the face`、`Upper lid drawn only over the outer half of the eye`、`the whole circle visible, floating free in blank white`、`a clear band of white between them` と、`[NEGATIVE]` の `Almond-shaped eyes, closed eye outlines, lids covering the iris` | 白目の輪郭が消えて肌に溶け、虹彩がまぶたから離れて浮く。`soft, dreamy doll gaze` と併せると睨まない | なし | 候補 | `runs/2026-12-31-porcelain-cutout-11` |
+| `Round white catchlight breaking through the top rim, spilling into the white above` | ハイライトが虹彩の縁を割り、白目へつながる | なし | 候補 | `runs/2026-12-31-porcelain-cutout-11` |
+| 虹彩を浮かせる指定に `its base resting on the blush` を足し、`small hard-edged peach patch at the base` を残す | 杏色の底が虹彩からはみ出し、虹彩を載せる台に見える | 底を虹彩の中に収めたいときは使わない | 候補 | `runs/2026-12-31-porcelain-cutout-11` |
 
 ## 未検証の問い
 
