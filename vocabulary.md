@@ -314,6 +314,9 @@
 | `Small, slightly tall rounded irises, floating in wide open whites`、`sketchy broken wine-red rim`、`Serrated crimson lash ticks where the iris base meets the lower lid` | 瞳が小さく少し縦長になり、縁が手描きになる。虹彩の下に赤いぎざぎざが出る | なし | 候補 | `runs/2026-12-31-porcelain-cutout-2` |
 | `Loosely sketched upper lashes, dusty brown, filled with visible pen strokes` と `Lashes breaking into three plump, curled, petal-like tufts at the outer corner` | 黒い扇のまつ毛が、ペンの筋の見える茶色の束になる | 束の数は3つより多く、長く伸びる | 候補 | `runs/2026-12-31-porcelain-cutout-2` |
 | `Pale apricot blush directly under each eye, feathered airbrushed edge` と `Faint, wavering horizontal pen hatches over the blush` | 頬の硬い縁が消える | 赤みが薄まり、線は横でなく斜めに入る | 候補 | `runs/2026-12-31-porcelain-cutout-2` |
+| `opened into full round circles, startled doll stare`、`Upper lid mostly a thin, broken line` と、`[NEGATIVE]` の `long fanned lashes, mascara, heavy lash band` と `Half-lidded, sleepy or glamorous eyes` | 目が丸く見開き、まつ毛の帯が消える | なし | 候補 | `runs/2026-12-31-porcelain-cutout-5` |
+| `Only three short, stubby, curled lash tufts per eye, spaced apart` と `Each tuft plump as a petal` | 束が3つに分かれる | まぶたから浮いた花びらに見える | 候補 | `runs/2026-12-31-porcelain-cutout-5` |
+| `Peach-orange blush pooled under each eye, clearly visible at thumbnail size, feathered edge` と `Blush crossed by level, side-to-side pen lines, gently bowed like ripples` | 縁のぼけた杏色の頬に、横向きの弧の線が入る | `horizontal pen hatches` では線が斜めのまま | 候補 | `runs/2026-12-31-porcelain-cutout-3`、`runs/2026-12-31-porcelain-cutout-5` |
 
 ## 未検証の問い
 
