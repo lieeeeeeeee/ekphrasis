@@ -306,6 +306,11 @@
 | `Round white dot on the lower lid line` | 効かない。下まぶたの白い粒は出ない | - | 候補 | `runs/2026-12-26-backlit-cel-157` |
 | `Bright liquid ripples filling the lower half` を `Iris glowing brightest directly below the glint, one soft pool of light filling the lower half` に替える | 虹彩の同心円の輪と瞳孔が消え、小さな星が上まぶたの際に乗る | 琥珀では、光が丸みを帯びる | 候補 | `runs/2026-12-27-backlit-cel-213` |
 | `Nose reduced to one tiny dark dot` | 鼻の菱形のつやが消える | なし | 候補 | `runs/2026-12-25-backlit-cel-66`、`runs/2026-12-25-backlit-cel-67` |
+| `Perfectly circular irises, as wide as they are tall, floating in the whites` と `Flat muted fill, thin broken dark rim, tiny pinpoint pupil` | 白目の中に浮く正円の瞳になり、暗いグラデーションが消える | 虹彩が大きく、コンパスで描いたように見える | 候補 | `runs/2026-12-31-porcelain-cutout-1` |
+| `Round flat apricot blush patches, each crossed by a few curved horizontal hatch lines` | 頬に杏色の円と線が出る | 縁の硬い、判子のような円になる | 候補 | `runs/2026-12-31-porcelain-cutout-1` |
+| `Small, slightly tall rounded irises, floating in wide open whites`、`sketchy broken wine-red rim`、`Serrated crimson lash ticks where the iris base meets the lower lid` | 瞳が小さく少し縦長になり、縁が手描きになる。虹彩の下に赤いぎざぎざが出る | なし | 候補 | `runs/2026-12-31-porcelain-cutout-2` |
+| `Loosely sketched upper lashes, dusty brown, filled with visible pen strokes` と `Lashes breaking into three plump, curled, petal-like tufts at the outer corner` | 黒い扇のまつ毛が、ペンの筋の見える茶色の束になる | 束の数は3つより多く、長く伸びる | 候補 | `runs/2026-12-31-porcelain-cutout-2` |
+| `Pale apricot blush directly under each eye, feathered airbrushed edge` と `Faint, wavering horizontal pen hatches over the blush` | 頬の硬い縁が消える | 赤みが薄まり、線は横でなく斜めに入る | 候補 | `runs/2026-12-31-porcelain-cutout-2` |
 
 ## 未検証の問い
 
