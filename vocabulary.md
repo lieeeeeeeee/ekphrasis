@@ -327,6 +327,9 @@
 | `Eye whites left open and unoutlined, the same flat white as the skin, melting straight into the face`、`Upper lid drawn only over the outer half of the eye`、`the whole circle visible, floating free in blank white`、`a clear band of white between them` と、`[NEGATIVE]` の `Almond-shaped eyes, closed eye outlines, lids covering the iris` | 白目の輪郭が消えて肌に溶け、虹彩がまぶたから離れて浮く。`soft, dreamy doll gaze` と併せると睨まない | なし | 候補 | `runs/2026-12-31-porcelain-cutout-11` |
 | `Round white catchlight breaking through the top rim, spilling into the white above` | ハイライトが虹彩の縁を割り、白目へつながる | なし | 候補 | `runs/2026-12-31-porcelain-cutout-11` |
 | 虹彩を浮かせる指定に `its base resting on the blush` を足し、`small hard-edged peach patch at the base` を残す | 杏色の底が虹彩からはみ出し、虹彩を載せる台に見える | 底を虹彩の中に収めたいときは使わない | 候補 | `runs/2026-12-31-porcelain-cutout-11` |
+| `Iris filled with one flat, opaque, pale grayish-taupe, dull and warm, like matte paint`、`Iris rim as a single hair-thin sketchy line ... fading out along the lower edge` と、`[NEGATIVE]` の `reflections inside the iris, double iris rings, mauve or pink irises`。題材の瞳も `Pale grayish-taupe` にする | 藤色のガラス玉が、筋も映り込みもない灰茶の平らな面になる。縁は下側で消える | 縁の途切れと黒・赤の混ざりは出ない | 候補 | `runs/2026-12-31-porcelain-cutout-12` |
+| `Lowest quarter of the iris a flat, very pale peach half-disc without outline, contained inside the circle` | 底の半円が虹彩の中に収まる | `very pale` では灰茶に沈み、杏色に見えない | 候補 | `runs/2026-12-31-porcelain-cutout-12` |
+| `Pupil as a tiny, faint, hollow reddish circle with two or three scribbled strokes inside` | 瞳孔が小さな線画になる | 円にならず、波形の落書きになる | 候補 | `runs/2026-12-31-porcelain-cutout-12` |
 
 ## 未検証の問い
 

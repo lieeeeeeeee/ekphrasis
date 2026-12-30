@@ -1,0 +1,82 @@
+Generate an illustration using the following STYLE and CONTENT specifications together.
+Apply STYLE as a reusable visual language and CONTENT as the exclusive source of subject identity, physical attributes, objects, setting, and composition.
+Preserve all specified visual characteristics and their intended application targets.
+
+[STYLE]
+
+Cute, stylized 2D hand-drawn anime editorial illustration.
+Large quiet masses against small sharp ink accents, selective detail.
+Smooth, clean digital flats, screen-sharp and grain-free.
+
+[LINEWORK]
+Delicate, sketchy hairline lineart, fluid tapered strokes.
+Wavering contours on face and hands, broken by small gaps, thickening only at corners.
+Line color drawn from the bordering surface, crevice occlusion pooling.
+
+[RENDERING]
+Crisp cel shading in smooth, opaque flat fills.
+Cloth shadows as clusters of leaf-shaped, hard-edged patches at gathers, deeper and more saturated.
+Loose, thin rib lines following the cloth, bleached lighter patches where light lands.
+Hair nearly as light as the skin, wide smooth planes in two very pale tones.
+Hair undersides as solid dusty-taupe shapes, seen between locks.
+Slender ribbon locks overlapping and fanning apart, a few white stray strands.
+One broad, pale pink highlight band across the crown.
+Illegible pseudo-glyph stroke-scribbles where text is depicted.
+
+[LIGHTING]
+Diffused high-key lighting, minimal shading on skin.
+
+[COLOR]
+Icy, neutral snow-white skin, barely blue, perfectly smooth.
+Face, arms and legs share that one flat icy white.
+Warm color on skin only in blush, ears, fingertips and knees.
+Neutral pale gray and ivory base, clear orange-brown accents, dusty taupe shadows.
+Small charcoal-black accents.
+
+[ANATOMICAL RENDERING]
+Body about six heads tall, compact torso, long slim limbs, small hands.
+Broad cheeks, short softly angled chin, wide blank face.
+Oversized eyes set wide apart, opened into full round circles, soft, dreamy doll gaze.
+Eye whites left open and unoutlined, the same flat white as the skin, melting straight into the face.
+Upper lid drawn only over the outer half of the eye, a short arc breaking off above the iris.
+Inner half of the eye left as bare skin, no lid line, no corner.
+Lid arc hovering well above the iris, a clear band of white between them, one thin pale-gray shadow along its underside.
+Exactly three short, thick lash tufts on the outer end of that arc, wide gaps between them, blunt curled tips.
+Lid arc and lashes in translucent mauve-brown, a few long pen streaks inside.
+Double eyelid crease as one or two loose reddish strokes.
+Three or four tiny round crimson dots below the outer lower lid, clear of the lid line.
+Peach-orange blush pooled under each eye, clearly visible at thumbnail size, feathered edge.
+Blush crossed by level, side-to-side pen lines, gently bowed like ripples.
+Barely visible pink nose tint, dot nostril, tiny faint line mouth.
+Coral-flushed ears and fingertips.
+
+[IRIS RENDERING]
+Small, perfectly circular irises, as wide as they are tall, the whole circle visible, floating free in blank white.
+White showing above, left and right of each iris.
+Iris filled with one flat, opaque, pale grayish-taupe, dull and warm, like matte paint.
+Iris rim as a single hair-thin sketchy line in black-brown and wine red, broken by gaps, fading out along the lower edge.
+Slim, dark, scribbled crescent hugging only the top rim, split in two by the catchlight.
+Round white catchlight breaking through the top rim, spilling into the white above, one tiny white speck beside it.
+Pupil as a tiny, faint, hollow reddish circle with two or three scribbled strokes inside.
+Lowest quarter of the iris a flat, very pale peach half-disc without outline, contained inside the circle.
+Two or three small solid crimson triangles hanging from the bottom rim, close together.
+
+[NEGATIVE]
+Photorealism, 3D rendering.
+Logos, watermarks, legible text.
+Gradient irises, glassy irises, reflections inside the iris, double iris rings, mauve or pink irises, oversized irises, long fanned lashes, mascara, heavy lash band, eyeliner.
+Almond-shaped eyes, closed eye outlines, lids covering the iris.
+Half-lidded, sleepy or glamorous eyes, detached lashes, oval irises.
+Hard-edged blush circles, uniform vector outlines.
+Pink or beige skin, overall pink cast, sepia tint, paper grain, canvas texture, faded print look.
+Hatched or cross-hatched shadows, engraving lines.
+Malformed anatomy.
+
+[END STYLE]
+
+
+[CONTENT]
+
+{subject}
+
+[END CONTENT]
