@@ -182,6 +182,7 @@
 | `Cool periwinkle tint over one side of the hair` を `Cool indigo-violet light soaking gradually into the crown and outer hair, no visible border` に替える | 髪の片側に出ていた、境目のある青紫の帯が消える | なし | 候補 | `runs/2026-12-25-backlit-cel-99`、`runs/2026-12-25-backlit-cel-100`、`runs/2026-12-25-backlit-cel-101`、`runs/2026-12-25-backlit-cel-105`、`runs/2026-12-25-backlit-cel-108` |
 | `Cool daylight white balance, reds shifted toward blue-violet` と `dusty luminous mid-tones between inky darks and crisp whites` | 暗い頭から淡い毛先へなめらかに移る | コントラストが下がり、ユーザーの期待から外れる。頭の髪が茶に濁る。逆光の行も同時に変えた | 候補 | `runs/2026-12-25-backlit-cel-67` |
 | `Cool periwinkle ambient light melting gradually into the outer hair` | 髪の片側の、境目のある青紫の帯が消える | 青紫そのものも弱まる | 候補 | `runs/2026-12-25-backlit-cel-67` |
+| `Icy gray-white skin with a faint lavender cast, like unglazed white bisque` と `Warm color on skin only in blush, ears, fingertips and knees`。題材の肌・髪・配色も寒色に書き換える | 桃色に染まった肌が青みのある白になり、橙の差し色だけが浮く | 肌が少し紫に寄る。`Cool porcelain-white skin` と `Skin as the coolest, cleanest pale tone` では動かなかった | 候補 | `runs/2026-12-31-porcelain-cutout-1`、`runs/2026-12-31-porcelain-cutout-3` |
 
 ## 顔
 
