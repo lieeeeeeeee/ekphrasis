@@ -320,6 +320,7 @@
 | `Upper lid line thin at the inner corner, swelling into a sketchy dusty-brown wedge at the outer corner` と `Three short, thick lash tufts growing out of that wedge, wide at the root, curling up to a point` | まつ毛がまぶたの線から生え、浮いた花びらが消える | 束の先が鋭くなる | 候補 | `runs/2026-12-31-porcelain-cutout-6` |
 | 正円の虹彩に `half the width of the eye` を足す | 虹彩が上まぶたから離れ、上下に白目が出る | 睨むような目になり、杏色の底も消える | 候補 | `runs/2026-12-31-porcelain-cutout-6` |
 | `tops tucked under the upper lid`、`Pale, milky, low-contrast fill`、`luminous peach pool filling the bottom third` と `soft, dreamy doll gaze` | 睨むような目が柔らかくなる | `Small` を外すと虹彩が大きくなる。階調がつき、ガラス玉に見える | 候補 | `runs/2026-12-31-porcelain-cutout-7` |
+| `Small, perfectly circular irises, as wide as they are tall, tops touching the upper lid`、`Wide empty whites left and right of each iris`、`One flat, matte fill`、`small hard-edged peach patch at the base` と、`[NEGATIVE]` の `Gradient irises, glassy irises, oversized irises` | 小さく平らな丸い虹彩が、上まぶたに接して収まる。左右の白目が広く残り、目つきは柔らかい | なし | 候補 | `runs/2026-12-31-porcelain-cutout-8` |
 
 ## 未検証の問い
 
