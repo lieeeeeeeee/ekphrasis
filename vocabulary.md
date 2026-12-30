@@ -334,6 +334,9 @@
 | `Slim crescent of near-black ink scribbles streaked with wine red, hugging only the top rim` | 虹彩の上に筆跡の見える黒い影が付き、縁の線も黒茶に途切れる | 赤は混ざらない | 候補 | `runs/2026-12-31-porcelain-cutout-13` |
 | 虹彩の底に `light apricot-peach half-disc`、`clearly warmer than the taupe` | 杏色がはっきり出る | 虹彩の下半分を覆い、半円の形が崩れる | 候補 | `runs/2026-12-31-porcelain-cutout-13` |
 | `Three or four tiny, uneven dark-crimson dots, some hollow, strung wide apart along the lower curve of the eye` | 固まっていた赤い点が、目の丸みに沿って間を空けて並ぶ | 輪だけの点は出ない。虹彩の真下まで並ぶ | 候補 | `runs/2026-12-31-porcelain-cutout-13` |
+| `Lid arc slim, only three or four pen strokes thick, slightly wider at the outer corner`、`soft, mid-tone mauve-brown, a few darker pen lines running lengthwise inside` | まぶたの弧が細くなり、長さに沿った筋が見える | 棘を `taller than the arc is thick` と書くと、先が尖る | 候補 | `runs/2026-12-31-porcelain-cutout-14` |
+| `One small, smooth-edged pale peach dome rising from the bottom rim, half the iris width and a quarter of its height, taupe on both sides of it` | 虹彩の底に、小さな杏色の半円が収まる | なし | 候補 | `runs/2026-12-31-porcelain-cutout-14` |
+| `Pupil as one tiny, faint, hair-thin dusty-red circle, filled with two or three short straight hatch strokes` | 斜線の入った小さな円の瞳孔になる | 色は赤より茶に寄る | 候補 | `runs/2026-12-31-porcelain-cutout-14` |
 
 ## 未検証の問い
 
