@@ -127,6 +127,8 @@
 | 髪の色相を `drifting warmer to the ends` から `drifting to a smoky, still cool tint at the ends` に替える | 紫の髪の毛先が桃色から藤色へ移る | ほぼ黒が減ることがある。金髪の毛先の桃色は変わらない | 候補 | `runs/2026-12-27-backlit-cel-211`、`runs/2026-12-27-backlit-cel-212` |
 | `unglazed white bisque`、題材の `paper collage`・`paper white`、`Fine parallel contour hatching on cloth folds` | 全面に紙のざらつきが付き、布と髪の影が斜線になる | `[NEGATIVE]` に `paper grain` があっても出る | 候補 | `runs/2026-12-31-porcelain-cutout-3` |
 | 上の行の語を消し、`Smooth, clean digital flats, screen-sharp and grain-free`、`Cloth shadows as a few big, irregular, hard-edged patches, slightly deeper and more saturated`、`Wide smooth hair planes in two pale tones, darker taupe undersides as solid shapes` と、`[NEGATIVE]` の `Hatched or cross-hatched shadows, engraving lines` を書く | ざらつきと斜線が消え、髪が広い面と濃い裏側に分かれる | 境目の密度が下がる。頬の斜線は残る | 候補 | `runs/2026-12-31-porcelain-cutout-4` |
+| `Hair nearly as light as the skin, wide smooth planes in two very pale tones`、`Hair undersides as solid dusty-taupe shapes, seen between locks`、`Slender ribbon locks overlapping and fanning apart, a few white stray strands`。題材の髪色も `Silvery white-greige` にする | 髪が白い細い束に分かれて重なり、間から濃い裏側がのぞく | なし | 候補 | `runs/2026-12-31-porcelain-cutout-9` |
+| `Cloth shadows as clusters of leaf-shaped, hard-edged patches at gathers` | 布の影の数が増え、形に動きが出る | 同時に書いた `Loose, thin rib lines following the cloth` は効かない | 候補 | `runs/2026-12-31-porcelain-cutout-9` |
 
 ## 光・色
 
