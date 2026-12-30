@@ -317,6 +317,8 @@
 | `opened into full round circles, startled doll stare`、`Upper lid mostly a thin, broken line` と、`[NEGATIVE]` の `long fanned lashes, mascara, heavy lash band` と `Half-lidded, sleepy or glamorous eyes` | 目が丸く見開き、まつ毛の帯が消える | なし | 候補 | `runs/2026-12-31-porcelain-cutout-5` |
 | `Only three short, stubby, curled lash tufts per eye, spaced apart` と `Each tuft plump as a petal` | 束が3つに分かれる | まぶたから浮いた花びらに見える | 候補 | `runs/2026-12-31-porcelain-cutout-5` |
 | `Peach-orange blush pooled under each eye, clearly visible at thumbnail size, feathered edge` と `Blush crossed by level, side-to-side pen lines, gently bowed like ripples` | 縁のぼけた杏色の頬に、横向きの弧の線が入る | `horizontal pen hatches` では線が斜めのまま | 候補 | `runs/2026-12-31-porcelain-cutout-3`、`runs/2026-12-31-porcelain-cutout-5` |
+| `Upper lid line thin at the inner corner, swelling into a sketchy dusty-brown wedge at the outer corner` と `Three short, thick lash tufts growing out of that wedge, wide at the root, curling up to a point` | まつ毛がまぶたの線から生え、浮いた花びらが消える | 束の先が鋭くなる | 候補 | `runs/2026-12-31-porcelain-cutout-6` |
+| 正円の虹彩に `half the width of the eye` を足す | 虹彩が上まぶたから離れ、上下に白目が出る | 睨むような目になり、杏色の底も消える | 候補 | `runs/2026-12-31-porcelain-cutout-6` |
 
 ## 未検証の問い
 
