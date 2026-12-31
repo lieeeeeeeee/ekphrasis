@@ -341,8 +341,10 @@
 | 肌を `Cool, pale gray-white skin, barely blue, not a trace of pink` と書く | 効かない。`Icy, neutral snow-white skin, barely blue` と色みが変わらず、わずかに明るくなる | なし | 候補 | `runs/2026-12-31-porcelain-cutout-40` |
 | `Bottom rim under that dome turning saturated crimson red`、`one bold wine-red streak along its outer side` | 虹彩の下に赤がはっきり出る | 朱色のリボンや牙に見える。瞳孔も赤く塗られ、杏色の底とペンの筋が消える | 候補 | `runs/2026-12-31-porcelain-cutout-15` |
 | `Oversized eyes set wide apart` の `set wide apart` を消し、`Irises sitting on the inner side of each eye, close to the nose, less than two iris widths between them`、`Blank white nearly as wide as an iris on the outer side of each iris, before the lashes`、`Nose high, just below the level of the iris bottoms, the mouth well below it` を書く | 虹彩が鼻側へ寄り、鼻が上がる。目・鼻・口・顎先の配置が目標に並ぶ | 同じ文の3枚で、瞳孔の間は目尻の間の約0.45〜0.55と揺れた (目標は約0.47) | 候補 | `runs/2026-12-31-porcelain-cutout-34`、`runs/2026-12-31-porcelain-cutout-35`、`runs/2026-12-31-porcelain-cutout-36` |
-| 白目を `each eye white as tall as it is wide, its outer and inner sides smoothly rounded` から `Each eye white tapering below: its lower outer side runs on a diagonal from the outer lash tip down to the bottom of the iris` に替え、涙袋の点を `strung wide apart down that diagonal` と書く | 目の横で線が立って始まるくせが弱まり、涙袋の点が斜めに並ぶ | これだけでは頬の線がまっすぐのまま。棘が増えることがある | 候補 | `runs/2026-12-31-porcelain-cutout-54`、`runs/2026-12-31-porcelain-cutout-55` |
+| 白目を `each eye white as tall as it is wide, its outer and inner sides smoothly rounded` から `Each eye white tapering below: its lower outer side runs on a diagonal from the outer lash tip down to the bottom of the iris` に替え、涙袋の点を `strung wide apart down that diagonal` と書く | 白目の外側の下が斜めに空き、涙袋の点が斜めに並ぶ。88周目では3枚中3枚 | 頬の線がまっすぐのままで、へこみは深くならない | 候補 | `runs/2026-12-31-porcelain-cutout-54`、`runs/2026-12-31-porcelain-cutout-55`、`runs/2027-01-01-porcelain-cutout-88` |
 | 絵柄の文を変えず、題材の大写しを `head tilted gently toward her shoulder and turned just slightly to one side` にする | 傾きが目標に近づき、画面全体の印象が近づく | 目の下はへこまず、頬が左右とも外へ丸く張る | 候補 | `runs/2026-12-31-porcelain-cutout-59` |
+| 題材の大写しを `slight three-quarter view, the nose pointing a little toward the right side of the image` と `the crown a little toward the left edge, the eye on the right slightly higher` にする | 3枚とも、画面の右を向き、左へ傾く。顔の印象が目標に近づく | `slight` でも、3枚中2枚は向きが付きすぎ、画面左の頬の線が耳に隠れる | 候補 | `runs/2027-01-01-porcelain-cutout-89` |
+| 題材の大写しを `almost frontal, turned only a touch toward the right side of the image` とし、`Both ears of the close-up in view, each set outside the face, the outline of each cheek drawn in front of the ear` と、頭の傾きの文を書く | 3枚とも、傾いたまま両耳と両頬の線が見える | 顔の向きはほぼ正面になる | 候補 | `runs/2027-01-01-porcelain-cutout-90` |
 | 虹彩の間隔・白目の幅・口の高さを、虹彩の個数でなく `the pair gathered toward the middle of the face`、`Broad blank white outside each iris`、`midway between the iris bottoms and the chin` と書く | 数値で書いた53周目の配置を保つ | なし | 候補 | `runs/2026-12-31-porcelain-cutout-61` |
 | `Oversized, wide-open round eyes, each eye white as tall as it is wide, its outer and inner sides smoothly rounded`、`Upper lid as one short, slim arc over the outer half of the eye, ending above the middle of the iris, bare skin from there to the nose`、`A clear band of white between that arc and the top of the iris` と、`[NEGATIVE]` の `pointed eye ends, lid line running toward the nose` を書く | アーモンド形の白目が丸く開き、虹彩がまぶたから離れて浮く | まぶたの線は目頭側まで残る。2枚中1枚では虹彩の上端がまぶたに接した | 候補 | `runs/2026-12-31-porcelain-cutout-38`、`runs/2026-12-31-porcelain-cutout-39` |
 | 題材の `hand on cheek` を、`fingertips lightly touching the side of the cheek near the ear, palm and wrist held outside the face` と `Entire jawline of the close-up in plain view from ear to ear` に替える | 頬杖が消え、顎の線が見える | 手前の切り抜きが顔に重なることがある。`Bird, envelope and every cutout kept clear of that face` を足した1枚では重ならなかった | 候補 | `runs/2026-12-31-porcelain-cutout-29`、`runs/2026-12-31-porcelain-cutout-30` |
@@ -361,7 +363,7 @@
 | 1枚 | 前の周と1枚ずつ比べただけで、生成の揺れと分けていない |
 | 未分離 | 他の文と同時に替えたため、どの文の効果か分けていない |
 
-割合は、目尻の間を100%とする。同じ文の5枚 (84周目と `runs/2027-01-01-porcelain-cutout-84-repeat`) でも、次の幅で揺れた。1枚どうしの差がこの幅に収まるときは、文の効果と見ない。
+割合は、目尻の間を100%とする。84周目の文の5枚 (84周目と `runs/2027-01-01-porcelain-cutout-84-repeat`) でも、次の幅で揺れた。1枚どうしの差がこの幅に収まるときは、文の効果と見ない。
 
 - 画面左のへこみの深さ: 0.3〜1.0% (髪に隠れない4枚)
 - 頬の赤みの高さの顔幅: 72〜84%
@@ -443,6 +445,7 @@
 | `the line slants diagonally inward at once, a broad, shallow hollow like the inside of a spoon` | へこまず、頬が目の横から顎先まで外へ丸く張る | 口の下の張りも弱まる | 1枚 | 61 |
 | `from the ear top the line cuts deeply inward, one big, round, smooth scoop right under the outer eye` と `Face narrow beside the mouth, its sides right below the outer rims of the irises` | 頬の幅が目標に並ぶ。ユーザーは、頬の幅だけを「62周目でいい」と判定 | へこみは0.3%。口の下から顎先までがV字に寄る | 1枚 | 62 |
 | `all the way in before the blush begins, then it bends and drops steeply past the blush to mouth level` | 画面左1.6%、画面右1.4%へこむ | へこみの位置は上がらない。口の下が少し角ばる | 1枚 | 77 |
+| 線が立つ所を目のすぐ下へ上げる: `a long concave neck starting right under the eyes`、`the face already at its slimmest there, the blush running right up to the cheek line`、`from that high hollow the line rounds softly and runs down past the blush and well past the mouth, the face holding that same slim width` | へこみは3枚で0.7〜1.4% (84周目の文は0.3〜1.0%)。頬の赤みが3枚とも輪郭まで届く | へこみの位置は上がらない。3枚中2枚で、顎先がこぶのように出っぱる。白目の下を細くする文を併せた88・90周目では、こぶは6枚中1枚にわずかに残るだけだが、へこみは0.3〜1.0%に戻る | 繰り返し | 87、88、90 |
 | `Ears set high, ear tops level with the outer lash tips` と `Front edge of each ear lying right along the cheek line` | 正面の顔で、耳の上端が目尻のまつ毛の高さまで上がる | 頬の線は立ったままで、へこまない。横を向いた小さな顔の耳は低いまま | 1枚 | 61 |
 
 #### 口の下の張り (2段目)
