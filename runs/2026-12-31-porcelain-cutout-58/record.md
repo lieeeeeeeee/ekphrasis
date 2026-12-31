@@ -26,3 +26,7 @@
 - 色: 肌が桃色に寄った。
 
 比較は `private/runs/2026-12-31-porcelain-cutout-58/` の `eye-side.png` (左から目標、56周目、58周目)、`outline/outline-diff.png`、`small-faces.png` (上段が目標、下段が58周目)。
+
+## ユーザーの判定
+
+56〜60周目は、どれも微妙。53周目が一番よい。次も53周目を出発点にする。
