@@ -340,65 +340,142 @@
 | `Apricot-orange blush, yellower than pink, pooled under each eye` の1行だけを替える | 頬が目標と同じ杏色になる | 肌の桃色化と太い輪郭線は出ない | 候補 | `runs/2026-12-31-porcelain-cutout-15`、`runs/2026-12-31-porcelain-cutout-40`、`runs/2026-12-31-porcelain-cutout-41` |
 | 肌を `Cool, pale gray-white skin, barely blue, not a trace of pink` と書く | 効かない。`Icy, neutral snow-white skin, barely blue` と色みが変わらず、わずかに明るくなる | なし | 候補 | `runs/2026-12-31-porcelain-cutout-40` |
 | `Bottom rim under that dome turning saturated crimson red`、`one bold wine-red streak along its outer side` | 虹彩の下に赤がはっきり出る | 朱色のリボンや牙に見える。瞳孔も赤く塗られ、杏色の底とペンの筋が消える | 候補 | `runs/2026-12-31-porcelain-cutout-15` |
-| `the outer lashes reaching right to the edges of the cheeks`、`Mouth low on the face, close above the chin, half as far from the chin tip as from the eyes`、`Soft cheeks rounding inward at mouth level, then one short slant into a small, blunt, faintly angled chin`、`Ears half covered by hair, short slender neck` と、`[NEGATIVE]` の `Long lower face, long straight jawline, broad flat chin, bare cheek margins outside the eyes` | 口の下が短くなり、頬の幅が目尻に並ぶ。耳が髪に隠れ、首も短く見える | ユーザーは顔の形が違うと不採用。目標は、頬が口へ向けてすぼまり、平らな底に小さな顎が付く形である。顎先の浅い角は、2枚中1枚で出た。3行に縮めて `[ANATOMICAL RENDERING]` の最後に置くと、目から顎先までは、目尻の間の約0.55までしか縮まなかった。どの文が効いたかは分けていない | 候補 | `runs/2026-12-31-porcelain-cutout-16`、`runs/2026-12-31-porcelain-cutout-17`、`runs/2026-12-31-porcelain-cutout-19` |
-| 輪郭を `Short, compact face, full soft cheeks no wider than the outer lashes, mouth close above a small, blunt, faintly angled chin` などの1行で書く | 顔は少し短くなる | 頬の丸みが足りず、顎がV字に寄る。上の行の4行より弱い | 候補 | `runs/2026-12-31-porcelain-cutout-18`、`runs/2026-12-31-porcelain-cutout-20` |
-| 顔を `Face outline as an inverted trapezoid with a tiny chin attached underneath, like an upside-down pear`、`Widest at the outer eye corners, then the cheek contour cuts inward steeply right below the eyes, narrow beside the mouth`、`Two distinct jaw corners, each directly below a pupil, just under mouth level`、`Face ending abruptly right under the mouth: a wide, almost horizontal jaw edge from corner to corner`、`One tiny chin tip dipping only slightly below that edge, mouth to chin barely longer than nose to mouth` と書く | ユーザーは、この文を強めた30周目を「目標は角ばっていない」と不採用。頬が直線で口へすぼまり、口の下で角を付けて折れる。逆台形に小さな顎が付いた輪郭になる | 角の位置を瞳で示す行を入れる前は浅いV字、底を水平と書く前は顎が低いままだった。顎先の出っ張りは弱い。同じ文の5枚で、口の横の幅は、目標に重なる幅からやや広い幅まで揺れた | 候補 | `runs/2026-12-31-porcelain-cutout-21`、`runs/2026-12-31-porcelain-cutout-22`、`runs/2026-12-31-porcelain-cutout-23` |
-| 上の行の頬の文を `Flat, lean cheeks with no bulge: from there each side is one clean, straight diagonal, slanting steeply inward to the jaw corner` に替え、`[NEGATIVE]` に `Puffy cheeks, outward-curving cheek line` を足す | 頬のふくらみが消え、左右とも直線で顎の角へ落ちる。角と平らな底がはっきり出る | 顔が角ばる。ユーザーは不採用 | 候補 | `runs/2026-12-31-porcelain-cutout-30` |
-| 顔を `Squat, compact face shaped like a soft upside-down pear: broad at eye level, tapering quickly below the eyes, curves everywhere`、`Face ending right under the mouth in a shallow, gently curved bottom, about as wide as the distance between the pupils`、`One tiny, rounded chin nub at the middle of that bottom, the line curving slightly inward on each side of it`、`Mouth to chin barely longer than nose to mouth` と、`[NEGATIVE]` の `Angular jaw, jaw corners, straight-cut cheeks` で書く | 角のない曲線のまま、短い顔に小さな顎が付く | `Squat, compact` と `ending right under the mouth` を書かないと、下半分が長い卵形になる。口の横は `Face clearly narrow at mouth level, ... still soft and rounded` を足すと細くなる | 候補 | `runs/2026-12-31-porcelain-cutout-31`、`runs/2026-12-31-porcelain-cutout-32`、`runs/2026-12-31-porcelain-cutout-33` |
 | `Oversized eyes set wide apart` の `set wide apart` を消し、`Irises sitting on the inner side of each eye, close to the nose, less than two iris widths between them`、`Blank white nearly as wide as an iris on the outer side of each iris, before the lashes`、`Nose high, just below the level of the iris bottoms, the mouth well below it` を書く | 虹彩が鼻側へ寄り、鼻が上がる。目・鼻・口・顎先の配置が目標に並ぶ | 同じ文の3枚で、瞳孔の間は目尻の間の約0.45〜0.55と揺れた (目標は約0.47) | 候補 | `runs/2026-12-31-porcelain-cutout-34`、`runs/2026-12-31-porcelain-cutout-35`、`runs/2026-12-31-porcelain-cutout-36` |
-| 上の輪郭の文から `mochi cheeks` と `round cheeks` を消し、`Face at its very widest level with the eyes, the outer lashes reaching the edge of the face`、`From the outer end of each eye the outline already glides inward, one slim, smooth curve hugging the underside of the blush, well inside the lashes by nose level` と、`[NEGATIVE]` の `puffy cheeks, chubby cheeks, face widest at the blush` を書く | 頬の下ぶくれが消え、角のない一続きの弧になる | ユーザーは「全然違う」と不採用。口の下のふくらみまで消える。目がアーモンド形になることがある。次の行の目の文を併せると、輪郭を保ったまま丸く開く。`only a thin margin of skin outside the lashes` と `From pupil level down` に弱めると、小さな顔の下ぶくれが少し戻る | 候補 | `runs/2026-12-31-porcelain-cutout-37`、`runs/2026-12-31-porcelain-cutout-38`、`runs/2026-12-31-porcelain-cutout-39`、`runs/2026-12-31-porcelain-cutout-40`、`runs/2026-12-31-porcelain-cutout-41` |
-| 輪郭を `Side of the face drawn as an S-curve in three beats` に続けて、`First beat: from the outer end of each eye the line swoops steeply inward down to mouth level, scooped slightly hollow beside the blush`、`Second beat: just below mouth level the line swells back out into a small, soft, round jowl, plump like the bulb of a pear`、`Third beat: from that swell it draws in fast to the chin` と書き、`[NEGATIVE]` の `puffy cheeks, chubby cheeks, wide lower cheeks` を消す | 一続きの弧が、斜めの切れ込み、口の下の丸い張り、顎先へのしぼみに分かれる | 切れ込みはまっすぐで、えぐれない。`Squat, compact` と `Short lower face` を併せると顔が短くなる。小さな顔には出なかった | 候補 | `runs/2026-12-31-porcelain-cutout-42`、`runs/2026-12-31-porcelain-cutout-43` |
-| 上の行の文に、`Every face, close-up and tiny cutouts alike, silhouetted like a light bulb hanging tip down: a broad round globe across the eyes, a concave neck at the cheeks, a small rounded base around the mouth` と `Cheeks pinched in as if squeezed between two fingers` を足す | 頬のえぐれ、口の下の丸い張り、顎先の手前のくぼみが出る。洋梨のたとえより強い | 横を向いた小さな顔では弱い | 候補 | `runs/2026-12-31-porcelain-cutout-45`、`runs/2026-12-31-porcelain-cutout-46` |
-| 口と顎先の高さを、虹彩の高さを物差しにして `Mouth set low, a full iris height below the irises, the chin tip another iris height below the mouth` と書く | 口と顎先が目標の高さまで下がる | 口の下の張りがやや細くなった | 候補 | `runs/2026-12-31-porcelain-cutout-46` |
-| 2・3段目を `at mouth level the line turns almost straight down and keeps dropping past the mouth, then rounds into a small, plump jowl, its fullest curve halfway between mouth and chin`、`from under the jowl a short curve gathers in to the chin, the chin tip only slightly lower than the jowls` と書く | 頬のえぐれ、口の下の張り、顎先の手前のくぼみがそろい、輪郭が目標にほぼ重なる | 1段目に `like a scoop taken out of the cheek` と `squeezed between two fingers` があると、目の横が膨らみ、頬が急にへこむ | 候補 | `runs/2026-12-31-porcelain-cutout-48`、`runs/2026-12-31-porcelain-cutout-49` |
-| 1段目を `the line slants steeply inward right away in one unbroken, barely concave sweep, smooth past the ear and the blush all the way to mouth level` と書き、`squeezed between two fingers` を消し、`[NEGATIVE]` に `bump beside the eye, dent under the eye, kinked cheek line` を足す | 目の横の膨らみが消え、目尻から口までがなめらかな1本の線になる。口の下の張りは残る | 目の下のへこみも消え、頬がまっすぐになる | 候補 | `runs/2026-12-31-porcelain-cutout-49` |
-| 1段目を `like a big round scoop taken out of the face just below the outer lashes, deepest at the level of the iris bottoms, cutting in close to the crimson dots` と書き、`Cheeks scooped hollow right under the outer half of each eye` を足す | 線が目の下で寝て入り、頬の赤みの横で立つ、へこんだ形になる。目の横は膨らまない | 顔が少し長くなり、涙袋の点が縦長になる | 候補 | `runs/2026-12-31-porcelain-cutout-52` |
 | 白目を `each eye white as tall as it is wide, its outer and inner sides smoothly rounded` から `Each eye white tapering below: its lower outer side runs on a diagonal from the outer lash tip down to the bottom of the iris` に替え、涙袋の点を `strung wide apart down that diagonal` と書く | 目の横で線が立って始まるくせが弱まり、涙袋の点が斜めに並ぶ | これだけでは頬の線がまっすぐのまま。棘が増えることがある | 候補 | `runs/2026-12-31-porcelain-cutout-54`、`runs/2026-12-31-porcelain-cutout-55` |
-| `Cheeks pinched deeply hollow right under the eyes, as if squeezed between two fingers at the level of the iris bottoms` と、1段目の終わりに `it bends smoothly and stands almost vertical, falling past the blush and the mouth` を書く | 頬の線が寝てから立ち、浅くへこむ | 輪郭が歪になる (ユーザーの判定で不採用)。へこみの底が、書いた位置より低い頬の赤みの横に出る | 候補 | `runs/2026-12-31-porcelain-cutout-55` |
-| 顔の形を `like a small handbell held upside down: the flared lip across the eyes, the slim hollow waist at the blush, the plump rounded shoulders low beside the chin, the tiny crown as the chin tip` にたとえ、頬の線を `one relaxed, unbroken pen stroke, a long lazy S` と書く | 目尻から顎先までが、歪みのないなめらかな1本の線になる。ほっぺの張りも低い | ユーザーは不採用 (53周目のほうがよい)。へこみは浅い。顔が短くなる | 候補 | `runs/2026-12-31-porcelain-cutout-56` |
-| 上の行のたとえを `a tall handbell`、`a long, slender, hollow waist from the lower lashes down past the mouth`、`falls long and slim past the blush` に替える | 目の下で線が寝る | 顔全体が細くなり、ほっぺの張りが消えて、顎先のとがったV字になる | 候補 | `runs/2026-12-31-porcelain-cutout-57` |
-| ハンドベルのたとえを `a squat, plump handbell`、`broad, full, rounded shoulders low beside the chin, as broad as the waist above them` に替える | ほっぺの張りが目標の高さまで下がる | 顔全体が丸く短くなり、目の下はへこまない。肌が桃色に寄り、虹彩がグラデーションになる | 候補 | `runs/2026-12-31-porcelain-cutout-58` |
-| ハンドベルの文に `a big, round, smooth scoop taken out of the face just below the outer lashes, deepest at the level of the iris bottoms` を足す | 顔の長さが少し戻る | 目の下はへこまない。口の下が細くなる | 候補 | `runs/2026-12-31-porcelain-cutout-60` |
 | 絵柄の文を変えず、題材の大写しを `head tilted gently toward her shoulder and turned just slightly to one side` にする | 傾きが目標に近づき、画面全体の印象が近づく | 目の下はへこまず、頬が左右とも外へ丸く張る | 候補 | `runs/2026-12-31-porcelain-cutout-59` |
-| 2段目を `swells into a small, plump, low-hanging cheek, its fullest curve far below the mouth, just above the level of the chin tip`、3段目を `a short, shallow curve gathers in to the chin, the chin tip barely lower than the cheeks` と書く | ほっぺの張りが顎先へ近づき、顎先の突き出しが消える (53周目)。54・55周目では下がらなかった | なし | 候補 | `runs/2026-12-31-porcelain-cutout-53`、`runs/2026-12-31-porcelain-cutout-55` |
-| 1段目を `cuts inward at a low slant and tucks in under the eye, hollowed right below the outer lashes`、最大幅の行を `a little bare skin showing outside the outer lashes` と書く | 目の下はへこまない。目尻の外に肌が見える | 顔が長くなる | 候補 | `runs/2026-12-31-porcelain-cutout-50` |
-| 顔の形を `like a trumpet bell opening upward from a small rounded cup` にたとえる | 頬の線はほぼまっすぐのまま | まつ毛がハッチングのない塗りになる | 候補 | `runs/2026-12-31-porcelain-cutout-51` |
-| 2・3段目を `a small, plump, round jowl, like a cheek with a candy tucked low inside`、`runs in low and shallow, then dips into the chin` と書く | 張りが口と同じ高さまで上がり、その下が痩せる | 顔が短くなる | 候補 | `runs/2026-12-31-porcelain-cutout-47` |
-| `Ears set high, ear tops level with the outer lash tips` と `Front edge of each ear lying right along the cheek line` を足す | 正面の顔で、耳の上端が目尻のまつ毛の高さまで上がる | 頬の線は立ったままで、へこまない。横を向いた小さな顔の耳は低いまま | 候補 | `runs/2026-12-31-porcelain-cutout-61` |
-| 1段目を `the line slants diagonally inward at once, a broad, shallow hollow like the inside of a spoon`、顎を `Whole jaw like a shallow bowl with a small rounded tip` と書く | へこまず、頬が目の横から顎先まで外へ丸く張る | 口の下の張りも弱まる | 候補 | `runs/2026-12-31-porcelain-cutout-61` |
 | 虹彩の間隔・白目の幅・口の高さを、虹彩の個数でなく `the pair gathered toward the middle of the face`、`Broad blank white outside each iris`、`midway between the iris bottoms and the chin` と書く | 数値で書いた53周目の配置を保つ | なし | 候補 | `runs/2026-12-31-porcelain-cutout-61` |
-| `Slim, narrow cheeks, drawn in well inside the outer lashes`、`Face narrow beside the mouth, its sides right below the outer rims of the irises` と、`[NEGATIVE]` の `Wide cheeks, broad lower face` を足す | 頬の幅が目標に並ぶまで狭まる | 目の下はへこまない。口の下から顎先までがV字に寄る。白目・耳・深さの文も同時に替えた | 候補 | `runs/2026-12-31-porcelain-cutout-62` |
-| 53周目のへこみの文に、`Slim, narrow cheeks, drawn in well inside the outer lashes`、`Face slim beside the mouth, the jaw below it still broad, like the bottom of a shallow bowl`、`a broad, gentle, nearly level slope toward the chin` を足す | 頬が内へ入り、口の下で低くふくらみ、浅い顎へ続く。小さな顔にも出る | 大写しでは、へこみが口の高さまで下がり、顎先がこぶのように出っぱる | 候補 | `runs/2026-12-31-porcelain-cutout-63` |
-| 上の行の3段目を `from under that low cheek a short, shallow curve gathers in to the chin, the chin tip barely lower than the cheeks` に戻す | 顎先のこぶが消え、赤みの横のへこみと口の下の張りが残る。赤みから顎先までが目標とほぼ重なる | 目の横が立ち、虹彩の底の高さで外へ小さく張る | 候補 | `runs/2026-12-31-porcelain-cutout-65` |
-| 顎を `jaw and chin a single flowing curve, all bends gentle` と書き、`[NEGATIVE]` に `knobby chin, wavy jawline` を足す | 顎先のこぶが消える | へこみと口の下の張りも消え、長い弧になる | 候補 | `runs/2026-12-31-porcelain-cutout-64` |
-| 口の下のふくらみの文を消し、`one hollow curve, then one clear turn`、`dropping on, still hollow, to well below the mouth`、`one tight, rounded bend, the line swinging from upright to nearly level at once`、`a long, shallow slope runs in to the chin` と書く。`[NEGATIVE]` に `Plump cheeks, puffy jowls, cheeks swelling below the mouth` を足す | 頬がふくらまず、口の下の低い所で向きが変わる。輪郭のずれが、測った周の中で最も小さい | 頬の線がまっすぐに近く、へこみは出ない | 候補 | `runs/2026-12-31-porcelain-cutout-67`、`runs/2026-12-31-porcelain-cutout-69` |
-| 上の行の曲がり目を `one soft turn`、`a small rounded bend toward the chin` と弱く書く | ふくらみが消える | 曲がり目も消え、頬から顎先まで1本の丸い弧になる | 候補 | `runs/2026-12-31-porcelain-cutout-66` |
-| 53周目の3段の文を残し、2段目だけを `then swells ever so slightly into a small, soft, low-hanging cheek` に替える | へこみの深さを保ったまま頬が細くなり、口の下のふくらみがわずかになる | 口の下から顎先までがやや細い | 候補 | `runs/2026-12-31-porcelain-cutout-71` |
-| 口の下のふくらみを `eases outward by just a hair, the faintest soft fullness` と弱く書き、`[NEGATIVE]` に `Plump cheeks, puffy jowls` を足す | ふくらみと一緒にへこみも消え、頬がまっすぐになる | 口の下が角ばる。ふくらみの文を弱めるか消した64・66〜70周目は、どれもへこみが0.2%以下 | 候補 | `runs/2026-12-31-porcelain-cutout-70` |
-| `[NEGATIVE]` から `cheeks bulging beside the blush, bump beside the eye, kinked cheek line` を消し、`flat cheek line` を足す | 目の下のへこみが、53周目の2倍に深くなる。画面左の輪郭が目標にほぼ重なる | 画面右の口の高さが外へ張る | 候補 | `runs/2026-12-31-porcelain-cutout-72` |
-| 顔の形を `like a stubby mushroom: a broad round cap across the eyes, its rim curling sharply in right under the outer lashes, a slim, hollow-sided stem at the cheeks, the foot of the stem swelling just slightly below the mouth` にたとえる | 頬の赤みの下がはっきりくびれる | 口の下が四角く張り、顔が短くなる。根元を `only a touch fuller, rounding off … into a shallow, pointed base` にすると張りは消えるが、くびれも浅くなる (74周目) | 候補 | `runs/2026-12-31-porcelain-cutout-73`、`runs/2026-12-31-porcelain-cutout-74` |
-| 72周目の `[NEGATIVE]` から `Angular jaw, jaw corners, straight-cut cheeks, V-shaped jaw, straight slanted cheeks, flat cheek line` も消す | へこみが消え、頬が目の横から口の下まで直線になる | 棘が4本に増える | 候補 | `runs/2026-12-31-porcelain-cutout-75` |
-| 72周目に `Slim, narrow cheeks, drawn in well inside the outer lashes`、`Face slim beside the mouth, the jaw below it still broad, like the bottom of a shallow bowl`、`[NEGATIVE]` の `Wide cheeks` を足す | へこみを保って頬が細くなり、口の下で丸く向きを変える | 画面右のへこみが浅くなる | 候補 | `runs/2026-12-31-porcelain-cutout-76` |
-| 上の行の1段目の終わりを `all the way in before the blush begins, then it bends and drops steeply past the blush to mouth level` に替える | 画面右のへこみも深くなる | へこみの位置は上がらない。口の下が少し角ばる | 候補 | `runs/2026-12-31-porcelain-cutout-77` |
-| 76周目の2段目の低い頬に `round as a little steamed bun, turning in one full, wide curve,` を足す | 頬が丸くなる。目を閉じた小さな顔にも出る | 顔全体が短く細くなる。ふくらみから顎先までも縮むが、顔の長さに占める割合は変わらない。へこみがやや浅くなる。棘が4本に増える | 候補 | `runs/2026-12-31-porcelain-cutout-79` |
-| 上の行の終わりを `sagging heavy and low, … its underside almost level with the chin tip` に替える | へこみが目のすぐ下に深く出る | 頬が垂れて顎と横に並び、顎の底が3つに分かれる | 候補 | `runs/2026-12-31-porcelain-cutout-80` |
-| 上の行の `sagging heavy and low` を消し、`swells ever so slightly into a small, soft, low-hanging cheek`、`its underside only a little above the chin tip` にする | 顔幅と顔の長さが目標とほぼ同じになる | 頬の張りとへこみが弱く、顎が長めに戻る | 候補 | `runs/2026-12-31-porcelain-cutout-81` |
-| 3段目を `the line turns in almost level, a very short, flat run to the chin` に替え、`Short chin, tucked up close beneath the mouth` を足す | 顎は短くならない | へこみが消え、頬が直線になって顎へV字に落ちる | 候補 | `runs/2026-12-31-porcelain-cutout-78` |
-| 76周目の3段目を `the round of the cheek does not stop there, it keeps rolling on underneath in the same soft curve, carried down nearly as far as the chin` に替え、`The face keeps its full height from eyes to chin` を足す | 顎の落差は縮まない | 頬が広く、顔が長くなる。へこみが浅くなる | 候補 | `runs/2027-01-01-porcelain-cutout-82` |
-| 76周目の3段目を `the undersides of both cheeks and the chin run together as one wide, gently sagging curve, slack as a hammock, the chin only its lowest point, dipping a touch below the cheeks` に替え、2段目の終わりを `its underside resting close to the level of the chin tip` にする | 顎の落差が縮み、頬の下から顎先までが目標とほぼ平行になる。頬と顎は分かれない | 顔がやや短くなり、画面左のへこみが消える | 候補 | `runs/2027-01-01-porcelain-cutout-83` |
-| 上の行の2段目に `sagging heavy and low,` を足す | 短い顎を保ったまま、へこみが戻る。頬と顎は分かれない | へこみの位置が耳たぶの高さと低い。同じ文の5枚で、短い顎は毎回出たが、へこみは0.3〜1.0%と揺れた | 候補 | `runs/2027-01-01-porcelain-cutout-84`、`runs/2027-01-01-porcelain-cutout-84-repeat` |
-| 上の行に `round as a little steamed bun, turning in one full, wide curve,` と `The face keeps its full height from eyes to chin, the cheeks filling its lower end, only the chin itself small.` を足す | 頬の下が丸くなり、顔の高さが戻る。顎の落差は短いまま | 頬が大きく広がり、へこみが浅くなる | 候補 | `runs/2027-01-01-porcelain-cutout-85` |
-| 上の行の高さの文を `The face keeps its full height from eyes to chin.` だけにする | 頬の広がりが収まり、顔の高さは保たれる。へこみが深くなる | 蒸しパンのたとえと `sagging heavy and low` が重なり、頬が垂れて顎と分かれる | 候補 | `runs/2027-01-01-porcelain-cutout-86` |
-| `On a turned head the far cheek keeps the same three beats: in beside the blush, out below the mouth, in to the chin` を足す | 横を向いた小さな顔にも、頬の切れ込みと口の下の張りが出る | なし | 候補 | `runs/2026-12-31-porcelain-cutout-47`、`runs/2026-12-31-porcelain-cutout-48` |
-| 口の下を `a full, soft, round jowl, its lowest curve almost level` と書き、大写しの頭を傾けて横へ向ける | 頬の丸い、長めの顔に戻る | 目も小さくなる。どちらが崩したかは分けていない | 候補 | `runs/2026-12-31-porcelain-cutout-44` |
 | `Oversized, wide-open round eyes, each eye white as tall as it is wide, its outer and inner sides smoothly rounded`、`Upper lid as one short, slim arc over the outer half of the eye, ending above the middle of the iris, bare skin from there to the nose`、`A clear band of white between that arc and the top of the iris` と、`[NEGATIVE]` の `pointed eye ends, lid line running toward the nose` を書く | アーモンド形の白目が丸く開き、虹彩がまぶたから離れて浮く | まぶたの線は目頭側まで残る。2枚中1枚では虹彩の上端がまぶたに接した | 候補 | `runs/2026-12-31-porcelain-cutout-38`、`runs/2026-12-31-porcelain-cutout-39` |
-| 顎の手前のくぼみを、`soft S-curve ... a shallow hollow beside the chin ... like the blunt tip of a lemon` か、`the jaw line lifts up close beneath the mouth and runs soft and almost level ... it sags into one tiny, blunt chin` と書く | ほぼ効かない | 前者は顎が長く尖る。後者は線がまっすぐになる | 候補 | `runs/2026-12-31-porcelain-cutout-35`、`runs/2026-12-31-porcelain-cutout-36` |
 | 題材の `hand on cheek` を、`fingertips lightly touching the side of the cheek near the ear, palm and wrist held outside the face` と `Entire jawline of the close-up in plain view from ear to ear` に替える | 頬杖が消え、顎の線が見える | 手前の切り抜きが顔に重なることがある。`Bird, envelope and every cutout kept clear of that face` を足した1枚では重ならなかった | 候補 | `runs/2026-12-31-porcelain-cutout-29`、`runs/2026-12-31-porcelain-cutout-30` |
 | 目の部品 (まぶた・棘・瞳孔・虹彩の底・下の三角) を、1つずつ別の行で細かく書く | 1枚ではそろうことがある | 同じ文でも、瞳孔・底・三角の形が1枚ごとに変わる | 候補 | `runs/2026-12-31-porcelain-cutout-14`、`runs/2026-12-31-porcelain-cutout-16`、`runs/2026-12-31-porcelain-cutout-18`、`runs/2026-12-31-porcelain-cutout-19`、`runs/2026-12-31-porcelain-cutout-20` |
 | 目の説明を約半分に絞り、まぶたと棘を `built from rough ballpoint hatching: bundled parallel mauve-brown pen strokes, pale slivers showing between them` と書く | まぶたと棘に、ペンの筋がはっきり入る | 1枚は塗りに見え、もう1枚は地の透けた線の束になった。絞らずに筋の指定だけを足した24周目では、筋が出ず目が崩れた | 候補 | `runs/2026-12-31-porcelain-cutout-24`、`runs/2026-12-31-porcelain-cutout-25`、`runs/2026-12-31-porcelain-cutout-26` |
 | まぶたと棘を `one continuous mauve-brown painted shape with a dark outline, packed inside with fine, parallel, darker-brown pen hatching` と書く | 塗りの中に細かい筋が入る | 筋が弧を横切るはしご状になる。次の1枚では筋がほぼ消えた | 候補 | `runs/2026-12-31-porcelain-cutout-27`、`runs/2026-12-31-porcelain-cutout-28` |
 | 虹彩を `floating in the white, a clear white gap between iris and lid arc`、`Only a thin sliver along the top rim inked in near-black and wine-red hatching, the rest of the iris bare flat taupe`、`tiny, hollow, hair-thin dusty-red ring with two or three diagonal strokes inside` と書く | 平らな虹彩がまぶたから離れ、細い三日月の影と、斜線入りの小さな瞳孔が出る | 3枚中1枚でそろった。残り2枚は虹彩がまぶたに接し、瞳孔の斜線が消えた。`Top rim shaded with the same ballpoint hatching` と書くと、筋が虹彩の上3分の1を覆う | 候補 | `runs/2026-12-31-porcelain-cutout-25`、`runs/2026-12-31-porcelain-cutout-26`、`runs/2026-12-31-porcelain-cutout-27`、`runs/2026-12-31-porcelain-cutout-28` |
-| `At mouth height the whole face is only as wide as the span between the outer edges of the two irises` | 口の横が狭まる | 顎先が上がり、顔が縦に潰れる | 候補 | `runs/2026-12-31-porcelain-cutout-28` |
+
+## 顔の輪郭
+
+`porcelain-cutout` で試した、輪郭の文の語彙。1つの題材でしか確かめていないため、確度はどの行も「候補」である。代わりに、根拠の強さを次の3つに分ける。
+
+| 強さ | 意味 |
+| --- | --- |
+| 繰り返し | 同じ文か同じ語を含む複数の絵で、同じ形が出た |
+| 1枚 | 前の周と1枚ずつ比べただけで、生成の揺れと分けていない |
+| 未分離 | 他の文と同時に替えたため、どの文の効果か分けていない |
+
+割合は、目尻の間を100%とする。同じ文の5枚 (84周目と `runs/2027-01-01-porcelain-cutout-84-repeat`) でも、次の幅で揺れた。1枚どうしの差がこの幅に収まるときは、文の効果と見ない。
+
+- 画面左のへこみの深さ: 0.3〜1.0% (髪に隠れない4枚)
+- 頬の赤みの高さの顔幅: 72〜84%
+- 顎の落差 (頬の丸みが終わる所から顎先まで) ÷ 顔の長さ (目尻から顎先まで): 18〜26%
+
+### 84周目の輪郭の文
+
+`runs/2027-01-01-porcelain-cutout-84/variants/sagging-hammock.txt` の文を、書かれた順に並べる。繰り返し出た効果は、短い顎、細い頬、ふくらみの句が支えるへこみの3つである。
+
+| 文面 | 出る形 | 副作用・条件 | 強さ | 根拠の周 |
+| --- | --- | --- | --- | --- |
+| `Every face, close-up and tiny cutouts alike, silhouetted like a light bulb hanging tip down: a broad round globe across the eyes, a long concave neck at the cheeks, a small rounded base below the mouth.` | 目の高さが広く、頬でくぼみ、口の下に小さな丸みが付く。洋梨のたとえより、くぼみと丸みがはっきり出る | へこみの深さは決めない。きのこのたとえに替えても0.9〜1.0%へこんだ | 1枚 | 45、46、73、74 |
+| `Face at its very widest level with the eyes, the outer lashes reaching the edge of the face.` | 頬の赤みの高さが最も広い、下ぶくれの顔が消える | 後半を `a little bare skin showing outside the outer lashes` に替えると、顔が長くなった | 未分離 | 37、50 |
+| `Slim, narrow cheeks, drawn in well inside the outer lashes.` | 頬が細くなる。足した3回とも、頬の赤みの高さの顔幅が狭まった (81→75%、81→72%、80→75%) | 毎回は細くならない。84周目の文の1枚は84%まで広がった | 繰り返し | 62、63、76、84 |
+| `Cheeks scooped deeply hollow right under the outer half of each eye, all their plumpness sunk low beside the chin, the side of the face an S-curve in three beats, the same on left and right.` | 目尻から顎先までが一続きの弧にならず、切れ込み、口の下の張り、顎先へのしぼみの3段に分かれる | `scooped deeply hollow` だけではへこまない。口の下のふくらみを消した文に足しても0%だった | 未分離 | 42、52、53、69 |
+| `First beat: from the outer lash tips the line dives inward at once, like a big, deep, round scoop taken out of the face just below the outer lashes, deepest just under the crimson dots, reaching in almost beneath the outer rim of the iris, then flows on smoothly past the blush to mouth level.` | 線が目の下で寝て入り、頬の赤みの横で立つ | へこみの底は、書いた位置 (涙袋の点のすぐ下) より低く、頬の赤みの横から耳たぶの高さに出る。この文だけではへこまない | 1枚 | 52、53、69、72、76、84 |
+| `Second beat: at mouth level the line turns almost straight down and keeps dropping well past the mouth,` | 口の高さにあった張りが、口より下へ下がる | なし | 1枚 | 48、53 |
+| `then swells into a small, plump, low-hanging cheek,` | へこみを支える。この句か、弱めた `swells ever so slightly into a small, soft, low-hanging cheek` がある絵は、へこみを測れた24枚中16枚が0.5%以上へこんだ。外すか `the faintest soft fullness` まで弱めた66〜70周目は、5枚中0枚 | あっても、顎を `single flowing curve` か `very short, flat run` と書いた周や、直線の頬を防ぐ禁止語を消した周では、0.2%以下になった | 繰り返し | 53、62〜86 |
+| `sagging heavy and low,` | 未確認。足した84周目はへこみが0.3%から1.0%へ戻ったが、同じ文の追加3枚は0.3〜0.4%だった | 蒸しパンのたとえと併せると、頬が垂れて顎と分かれる | 1枚 | 83、84 |
+| `its fullest curve far below the mouth,` | 張りの一番丸い所が顎先へ近づく | 目標より高い位置に残る | 1枚 | 53 |
+| 2段目の終わりの `its underside resting close to the level of the chin tip.` と、`Third beat: the undersides of both cheeks and the chin run together as one wide, gently sagging curve, slack as a hammock, the chin only its lowest point, dipping a touch below the cheeks.` | 顎が短くなり、頬の下から顎先までが浅い弧になる。顎の落差は8枚とも17〜26%で、この文のない76・82周目 (28%と29%) より小さい | 顔の長さは46〜54%と揺れる。84周目の文の5枚中1枚は、顎がV字に寄った | 繰り返し | 76、82〜86 |
+| `On a turned head the far cheek keeps the same three beats: in beside the blush, out below the mouth, in to the chin.` | 横を向いた小さな顔にも、頬の切れ込みと口の下の張りが出る | 毎回は出ない。前面の小さな顔は、頬がまっすぐ落ちることが多い (65・71・72・79周目) | 1枚 | 47、48、65、71、72、79 |
+| `Face slim beside the mouth, the jaw below it still broad, like the bottom of a shallow bowl.` | 口の横が細く、その下の顎は広いまま残る | V字の顎を防ぎきらない (78周目、84周目の文の5枚中1枚) | 未分離 | 63、69、76、78、84 |
+| `One tiny, softly rounded chin tip at the middle of that curve, barely peeking out.` | 小さく丸い顎先が、浅い弧の真ん中に付く | 前の文の `chin nub` と `the line curving slightly inward between swell and chin` は、広く浅い顎の文と重なると、顎先をこぶのように突き出す | 未分離 | 53、63、83 |
+| `Mouth set low, midway between the iris bottoms and the chin.` | 口の高さを、虹彩の個数で書いた文 (`a full iris height below the irises`) と同じ位置に保つ | なし | 1枚 | 46、61 |
+
+### `[NEGATIVE]` の輪郭の語
+
+| 語 | 結果 | 扱い | 強さ | 根拠の周 |
+| --- | --- | --- | --- | --- |
+| `angular jaw, jaw corners, straight-cut cheeks, V-shaped jaw, straight slanted cheeks, flat cheek line` | まとめて消すと、へこみが1.4%から0.1%になり、頬が目の横から口の下まで直線になった | 残す | 1枚 | 72、75 |
+| `Wide cheeks` | 頬が細くなる。`Slim, narrow cheeks` と同時に足した | 残す | 未分離 | 62、63、76 |
+| `one even arc from eye to chin` | 一続きの弧が3段に分かれる。3段の文と同時に足した | 残す | 未分離 | 42 |
+| `face widest at the blush` | 頬の下ぶくれが消える。最大幅を目の高さに置く文と同時に足した | 残す | 未分離 | 37 |
+| `cheeks fullest at mouth level, protruding chin` | 張りが下がり、顎先の突き出しが消える。2・3段目の文と同時に足した | 残す | 未分離 | 53 |
+| `full cheeks under the eyes, sharp pointed chin, wide U-shaped jaw, egg-shaped face, long lower face, big chin` | 単独の効果は試していない | 残す | 未分離 | 84 |
+| `bump beside the eye, dent under the eye, kinked cheek line, cheeks bulging beside the blush` | 49周目で前の3語を足すと、目の横の膨らみと一緒に目の下のへこみも消えた。72周目で `dent under the eye` 以外の3語を消すと、へこみが0.7%から1.4%へ深くなった。ただし、残っていた65周目も1.6%へこんだ | 入れない | 1枚 | 49、65、72 |
+| `Plump cheeks, puffy jowls, cheeks swelling below the mouth` | 入れた5枚とも、へこみが0.2%以下になった。ふくらみの句を外すか弱める変更と同時に足した | 入れない | 未分離 | 66〜70 |
+| `knobby chin, wavy jawline` | 顎先のこぶと一緒に、へこみと口の下の張りも消えた。`single flowing curve` と同時に足した | 入れない | 未分離 | 64 |
+| `long chin` | 顎は短くならず、V字に落ちた。`very short, flat run` と同時に足した | 入れない | 未分離 | 78 |
+
+### 形を崩す書き方
+
+| 書き方 | 崩れ方 | 強さ | 根拠の周 |
+| --- | --- | --- | --- |
+| `round as a little steamed bun, turning in one full, wide curve,` と `sagging heavy and low,` を2段目に併せる | 頬が垂れて顎と横に並び、顎の底が3つの張りに分かれる。へこみは2.0〜2.9%と深い。`the cheeks filling its lower end` も書いた85周目では、分かれない代わりに頬が広がった | 繰り返し (3枚中2枚) | 80、85、86 |
+| `The face keeps its full height from eyes to chin, the cheeks filling its lower end, only the chin itself small.` | 頬の赤みの高さの顔幅が83〜84%に広がる。`The face keeps its full height from eyes to chin.` だけにすると78%に収まり、顔の高さは保たれた | 繰り返し (2枚中2枚) | 82、85、86 |
+| 曲がりをならす語 (`a single flowing curve, all bends gentle`、`one soft turn`) を顎に使う | 3段の曲がりが消え、頬から顎先まで1本の丸い弧になる。64周目では、ふくらみの句を残してもへこみが消えた | 繰り返し (2枚中2枚) | 64、66 |
+| 線の向きを場所ごとに指定する (`it bends smoothly and stands almost vertical, falling past the blush and the mouth`、`then it bends and drops steeply past the blush`) | 線の向きが急に変わる。55周目は輪郭が歪になり、77周目は口の下がやや角ばった | 繰り返し (2枚中2枚) | 55、77 |
+| 顎の短さを直接書く (`the line turns in almost level, a very short, flat run to the chin`、`Short chin, tucked up close beneath the mouth`) | 顎は短くならない。頬が直線になり、顎へV字に落ちる | 1枚 | 78 |
+| 逆台形、角、直線で書く (`inverted trapezoid`、`Two distinct jaw corners`、`one clean, straight diagonal`) | 頬が直線になり、口の下で角を付けて折れる。ユーザーは「目標は角ばっていない」と不採用 | 繰り返し | 21〜23、30 |
+| 細長い語をくびれに使う (`a long, slender, hollow waist`、`falls long and slim past the blush`) | くびれだけでなく口の下まで細くなり、顎先のとがったV字になる | 1枚 | 57 |
+
+### 替えて試した文
+
+84周目の文に残らなかった書き方。同じ試行を避けるために残す。
+
+#### 顔全体のたとえ
+
+| 文面 | 出た形 | 副作用・条件 | 強さ | 根拠の周 |
+| --- | --- | --- | --- | --- |
+| 洋梨: `Squat, compact face shaped like a soft upside-down pear: broad at eye level, tapering quickly below the eyes, curves everywhere`、`Face ending right under the mouth in a shallow, gently curved bottom`、`One tiny, rounded chin nub at the middle of that bottom`、`Mouth to chin barely longer than nose to mouth` | 角のない曲線のまま、短い顔に小さな顎が付く | `Squat, compact` と `ending right under the mouth` がないと、下半分が長い卵形になる | 1枚 | 31、32、33 |
+| 逆さのハンドベル: `like a small handbell held upside down: the flared lip across the eyes, the slim hollow waist at the blush, the plump rounded shoulders low beside the chin, the tiny crown as the chin tip` と `one relaxed, unbroken pen stroke, a long lazy S` | 目尻から顎先までが、歪みのないなめらかな1本の線になる。口の下の張りも低い | へこみは浅く、顔が短い。ユーザーは不採用 | 1枚 | 56 |
+| 太いハンドベル: `a squat, plump handbell` と `broad, full, rounded shoulders low beside the chin, as broad as the waist above them` | 口の下の張りが目標の高さまで下がる | 顔全体が丸く短くなり、へこまない。肌が桃色に寄り、虹彩がグラデーションになる | 1枚 | 58 |
+| ハンドベルに、えぐりの文 `a big, round, smooth scoop taken out of the face just below the outer lashes, deepest at the level of the iris bottoms` を足す | 顔の長さが少し戻る | へこまない。口の下が細くなる | 1枚 | 60 |
+| トランペットの口: `like a trumpet bell opening upward from a small rounded cup` | 頬の線はほぼまっすぐのまま | まつ毛がハッチングのない塗りになる | 1枚 | 51 |
+| きのこ: `like a stubby mushroom: a broad round cap across the eyes, its rim curling sharply in right under the outer lashes, a slim, hollow-sided stem at the cheeks, the foot of the stem swelling just slightly below the mouth` | 頬の赤みの下がはっきりくびれる | 口の下が四角く張り、顔が短くなる。根元を `only a touch fuller, rounding off below the mouth into a shallow, pointed base` に替えると、張りは消える | 1枚 | 73、74 |
+
+#### 頬の線 (1段目)
+
+| 文面 | 出た形 | 副作用・条件 | 強さ | 根拠の周 |
+| --- | --- | --- | --- | --- |
+| `From the outer end of each eye the outline already glides inward, one slim, smooth curve hugging the underside of the blush, well inside the lashes by nose level` | 頬の下ぶくれが消え、角のない一続きの弧になる | 口の下のふくらみまで消える。ユーザーは「全然違う」と不採用 | 繰り返し | 37〜41 |
+| `the line swoops steeply inward down to mouth level, scooped slightly hollow beside the blush` | 斜めの切れ込みが出る | 切れ込みはまっすぐで、えぐれない | 1枚 | 42 |
+| `curves concave, like a scoop taken out of the cheek beside the blush` と `Cheeks pinched in as if squeezed between two fingers` | 頬の赤みの横がえぐれる | 目の横が膨らみ、頬が急にへこむ | 1枚 | 45、48 |
+| `the line slants steeply inward right away in one unbroken, barely concave sweep, smooth past the ear and the blush all the way to mouth level` | 目の横の膨らみが消え、目尻から口までがなめらかな1本の線になる | 目の下のへこみも消え、頬がまっすぐになる | 1枚 | 49 |
+| `cuts inward at a low slant and tucks in under the eye, hollowed right below the outer lashes` | へこまない | 顔が長くなる | 1枚 | 50 |
+| `Cheeks pinched deeply hollow right under the eyes, as if squeezed between two fingers at the level of the iris bottoms` | 頬の線が寝てから立ち、浅くへこむ | 輪郭が歪になる。ユーザーは不採用 | 1枚 | 55 |
+| `the line slants diagonally inward at once, a broad, shallow hollow like the inside of a spoon` | へこまず、頬が目の横から顎先まで外へ丸く張る | 口の下の張りも弱まる | 1枚 | 61 |
+| `from the ear top the line cuts deeply inward, one big, round, smooth scoop right under the outer eye` と `Face narrow beside the mouth, its sides right below the outer rims of the irises` | 頬の幅が目標に並ぶ。ユーザーは、頬の幅だけを「62周目でいい」と判定 | へこみは0.3%。口の下から顎先までがV字に寄る | 1枚 | 62 |
+| `all the way in before the blush begins, then it bends and drops steeply past the blush to mouth level` | 画面左1.6%、画面右1.4%へこむ | へこみの位置は上がらない。口の下が少し角ばる | 1枚 | 77 |
+| `Ears set high, ear tops level with the outer lash tips` と `Front edge of each ear lying right along the cheek line` | 正面の顔で、耳の上端が目尻のまつ毛の高さまで上がる | 頬の線は立ったままで、へこまない。横を向いた小さな顔の耳は低いまま | 1枚 | 61 |
+
+#### 口の下の張り (2段目)
+
+| 文面 | 出た形 | 副作用・条件 | 強さ | 根拠の周 |
+| --- | --- | --- | --- | --- |
+| `swells back out into a small, soft, round jowl, plump like the bulb of a pear` | 口のすぐ下が丸く張る | 目標より位置が高い | 1枚 | 42、43 |
+| `a full, soft, round jowl, its lowest curve almost level` | 頬の丸い、長めの顔になる | 目も小さくなる。大写しの頭の傾きも同時に替えた | 未分離 | 44 |
+| `a small, plump, round jowl, like a cheek with a candy tucked low inside` | 張りが口と同じ高さまで上がり、その下が痩せる | 顔が短くなる | 1枚 | 47 |
+| `rounds into a small, plump jowl, its fullest curve halfway between mouth and chin` | 張りが口と顎先の真ん中まで下がる。ユーザーは輪郭を「いいね」と判定 | ユーザーは次に「ほっぺは、もっと下」と指摘した | 1枚 | 48、52 |
+| `swells ever so slightly into a small, soft, low-hanging cheek` | へこみ (0.7%) を保ったまま頬が細くなり、口の下のふくらみがわずかになる | 口の下から顎先までがやや細い。ユーザーは不採用 | 1枚 | 71 |
+| `eases outward by just a hair, the faintest soft fullness` | ふくらみと一緒にへこみも消え、頬がまっすぐになる | 口の下が角ばる | 1枚 | 70 |
+| ふくらみの句を消し、`one hollow curve, then one clear turn`、`one tight, rounded bend, the line swinging from upright to nearly level at once`、`a long, shallow slope runs in to the chin` と書く | 頬がふくらまず、口の下の低い所で向きが変わる。輪郭のずれの平均は0.9〜1.0%と小さい | へこみは0〜0.2%で、頬がまっすぐに近い。ユーザーは53周目より遠いと判定 | 1枚 | 67、69 |
+| `round as a little steamed bun, turning in one full, wide curve,` | 頬が丸くなる。目を閉じた小さな顔にも出る | 顔全体が短く細くなる。顎の落差の割合は変わらない | 1枚 | 79 |
+| 蒸しパンのたとえに、`swells ever so slightly into a small, soft, low-hanging cheek` と `its underside only a little above the chin tip` を併せる | 顔幅と顔の長さが目標とほぼ同じになる | 頬の張りとへこみが弱く、顎が長めに戻る | 1枚 | 81 |
+
+#### 顎 (3段目と顎先)
+
+| 文面 | 出た形 | 副作用・条件 | 強さ | 根拠の周 |
+| --- | --- | --- | --- | --- |
+| `Mouth low on the face, close above the chin`、`Soft cheeks rounding inward at mouth level, then one short slant into a small, blunt, faintly angled chin` | 口の下が短くなり、頬の幅が目尻に並ぶ | ユーザーは顔の形が違うと不採用。`Short, compact face` などの1行に縮めると、さらに弱まり、顎がV字に寄る | 繰り返し | 16〜20 |
+| `soft S-curve ... a shallow hollow beside the chin ... like the blunt tip of a lemon` | 顎の手前のくぼみは、ほぼ出ない | 顎が長く尖る | 1枚 | 35 |
+| `the jaw line lifts up close beneath the mouth and runs soft and almost level ... it sags into one tiny, blunt chin` | 顎の手前のくぼみは、ほぼ出ない | 線がまっすぐになる | 1枚 | 36 |
+| `from under the jowl a short curve gathers in to the chin, the chin tip only slightly lower than the jowls` | 顎先の手前がくぼむ | 顎先寄りが目標より細い | 1枚 | 48 |
+| `from under that low cheek a short, shallow curve gathers in to the chin, the chin tip barely lower than the cheeks` | 顎先の突き出しが消える | 顎の落差が長く残る (76周目で28%、目標は20%) | 繰り返し | 53、65、76 |
+| `from under that low cheek the line turns, round, into a broad, gentle, nearly level slope toward the chin` | 口の下で低くふくらみ、浅い顎へ続く。小さな顔にも出る | 大写しの顎先が、こぶのように出っぱる | 1枚 | 63 |
+| `the round of the cheek does not stop there, it keeps rolling on underneath in the same soft curve, carried down nearly as far as the chin` | 顎の落差は縮まない (29%) | 頬が広く、顔が長くなる。顔の高さを保つ文も同時に足した | 未分離 | 82 |
+
+#### 口の横の幅
+
+| 文面 | 出た形 | 副作用・条件 | 強さ | 根拠の周 |
+| --- | --- | --- | --- | --- |
+| `At mouth height the whole face is only as wide as the span between the outer edges of the two irises` | 口の横が狭まる | 顎先が上がり、顔が縦に潰れる | 1枚 | 28 |
 
 ## 未検証の問い
 
