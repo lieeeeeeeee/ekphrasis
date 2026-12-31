@@ -25,3 +25,7 @@
 - 目: 棘がとがり、虹彩の底の杏色と白い光が消えた。
 
 比較は `private/runs/2026-12-31-porcelain-cutout-53/` の `eye-side.png` (左から目標、52周目、53周目)、`outline/outline-diff.png`、`small-faces.png`。
+
+## ユーザーの判定
+
+55周目より、こちらを次の出発点にする (55周目の判定時)。
