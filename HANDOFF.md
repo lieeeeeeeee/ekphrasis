@@ -1,6 +1,6 @@
-# 引き継ぎ: porcelain-cutout の顔の輪郭 (76周目から、顎の落差を減らす)
+# 引き継ぎ: porcelain-cutout の顔の輪郭 (84周目から、へこみを戻す)
 
-ユーザーの判定で一番近いのは76周目である。82〜86周目は判定を待っている (候補は83・84周目)。76周目の顔の大きさ・幅・へこみは変えずに、頬の丸みを下へ伸ばし、顎の落差を減らす。
+ユーザーの判定で近いのは84周目である (「84が近めかな?」)。同じ文で4枚足したところ、短い顎は毎回出たが、画面左のへこみは0.3〜1.0%と浅く、揺れた (`runs/2027-01-01-porcelain-cutout-84-repeat/record.md`)。顎の文は変えずに、へこみを深くし、目のすぐ下へ上げる。
 
 ## いま直す問題
 
@@ -24,10 +24,10 @@
 
 ## 出発点
 
-- 絵柄: `runs/2026-12-31-porcelain-cutout-76/variants/slim-hollow.txt`
+- 絵柄: `runs/2027-01-01-porcelain-cutout-84/variants/sagging-hammock.txt`
 - 題材: `private/subjects/post-office-all-bare.txt` (大写しに手を入れず、小さな切り抜きの手と小物を襟より下に置く)
 - 目標: `private/targets/porcelain-cutout.png`
-- 比較: `private/runs/2027-01-01-porcelain-cutout-86/faces-76-86.png` (目標と76・82〜86周目の大写し)、`private/runs/2026-12-31-porcelain-cutout-81/faces-76-81.png` (目標と76・78〜81周目の大写し)、`private/runs/2026-12-31-porcelain-cutout-77/faces-53-77.png` (目標と53・72・75〜77周目の大写し)、`private/runs/2026-12-31-porcelain-cutout-74/faces-53-74.png` (目標と53・71〜74周目の大写し)、`private/runs/2026-12-31-porcelain-cutout-71/faces-53-71.png` (目標と53・65・67・70・71周目の大写し)、`private/runs/2026-12-31-porcelain-cutout-69/faces-53-69.png` (目標と53・62・65〜69周目の大写し)、`private/runs/2026-12-31-porcelain-cutout-60/faces-52-60.png` (目標と52〜60周目の大写し)、`private/runs/2026-12-31-porcelain-cutout-53/` の `outline/outline-diff.png` と `small-faces.png`
+- 比較: `private/runs/2027-01-01-porcelain-cutout-84-repeat/faces-84-repeat.png` (目標と、84周目の文の5枚の大写し)、`private/runs/2027-01-01-porcelain-cutout-86/faces-76-86.png` (目標と76・82〜86周目の大写し)、`private/runs/2026-12-31-porcelain-cutout-81/faces-76-81.png` (目標と76・78〜81周目の大写し)、`private/runs/2026-12-31-porcelain-cutout-77/faces-53-77.png` (目標と53・72・75〜77周目の大写し)、`private/runs/2026-12-31-porcelain-cutout-74/faces-53-74.png` (目標と53・71〜74周目の大写し)、`private/runs/2026-12-31-porcelain-cutout-71/faces-53-71.png` (目標と53・65・67・70・71周目の大写し)、`private/runs/2026-12-31-porcelain-cutout-69/faces-53-69.png` (目標と53・62・65〜69周目の大写し)、`private/runs/2026-12-31-porcelain-cutout-60/faces-52-60.png` (目標と52〜60周目の大写し)、`private/runs/2026-12-31-porcelain-cutout-53/` の `outline/outline-diff.png` と `small-faces.png`
 
 15〜20・24・28・30・35〜41・44・47・49〜51・55〜71・73〜75・77〜82・85・86周目の輪郭の文は使わない (65周目の細い頬の文は、76周目で使った)。記録は `runs/` に残す。
 
@@ -103,8 +103,8 @@
 
 ## 次にやること
 
-1. ユーザーに `faces-76-86.png` で、76・83・84周目のどれが一番近いかを判定してもらう。
-2. 83・84周目のどちらかが選ばれたら、87周目はその文から始め、顎の文を変えずに、へこみを目のすぐ下へ上げる。76周目のままなら、76周目から顎を直す。次の結果を踏まえて文を選ぶ。
+1. 追加の4枚の判定を受ける。
+2. 87周目は84周目から始め、顎の文を変えずに、へこみを目のすぐ下へ上げて深くする。同じ文でも1%近く揺れるので、1枚どうしの1%未満の差を効果と見ない。次の結果を踏まえて文を選ぶ。
    - 顎を短く水平にと直接書くと、頬が直線になり、顎がV字に落ちる (78周目)。
    - 蒸しパンのたとえと `sagging heavy and low` を併せると、頬が垂れて顎と分かれる (80・86周目)。
    - `the cheeks filling its lower end` は頬を広げる (82・85周目)。
@@ -146,4 +146,5 @@
 - 72周目は53周目より若干近い。凹み具合が弱いので、顔の幅が長い。
 - 76周目が77周目より近い。次の違和感は、膨らみから顎までが長いこと。目標は短く、頬の丸みも強い。
 - 78〜81周目より76周目のほうが近い。76周目が一番近い。「頬から顎までが短い」は、頬の丸みが終わる所から顎先までの縦の落差が小さいという意味。
+- 82〜86周目では、84周目が「近めかな?」。
 - 全体の雰囲気は、1〜5周目では5周目が最も近い。
