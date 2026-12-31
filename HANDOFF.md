@@ -1,13 +1,13 @@
-# 引き継ぎ: porcelain-cutout の顔の輪郭を目標に合わせる
+# 引き継ぎ: porcelain-cutout の判定待ち
 
-ユーザーは25周目をベースに選び (合格ではない)、虹彩はいったん無視して、輪郭の調整に戻るよう指示した。34周目で目・鼻・口の配置が目標に並んだ。顔の形はまだ合っていない。34周目へのユーザーの判定は「まだマシってレベル」(合格ではない)。次は37周目から始め、輪郭の調整を続ける。
+37〜41周目で、顔の輪郭が目標にほぼ重なり、頬の色と背景も近づいた。41周目へのユーザーの判定を待っている。
 
 ## 出発点
 
-- 絵柄: `runs/2026-12-31-porcelain-cutout-34/variants/inner-irises.txt`
-- 題材: `private/subjects/post-office-clear-jaw.txt` (手と切り抜きを、顔から離した)
+- 絵柄: `runs/2026-12-31-porcelain-cutout-41/variants/apricot-blush.txt`
+- 題材: `private/subjects/post-office-flat-paper.txt`
 - 目標: `private/targets/porcelain-cutout.png`
-- 比較: `private/runs/2026-12-31-porcelain-cutout-34/` の `outline/outline-diff.png` (青が目標、赤が34周目。上段は目尻、下段は瞳孔でそろえた) と `small-faces.png` (上段が目標、下段が34周目の小さな顔)
+- 比較: `private/runs/2026-12-31-porcelain-cutout-41/` の `overview-34-41.png`、`outline/outline-diff.png`、`small-faces.png`
 
 15〜20・24・28・30・35・36周目の文は使わない。記録は `runs/` に残す。
 
@@ -23,17 +23,20 @@
 
 頬杖の手首や手前の鳥が顎を隠すと、輪郭が伝わらず、判定もできない。題材で顔から離す。
 
-34周目に残る差は次のとおり。
+輪郭の文は37周目で決まり、39〜41周目の3枚で続けて保てた。38周目で一部を弱めると、小さな顔の下ぶくれが少し戻ったため、`the outer lashes reaching the edge of the face` と `From the outer end of each eye` は変えない。
 
-- 線の差は、画面左の頬の下から顎の手前までが最も大きい。赤が外へふくらみ、青にある顎の手前のくぼみがない。ふくらみの一部は、顔の向きの違いによる可能性がある。画面右は、目尻でそろえると赤がわずかに外、瞳孔でそろえると下半分がほぼ重なる。
-- 小さな顔では、頬の赤みの高さが最も広く、下ぶくれに見える。31周目から使っている `mochi cheeks` がふくらませていると見ている (未確認)。
-- くぼみは、35・36周目の2通りの書き方では動かなかった。
+41周目に残る差は次のとおり。
+
+- 顎の手前のくぼみが弱い。35・36周目の2通りの書き方では動かなかった。
+- 棘が片目4本で鋭い。目標は3本で、太く丸い。
+- 虹彩の筋が上3分の1を覆い、三角が杏色の底の中に入る。
+- 肌が目標より明るく、わずかに赤い。40周目の書き方では動かなかった。
 
 ## 輪郭の比べ方
 
 ユーザーの指示により、毎周、目標の輪郭を青、現状の輪郭を赤の線で引き、その差分を見る。
 
-1. `private/runs/2026-12-31-porcelain-cutout-34/outline.json` を今回の `private/runs/<id>/` へ写す。`target` はそのまま使い、`current` の画像、目尻、瞳孔を書き換え、`outline` を空にする。
+1. `private/runs/2026-12-31-porcelain-cutout-41/outline.json` を今回の `private/runs/<id>/` へ写す。`target` はそのまま使い、`current` の画像、目尻、瞳孔を書き換え、`outline` を空にする。
 2. `tools/compare_outline.py <写した JSON> private/runs/<id>/outline` で `grid-current.png` を作り、目盛りで輪郭の点を読んで `outline` に書く。隠れた所には点を置かない。
 3. もう一度実行し、`grid-current.png` で赤い線が絵の輪郭に乗っているか確かめてから、`outline-diff.png` で差を見る。
 4. 報告では `outline-diff.png` のパスと、差の場所・向きを伝える。
@@ -42,11 +45,10 @@
 
 ## 次にやること
 
-1. `mochi cheeks` と `round cheeks` を消し、最も広い所を目の高さへ上げる。角と直線の語は使わない。顎のくぼみは、その後で見直す。青と赤の差が、画面左の頬の下で縮まったかを見る。文が同じでも口の横の幅は1枚ごとに揺れるため、次の周でも輪郭を見る。
-2. 頬の色を `Apricot-orange blush, yellower than pink, ...` にする。今の文では、桃色と杏色の間で揺れる。
-3. 背景を平らな紙面にする。題材 `private/subjects/post-office-stationery.txt` の `no room or scenery` を参考にする。
-4. 虹彩へ戻る指示を受けたら、26周目の虹彩の文 (`runs/2026-12-31-porcelain-cutout-26/variants/thin-rim.txt`) から始める。
-5. ユーザーの合格を受けてから、別の人物の題材で確かめ、名前を決めて保存する (`docs/loop.md` の「終了」)。
+1. 41周目へのユーザーの判定を受ける。
+2. 不合格なら、ユーザーが挙げた差を次の周の方針にする。
+3. 虹彩へ戻る指示を受けたら、26周目の虹彩の文 (`runs/2026-12-31-porcelain-cutout-26/variants/thin-rim.txt`) から始める。
+4. 合格したら、別の人物の題材で確かめ、名前を決めて保存する (`docs/loop.md` の「終了」)。
 
 ## 目の語で分かっていること
 
