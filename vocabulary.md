@@ -385,6 +385,10 @@
 | `Below each eye the cheek line dips steeply inward, stays narrow past the mouth, then rounds out just slightly above the chin.` を型の名称の次に足す | 無地の頭では3枚とも頬が狭まり、2枚で目の下がへこむ | 本番の文に足すと、3枚ともへこみ0%。絵どうしのずれが1.5%から4.7%に増える | 繰り返し | 93、`runs/2027-01-01-porcelain-cutout-hollow-terms` |
 | `Sunken cheeks.` を型の名称の次に足す | 顎が狭まる | 頬に影が付く | 1枚 | `runs/2027-01-01-porcelain-cutout-hollow-terms` |
 | `Hourglass cheeks`、`Slim cheeks, small low jowls`、`Upside-down bottle gourd (hyotan) face outline`、`cyma reversa profile` を型の名称の次に足す | 目の下はへこまない | - | 1枚 | `runs/2027-01-01-porcelain-cutout-hollow-terms` |
+| 輪郭の文を `[ANATOMICAL RENDERING]` から、`[LINEWORK]` の前の独立した見出し `[HEAD SHAPE]` へ移す | 輪郭の文の効きが強まる。絵柄の全文と無地の頭で、2枚ともへこむ (移す前は0枚)。本番では頬の幅が目標に並ぶ | 本番ではへこみ0%。`short lower third, small chin` も強く効き、顔の高さが39〜45%に縮む (目標51%) | 繰り返し | 94、`runs/2027-01-01-porcelain-cutout-hollow-ablation` |
+| 冒頭の `Below each eye the cheek line dips deeply inward in a clear notch, then bulges out again below the mouth into a small low cheek.` | 頬の線が丸い弧から直線に変わり、本番で0.1〜0.3%へこむ | 無地の頭では口の横が張りすぎる。顔の高さが37〜43%に縮む | 繰り返し (3枚中3枚) | 95、`runs/2027-01-01-porcelain-cutout-hollow-ablation` |
+| 上の文に `The face keeps its full height from eyes to chin.` を足す | 絵どうしのずれが平均0.7%に減る | 高さは42%のまま。虹彩の部品が3枚とも崩れた | 繰り返し (3枚中3枚) | 96 |
+| `Wide face` を外し、`The face keeps its full height from eyes to chin, a small chin set well below the mouth.` と書く。`[NEGATIVE]` の `Long face` を `Squashed face, chin right under the mouth` に替える | 顔の高さが44〜47%に戻り、斜めの頬、低い折り返し、浅い顎の3段が出る | へこみは0〜0.2%。虹彩の杏色の底が薄い | 繰り返し (3枚中3枚) | 97 |
 
 ### 84周目の輪郭の文
 
