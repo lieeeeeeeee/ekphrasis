@@ -371,7 +371,7 @@
 
 ### 頭の型の名称
 
-型の名称1行は揺れを減らすが、目の下のへこみは出ない。へこみには、76周目の3段の文が要る (`runs/2027-01-01-porcelain-cutout-98-screen`)。名称の一覧と出典は `runs/2027-01-01-porcelain-cutout-head-terms/record.md` にある。
+型の名称1行は揺れを減らすが、目の下のへこみは出ない。へこみには、76周目の3段の文が要る (`runs/2027-01-01-porcelain-cutout-98-screen`)。3段の文は、冒頭に置くと3枚ともへこむが、頬も広がる (104周目)。名称の一覧と出典は `runs/2027-01-01-porcelain-cutout-head-terms/record.md` にある。
 
 | 文面 | 出る形 | 副作用・条件 | 強さ | 根拠 |
 | --- | --- | --- | --- | --- |
@@ -393,6 +393,7 @@
 | 型の名称に3段の文を足し、3段目を `from under that low cheek the line turns, round, into a broad, nearly level underside, bowed softly outward like the underside of a spoon, all the way in to a small, soft chin.` と書く | 顎先のこぶが消え、顎が浅く丸くなる。電球のたとえと併せた100周目より、絵どうしのずれが3.3%から1.9%に減る。杏色の底と三角も3枚ともそろう | 口の横が目標より広い。へこみは3枚中1枚 | 繰り返し (3枚中3枚) | 102 |
 | 上の文の3段の前に、`Face at its very widest level with the eyes, the outer lashes reaching the edge of the face.` と `Slim, narrow cheeks, drawn in well inside the outer lashes.` を足す | 頬が細くなる (口の高さの顔幅が74〜82%から61〜73%) | 絵どうしのずれが1.9%から3.2%に増え、顔が短くなる。1枚は口の横で線が折れた | 繰り返し (3枚中3枚) | 103 |
 | 型の名称と、スプーンの3段目を含む3段の文を、`[LINEWORK]` の前の見出し `[HEAD SHAPE]` へ移す | 3枚とも目の下が1.4〜2.6%へこむ (目標2.3%、移す前は0〜1.3%) | ふくらみの語も強く効き、口の高さの顔幅が85〜86%に広がる (目標70%)。肌が桃色に寄る | 繰り返し (3枚中3枚) | 104 |
+| 上の `[HEAD SHAPE]` の文で、ふくらみを `what little fullness they have`、`swells ever so slightly into a small, soft, low-hanging cheek` に弱め、2段目を `the line keeps leaning inward, slim past the mouth` にする | 口の高さの顔幅が66〜79%に狭まる | へこみが0.1〜1.2%に減り、3枚の形がばらつく | 繰り返し (3枚中3枚) | 105 |
 | 型の名称に、`The cheek line hugs the underside of each eye`、`Ears tucked right beneath the outer lashes`、`The outer third of each eye overhangs the cheek` のどれかを足す | へこまない | 型の名称を外しても同じ (張り出しの文は未確認) | 繰り返し (各2枚) | `runs/2027-01-01-porcelain-cutout-98-screen` |
 
 ### 84周目の輪郭の文
