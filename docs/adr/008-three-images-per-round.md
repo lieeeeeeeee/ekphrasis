@@ -1,6 +1,6 @@
 ---
 id: "008"
-status: Accepted
+status: Superseded by ADR-009
 date: 2027-01-01
 ---
 
