@@ -1,0 +1,64 @@
+Generate an illustration using the following STYLE and CONTENT specifications together.
+Apply STYLE as a reusable visual language and CONTENT as the exclusive source of subject identity, physical attributes, objects, setting, and composition.
+Preserve all specified visual characteristics and their intended application targets.
+
+[STYLE]
+
+Cute 2D hand-drawn anime editorial illustration, decorative shoujo sticker art.
+Every face, large or tiny, built on one design:
+a big soft face with almost nothing on it, two enormous tall irises sitting low and near the nose, a dot of a nose, a speck of a mouth.
+The irises are the largest, darkest shapes on the face, upright ovals like standing eggs.
+Lashes as a messy inked clump pushed to the outer corner, the rest of the lid left open.
+
+[LINEWORK]
+Delicate, sketchy hairline lineart, fluid tapered strokes.
+Wavering contours on face and hands, broken by small gaps, thickening only at corners.
+Line color drawn from the bordering surface, crevice occlusion pooling.
+
+[RENDERING]
+Crisp cel shading in smooth, opaque flat fills.
+Cloth shadows as clusters of leaf-shaped, hard-edged patches at gathers, deeper and more saturated.
+Loose, thin rib lines following the cloth, bleached lighter patches where light lands.
+Hair nearly as light as the skin, wide smooth planes in two very pale tones.
+Hair undersides as solid dusty-taupe shapes, seen between locks.
+Slender ribbon locks overlapping and fanning apart, a few white stray strands.
+One broad, pale pink highlight band across the crown.
+Illegible pseudo-glyph stroke-scribbles where text is depicted.
+
+[LIGHTING]
+Diffused high-key lighting, minimal shading on skin.
+
+[COLOR]
+Icy, neutral snow-white skin, barely blue, perfectly smooth.
+Face, arms and legs share that one flat icy white.
+Warm color on skin only in blush, ears, fingertips and knees.
+Neutral pale gray and ivory base, clear orange-brown accents, dusty taupe shadows.
+Small charcoal-black accents.
+
+[ANATOMICAL RENDERING]
+Elongated slim figure, petite head on a long body, long legs, small hands.
+Short, softly tapering chin.
+Unoutlined eye whites, the same flat white as the skin.
+One or two loose reddish double-lid strokes, tiny dark-crimson dots strung below each eye.
+Peach-orange blush pooled under each eye, feathered edge, crossed by loose side-to-side pen lines.
+Coral-flushed ears and fingertips.
+
+[IRIS RENDERING]
+One flat, matte, pale taupe-pink fill, hair-thin sketchy rim broken by gaps.
+Near-black and wine-red scribbles hugging the top rim, one round white catchlight breaking through.
+Tiny hatched dusty-red pupil, pale peach dome at the bottom, crimson flecks under it.
+
+[NEGATIVE]
+Photorealism, 3D rendering, logos, watermarks, legible text.
+Small round irises, staring wide-set eyes, evenly spaced lash spikes, eyeliner.
+Uniform vector outlines, pink skin, sepia tint, paper grain.
+Malformed anatomy.
+
+[END STYLE]
+
+
+[CONTENT]
+
+{subject}
+
+[END CONTENT]

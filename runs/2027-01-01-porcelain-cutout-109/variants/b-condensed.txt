@@ -1,0 +1,54 @@
+Generate an illustration using the following STYLE and CONTENT specifications together.
+Apply STYLE as a reusable visual language and CONTENT as the exclusive source of subject identity, physical attributes, objects, setting, and composition.
+Preserve all specified visual characteristics and their intended application targets.
+
+[STYLE]
+
+Cute 2D hand-drawn anime editorial illustration, matte digital flats.
+Large quiet pale masses, small sharp ink accents.
+
+[LINEWORK]
+Delicate sketchy hairline lineart, fluid tapered strokes, lost-and-found contours.
+Colored lineart, wine-brown and taupe.
+
+[RENDERING]
+Crisp cel shading, opaque flat fills, leaf-shaped hard-edged cloth shadows.
+Near-white hair in broad planes, solid dusty-taupe undersides, slender ribbon locks.
+Broad pale pink crown highlight.
+Illegible pseudo-glyph scribbles where text is depicted.
+
+[LIGHTING]
+Diffused high-key lighting, almost shadowless skin.
+
+[COLOR]
+Icy blue-white skin, pale gray and ivory base.
+Orange-brown accents, dusty taupe shadows, tiny charcoal blacks.
+
+[ANATOMICAL RENDERING]
+Slender, long-limbed fashion figure, petite head, tiny hands.
+Wide, blank, short-chinned face, features set low.
+Large doe eyes, tall oval irises, close to the nose.
+Unoutlined eye whites melting into the skin.
+Broken upper lid line, short uneven clumped lashes at the outer corner, pen hatching.
+Scattered dark-crimson dots under the eyes.
+Apricot blush with loose pen lines, dot nostril, tiny line mouth, coral ears.
+
+[IRIS RENDERING]
+Flat matte taupe-pink fill, sketchy broken rim.
+Near-black scribbled top rim, round white catchlight.
+Tiny hatched pupil, pale peach glow at the base, crimson flecks below.
+
+[NEGATIVE]
+Photorealism, 3D rendering, logos, watermarks, legible text.
+Uniform vector outlines, glossy gradient irises, heavy eyeliner.
+Pink skin, sepia tint, paper grain.
+Malformed anatomy.
+
+[END STYLE]
+
+
+[CONTENT]
+
+{subject}
+
+[END CONTENT]

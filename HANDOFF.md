@@ -4,10 +4,14 @@
 
 ## 次にやること
 
-1. 下の合格条件の範囲に、ユーザーの合意を得る。合意までは生成しない。
-2. 題材を `private/subjects/post-office-taupe-eyes.txt` から別名で作る。小さな切り抜きの1つを、目標と同じく、首をかしげて見る人を向き、頬を隠さない顔にする。大写しの頬杖は残す。
-3. 土台の文のまま3枚生成し、土台の判定をそろえる。
-4. `docs/loop.md` の「1周」に従い、109周目を始める。
+合格条件の範囲と、虹彩を少し縦長に仕上げることは、ユーザーが認めた。109周目は、4案の文を書いた所で使用量の上限に達して止まっている。109周目の画像はまだない。
+
+1. `private/runs/2027-01-01-porcelain-cutout-14-repeat/judge.json` を見る。なければ、同じフォルダの `images.json` を `tools/judge.py` にかける。土台の文の3枚 (題材は `private/subjects/post-office-bust.txt`) の判定である。
+2. `tools/judge.py` は、顔・頬・全身を1回の呼び出しで読む形へ変えた後、まだ一度も動かしていない。目標自身が合格するかを先に見る。
+3. 土台の3枚でも瞳の間隔と虹彩の縦横比が外れていれば、`runs/2027-01-01-porcelain-cutout-109/variants/` の4案を、同じ題材で1枚ずつ生成する。外れていなければ、直す差を選び直す。
+4. 判定して、`docs/loop.md` の「1周」の手順5へ進む。`record.md` は、土台の3枚と109周目の両方ともまだ書いていない。
+
+4案は、`a` が語の入れ替え、`b` が約260語への圧縮、`c` が `styles/picture-book-from-the-attic` を出発点にした文、`d` が顔の設計を冒頭に置いた文である。
 
 ## 土台
 
@@ -16,7 +20,7 @@
 - 判定: `private/runs/2026-12-31-porcelain-cutout-14/judge.json`
 - 目標: `private/targets/porcelain-cutout.png`
 
-## 合格条件 (範囲は未合意)
+## 合格条件 (ユーザーが合意済み)
 
 `private/targets/porcelain-cutout.json` にある。範囲は、目標の顔を読み直した値の幅から決めた。
 

@@ -18,7 +18,7 @@ IMAGES.json:   [{"path": 画像, "face": [左, 上, 右, 下], "body": [左, 上
 - 軸の範囲の null は、その側に制限がないことを表す。
 - --out には、読んだ点と判定の全文も残す。
 
-経緯を知らない Claude に、目盛り付きの顔の点を3回ずつ読ませ、最も近い2回から軸の値を出す。
+経緯を知らない Claude に、目盛り付きの顔と全身の点を3回ずつ読ませ、最も近い2回から軸の値を出す。
 別に、目標と同じ描き手の絵に見えるかを、1枚ずつ2回答えさせる。
 目標の顔も同じ問いにかけ、probe の顔と目標の全身は軸も測る。
 目標が1つでも落ちたら、その回の判定を無効として終了コード1を返す。
@@ -46,16 +46,19 @@ TOLERANCE = {"頭身": 0.3, "瞳の間隔": 0.1, "外側の白目": 0.12, "虹�
 
 IRIS = [f"iris_{s}_{k}" for s in "LR" for k in ("left", "right", "top", "bottom")]
 FACE_KEYS = [*IRIS, "white_L_outer", "white_R_outer", "mouth", "chin"]
-FACE_PROMPT = """x.png は目盛り付きの顔の絵 (左上が原点、目盛りは0〜1000)。一番大きい顔について、次の点の座標 [x, y] を目盛りで読む。
-L と R は画面の左右。隠れて見えない点は null にする。
+READ_PROMPT = """このディレクトリの png をすべて開いて見る。どれも目盛り付きの絵 (左上が原点、目盛りは0〜1000) で、座標 [x, y] は目盛りで読む。
+絵ごとに独立に読み、ほかの絵の値に合わせない。
+
+face.png と cheek.png (ある場合) では、一番大きい顔について次の点を読む。L と R は画面の左右。隠れて見えない点は null にする。
 - iris_*: 虹彩の左端・右端・上端・下端。まぶたで隠れた所は、見えている端を取る
 - white_*_outer: 白目の、鼻と反対側の端
 - mouth: 口の中心、chin: 顎先
 - cheek: 画面左の顔の輪郭線を、目尻の横で見え始める所から顎先まで、上から順にほぼ等間隔でたどった10点。
-  耳・髪・まつ毛の線ではなく、頬の肌の縁を読む。手や髪で途中が隠れていれば null"""
-BODY_KEYS = ["crown", "chin", "crotch", "knee", "ankle"]
-BODY_PROMPT = """x.png は目盛り付きの絵 (左上が原点、目盛りは0〜1000)。一番大きい全身の人物について、次の点の座標 [x, y] を目盛りで読む。
+  耳・髪・まつ毛の線ではなく、頬の肌の縁を読む。手や髪で途中が隠れていれば null
+
+body.png (ある場合) では、一番大きい全身の人物について次の点を読む。
 crown: 髪や帽子を除いた頭頂の推定位置、chin: 顎先、crotch: 股、knee と ankle: より伸びて見える方の脚の膝と足首"""
+BODY_KEYS = ["crown", "chin", "crotch", "knee", "ankle"]
 PARTS = ["目", "まつ毛", "線", "髪", "輪郭と比率", "肌と頬", "その他"]
 LOOK_PROMPT = """このディレクトリの target.png と X.png を開いて見る。target には、ある描き手が描いた顔が2つ並んでいる。
 X が、同じ描き手の同じ絵柄の顔に見えるかを答える。髪型・向き・表情・小物・解像度の違いは数えない。
@@ -106,6 +109,13 @@ def same_detail(image, detail):
     return image.resize((detail, detail), Image.Resampling.LANCZOS).resize((VIEW, VIEW), Image.Resampling.BICUBIC)
 
 
+def failure(proc):
+    try:
+        return json.loads(proc.stdout)["result"]
+    except (ValueError, KeyError):
+        return proc.stdout[-500:] + proc.stderr[-500:]
+
+
 def ask(prompt, answer, images):
     with tempfile.TemporaryDirectory() as cwd:
         for name, image in images.items():
@@ -116,7 +126,7 @@ def ask(prompt, answer, images):
              "--output-format", "json", "--json-schema", json.dumps(answer, ensure_ascii=False)],
             capture_output=True, text=True, cwd=cwd, timeout=600, stdin=subprocess.DEVNULL)
     if proc.returncode:
-        raise RuntimeError(proc.stdout[-500:] + proc.stderr[-500:])
+        raise RuntimeError(failure(proc))
     return json.loads(proc.stdout)["structured_output"]
 
 
@@ -213,40 +223,38 @@ def main():
         refs = [k for k in [*criteria["refs"], *faces] if k != name]
         return look(crop(target, faces[name]), list(dict.fromkeys(refs))[:2])
 
-    def read_face(item, box="face"):
-        return ask(FACE_PROMPT, FACE_SCHEMA, {"x": grid(crop(item["path"], item[box], item.get("flip")))})
-
-    def read_body(item):
-        return ask(BODY_PROMPT, points_schema(BODY_KEYS), {"x": grid(crop(item["path"], item["body"]))})
-
-    def readings(result):
-        both = []
-        for n, f in enumerate(result["faces"]):
-            axes = face_axes(f)
-            if result["cheeks"]:
-                other = face_axes(result["cheeks"][n])
-                axes = {k: v for k, v in axes.items() if k not in CHEEK} | {k: other[k] for k in CHEEK if k in other}
-            both.append({**axes, **(body_axes(result["bodies"][n]) if result["bodies"] else {})})
-        return both
+    def read(item):
+        boxes = {k: item[k] for k in ("face", "cheek", "body") if item.get(k)}
+        answer = schema({k: points_schema(BODY_KEYS) if k == "body" else FACE_SCHEMA for k in boxes})
+        return ask(READ_PROMPT, answer, {k: grid(crop(item["path"], b, item.get("flip"))) for k, b in boxes.items()})
 
     def measure(pool, item):
-        return {"faces": [pool.submit(read_face, item) for _ in "123"],
-                "cheeks": [pool.submit(read_face, item, "cheek") for _ in "123"] if item.get("cheek") else [],
-                "bodies": [pool.submit(read_body, item) for _ in "123"] if item.get("body") else []}
+        return [pool.submit(read, item) for _ in "123"]
 
-    def check_all(result):
-        both = readings(result)
-        return {k: check(k, both, *v) for k, v in criteria["axes"].items()}
+    def axes_of(reading):
+        axes = face_axes(reading["face"])
+        if "cheek" in reading:
+            other = face_axes(reading["cheek"])
+            axes = {k: v for k, v in axes.items() if k not in CHEEK} | {k: other[k] for k in CHEEK if k in other}
+        return {**axes, **(body_axes(reading["body"]) if "body" in reading else {})}
+
+    def check_all(readings):
+        values = [axes_of(r) for r in readings]
+        return {k: check(k, values, *v) for k, v in criteria["axes"].items()}
 
     probe = {"path": target, "face": faces[criteria["probe"]], "body": criteria["body"]}
     with ThreadPoolExecutor(6) as pool:
         controls = {k: pool.submit(control, k) for k in faces}
-        jobs = [{"looks": [pool.submit(look, crop(i["path"], i["face"], i.get("flip")), criteria["refs"]) for _ in "12"],
-                 **measure(pool, i)} for i in images]
         own = measure(pool, probe)
-        controls = {k: f.result() for k, f in controls.items()}
-        own = {k: [f.result() for f in v] for k, v in own.items()}
-        results = [{k: [f.result() for f in v] for k, v in job.items()} for job in jobs]
+        jobs = [{"looks": [pool.submit(look, crop(i["path"], i["face"], i.get("flip")), criteria["refs"]) for _ in "12"],
+                 "readings": measure(pool, i)} for i in images]
+        try:
+            controls = {k: f.result() for k, f in controls.items()}
+            own = [f.result() for f in own]
+            results = [{k: [f.result() for f in v] for k, v in job.items()} for job in jobs]
+        except RuntimeError as error:
+            pool.shutdown(cancel_futures=True)
+            sys.exit(f"判定できない: {error}")
     if args.out:
         report = {"controls": controls, "probe": own, "images": [{**i, **r} for i, r in zip(images, results)]}
         args.out.write_text(json.dumps(report, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -258,7 +266,7 @@ def main():
 
     passed, parts = [], collections.Counter()
     for item, result in zip(images, results):
-        checks = check_all(result)
+        checks = check_all(result["readings"])
         looks = [v["pass"] for v in result["looks"]]
         print(f"\n{item['path']}\n  同じ描き手に見える: {sum(looks)}/2")
         for name, (value, verdict) in checks.items():
