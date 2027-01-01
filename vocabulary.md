@@ -391,6 +391,7 @@
 | `Wide face` を外し、`The face keeps its full height from eyes to chin, a small chin set well below the mouth.` と書く。`[NEGATIVE]` の `Long face` を `Squashed face, chin right under the mouth` に替える | 顔の高さが44〜47%に戻り、斜めの頬、低い折り返し、浅い顎の3段が出る | へこみは0〜0.2%。虹彩の杏色の底が薄い | 繰り返し (3枚中3枚) | 97 |
 | 型の名称に、76周目の `Cheeks scooped deeply hollow` から `Third beat` までの4行を足す | 3枚とも目の下がへこみ、口の下で低く膨らむ | 2枚は顎先がこぶのように出っぱる。4行を短く詰めると、ほぼへこまない | 繰り返し (3枚中3枚) | `runs/2027-01-01-porcelain-cutout-98-screen` |
 | 型の名称に3段の文を足し、3段目を `from under that low cheek the line turns, round, into a broad, nearly level underside, bowed softly outward like the underside of a spoon, all the way in to a small, soft chin.` と書く | 顎先のこぶが消え、顎が浅く丸くなる。電球のたとえと併せた100周目より、絵どうしのずれが3.3%から1.9%に減る。杏色の底と三角も3枚ともそろう | 口の横が目標より広い。へこみは3枚中1枚 | 繰り返し (3枚中3枚) | 102 |
+| 上の文の3段の前に、`Face at its very widest level with the eyes, the outer lashes reaching the edge of the face.` と `Slim, narrow cheeks, drawn in well inside the outer lashes.` を足す | 頬が細くなる (口の高さの顔幅が74〜82%から61〜73%) | 絵どうしのずれが1.9%から3.2%に増え、顔が短くなる。1枚は口の横で線が折れた | 繰り返し (3枚中3枚) | 103 |
 | 型の名称に、`The cheek line hugs the underside of each eye`、`Ears tucked right beneath the outer lashes`、`The outer third of each eye overhangs the cheek` のどれかを足す | へこまない | 型の名称を外しても同じ (張り出しの文は未確認) | 繰り返し (各2枚) | `runs/2027-01-01-porcelain-cutout-98-screen` |
 
 ### 84周目の輪郭の文
@@ -427,7 +428,7 @@
 | `face widest at the blush` | 頬の下ぶくれが消える。最大幅を目の高さに置く文と同時に足した | 残す | 未分離 | 37 |
 | `cheeks fullest at mouth level, protruding chin` | 張りが下がり、顎先の突き出しが消える。2・3段目の文と同時に足した | 残す | 未分離 | 53 |
 | `full cheeks under the eyes, sharp pointed chin, wide U-shaped jaw, egg-shaped face, long lower face, big chin` | 単独の効果は試していない | 残す | 未分離 | 84 |
-| `straight slope to the chin, pointed corner at the cheek` | 消しても、へこみは戻らなかった。頬は3枚とも86〜88%に広がった | 残す | 1周 (3枚) | 100、101 |
+| `straight slope to the chin, pointed corner at the cheek` | 消しても、へこみは戻らなかった。頬は3枚とも86〜88%に広がった | 残す | 繰り返し (3枚中3枚) | 100、101 |
 | `bump beside the eye, dent under the eye, kinked cheek line, cheeks bulging beside the blush` | 49周目で前の3語を足すと、目の横の膨らみと一緒に目の下のへこみも消えた。72周目で `dent under the eye` 以外の3語を消すと、へこみが0.7%から1.4%へ深くなった。ただし、残っていた65周目も1.6%へこんだ | 入れない | 1枚 | 49、65、72 |
 | `Plump cheeks, puffy jowls, cheeks swelling below the mouth` | 入れた5枚とも、へこみが0.2%以下になった。ふくらみの句を外すか弱める変更と同時に足した | 入れない | 未分離 | 66〜70 |
 | `knobby chin, wavy jawline` | 顎先のこぶと一緒に、へこみと口の下の張りも消えた。`single flowing curve` と同時に足した | 入れない | 未分離 | 64 |
