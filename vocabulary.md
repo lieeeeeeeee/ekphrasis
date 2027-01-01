@@ -389,6 +389,8 @@
 | 冒頭の `Below each eye the cheek line dips deeply inward in a clear notch, then bulges out again below the mouth into a small low cheek.` | 頬の線が丸い弧から直線に変わり、本番で0.1〜0.3%へこむ | 無地の頭では口の横が張りすぎる。顔の高さが37〜43%に縮む | 繰り返し (3枚中3枚) | 95、`runs/2027-01-01-porcelain-cutout-hollow-ablation` |
 | 上の文に `The face keeps its full height from eyes to chin.` を足す | 絵どうしのずれが平均0.7%に減る | 高さは42%のまま。虹彩の部品が3枚とも崩れた | 繰り返し (3枚中3枚) | 96 |
 | `Wide face` を外し、`The face keeps its full height from eyes to chin, a small chin set well below the mouth.` と書く。`[NEGATIVE]` の `Long face` を `Squashed face, chin right under the mouth` に替える | 顔の高さが44〜47%に戻り、斜めの頬、低い折り返し、浅い顎の3段が出る | へこみは0〜0.2%。虹彩の杏色の底が薄い | 繰り返し (3枚中3枚) | 97 |
+| 型の名称に、76周目の `Cheeks scooped deeply hollow` から `Third beat` までの4行を足す | 3枚とも目の下がへこみ、口の下で低く膨らむ | 2枚は顎先がこぶのように出っぱる。4行を短く詰めると、ほぼへこまない | 繰り返し (3枚中3枚) | `runs/2027-01-01-porcelain-cutout-98-screen` |
+| 型の名称に、`The cheek line hugs the underside of each eye`、`Ears tucked right beneath the outer lashes`、`The outer third of each eye overhangs the cheek` のどれかを足す | へこまない | 型の名称を外しても同じ (張り出しの文は未確認) | 繰り返し (各2枚) | `runs/2027-01-01-porcelain-cutout-98-screen` |
 
 ### 84周目の輪郭の文
 

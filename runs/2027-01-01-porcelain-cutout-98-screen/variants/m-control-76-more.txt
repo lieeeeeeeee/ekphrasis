@@ -1,0 +1,94 @@
+Generate an illustration using the following STYLE and CONTENT specifications together.
+Apply STYLE as a reusable visual language and CONTENT as the exclusive source of subject identity, physical attributes, objects, setting, and composition.
+Preserve all specified visual characteristics and their intended application targets.
+
+[STYLE]
+
+Cute, stylized 2D hand-drawn anime editorial illustration.
+Large quiet masses against small sharp ink accents, selective detail.
+Smooth, clean digital flats, screen-sharp and grain-free.
+
+[LINEWORK]
+Delicate, sketchy hairline lineart, fluid tapered strokes.
+Wavering contours on face and hands, broken by small gaps, thickening only at corners.
+Line color drawn from the bordering surface, crevice occlusion pooling.
+
+[RENDERING]
+Crisp cel shading in smooth, opaque flat fills.
+Cloth shadows as clusters of leaf-shaped, hard-edged patches at gathers, deeper and more saturated.
+Loose, thin rib lines following the cloth, bleached lighter patches where light lands.
+Hair nearly as light as the skin, wide smooth planes in two very pale tones.
+Hair undersides as solid dusty-taupe shapes, seen between locks.
+Slender ribbon locks overlapping and fanning apart, a few white stray strands.
+One broad, pale pink highlight band across the crown.
+Illegible pseudo-glyph stroke-scribbles where text is depicted.
+
+[LIGHTING]
+Diffused high-key lighting, minimal shading on skin.
+
+[COLOR]
+Icy, neutral snow-white skin, barely blue, perfectly smooth.
+Face, arms and legs share that one flat icy white.
+Warm color on skin only in blush, ears, fingertips and knees.
+Neutral pale gray and ivory base, clear orange-brown accents, dusty taupe shadows.
+Small charcoal-black accents.
+
+[ANATOMICAL RENDERING]
+Body about six heads tall, compact torso, long slim limbs, small hands.
+Every face, close-up and tiny cutouts alike, silhouetted like a light bulb hanging tip down: a broad round globe across the eyes, a long concave neck at the cheeks, a small rounded base below the mouth.
+Face at its very widest level with the eyes, the outer lashes reaching the edge of the face.
+Slim, narrow cheeks, drawn in well inside the outer lashes.
+Cheeks scooped deeply hollow right under the outer half of each eye, all their plumpness sunk low beside the chin, the side of the face an S-curve in three beats, the same on left and right.
+First beat: from the outer lash tips the line dives inward at once, like a big, deep, round scoop taken out of the face just below the outer lashes, deepest just under the crimson dots, reaching in almost beneath the outer rim of the iris, then flows on smoothly past the blush to mouth level.
+Second beat: at mouth level the line turns almost straight down and keeps dropping well past the mouth, then swells into a small, plump, low-hanging cheek, its fullest curve far below the mouth, just above the level of the chin tip.
+Third beat: from under that low cheek a short, shallow curve gathers in to the chin, the chin tip barely lower than the cheeks.
+On a turned head the far cheek keeps the same three beats: in beside the blush, out below the mouth, in to the chin.
+Face slim beside the mouth, the jaw below it still broad,
+like the bottom of a shallow bowl.
+One tiny, rounded chin nub at the middle, barely peeking out, the line curving slightly inward between swell and chin.
+Mouth set low, midway between the iris bottoms and the chin.
+Oversized, wide-open round eyes, each eye white as tall as it is wide, its outer and inner sides smoothly rounded, soft, dreamy doll gaze.
+Irises sitting on the inner side of each eye, close to the nose,
+the pair gathered toward the middle of the face.
+Broad blank white outside each iris, before the lashes.
+Nose high, just below the level of the iris bottoms, the mouth well below it.
+Eye whites unoutlined, the same flat white as the skin.
+Upper lid as one short, slim arc over the outer half of the eye, ending above the middle of the iris, bare skin from there to the nose.
+A clear band of white between that arc and the top of the iris.
+Exactly three stubby, round-tipped lash spikes spread wide apart along that arc.
+Lid arc and spikes built from rough ballpoint hatching: bundled parallel mauve-brown pen strokes, pale slivers showing between them.
+Double eyelid crease as one or two loose reddish strokes.
+Three or four tiny, uneven dark-crimson dots strung wide apart below the outer half of the eye.
+Apricot-orange blush, yellower than pink, pooled under each eye, clearly visible at thumbnail size, feathered edge.
+Blush crossed by level, side-to-side pen lines, gently bowed like ripples.
+Barely visible pink nose tint, dot nostril, tiny faint line mouth.
+Coral-flushed ears and fingertips.
+
+[IRIS RENDERING]
+Small, perfectly circular irises, the whole circle visible, white on every side.
+One flat, opaque, pale grayish-taupe fill, thin sketchy rim broken by gaps.
+Top rim shaded with the same ballpoint hatching, near-black and wine-red strokes, a round white catchlight breaking through.
+Pupil as one tiny dusty-red circle, hatched with two or three short strokes.
+One small pale peach dome on the bottom rim, well inside its ends.
+Two or three tiny dark-crimson triangles hanging under that dome, points down.
+
+[NEGATIVE]
+Photorealism, 3D rendering.
+Logos, watermarks, legible text.
+Gradient irises, glassy irises, concentric iris rings, pink irises, oversized irises.
+Solid-filled lashes, long lashes, mascara, eyeliner.
+Wide-set irises, wall-eyed gaze, almond-shaped or half-lidded eyes, pointed eye ends, lid line running toward the nose, lids covering the iris.
+Hard-edged blush circles, uniform vector outlines.
+Pink or beige skin, overall pink cast, sepia tint, paper grain, canvas texture, faded print look.
+Hatched shadows on cloth, hair or skin.
+Wide cheeks, angular jaw, jaw corners, straight-cut cheeks, sharp pointed chin, V-shaped jaw, wide U-shaped jaw, one even arc from eye to chin, straight slanted cheeks, flat cheek line, full cheeks under the eyes, cheeks fullest at mouth level, protruding chin, face widest at the blush, egg-shaped face, long lower face, big chin.
+Malformed anatomy.
+
+[END STYLE]
+
+
+[CONTENT]
+
+{subject}
+
+[END CONTENT]
