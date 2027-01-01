@@ -354,6 +354,8 @@
 | 虹彩を `floating in the white, a clear white gap between iris and lid arc`、`Only a thin sliver along the top rim inked in near-black and wine-red hatching, the rest of the iris bare flat taupe`、`tiny, hollow, hair-thin dusty-red ring with two or three diagonal strokes inside` と書く | 平らな虹彩がまぶたから離れ、細い三日月の影と、斜線入りの小さな瞳孔が出る | 3枚中1枚でそろった。残り2枚は虹彩がまぶたに接し、瞳孔の斜線が消えた。`Top rim shaded with the same ballpoint hatching` と書くと、筋が虹彩の上3分の1を覆う | 候補 | `runs/2026-12-31-porcelain-cutout-25`、`runs/2026-12-31-porcelain-cutout-26`、`runs/2026-12-31-porcelain-cutout-27`、`runs/2026-12-31-porcelain-cutout-28` |
 | `large irises gathered toward the nose` と `Large, tall oval irises, upright egg shape` 。小さな正円と離れた目の指定を外す | 3枚中3枚で縦横比が1.15以上。杏色の底と平塗りも3枚に残る | 瞳の間隔が範囲に入ったのは3枚中1枚 | 候補 | `runs/2027-01-01-porcelain-cutout-109` a |
 | 冒頭で `two enormous tall irises sitting low and near the nose` と指定し、目の説明を縮める | 3枚中2枚で瞳の間隔と虹彩の縦横比が範囲に入る | 3枚とも顔の縦横比が下限未満。虹彩の上半分が暗く、まつ毛が長くなる | 候補 | `runs/2027-01-01-porcelain-cutout-109` d |
+| `Large, full oval irises, slightly taller than wide` と `broad rounded sides, slim white margins` | 3枚中3枚で瞳の間隔と虹彩の縦横比が範囲に入る | 3枚とも目が顔に対して大きく見える。2枚で瞳孔がハート形やひし形になる | 候補 | `runs/2027-01-02-porcelain-cutout-110` a |
+| `irises on the inner side of each eye` と `the pair gathered toward the middle of the face` を短い目の説明に入れる | 3枚中2枚で瞳の間隔が範囲に入る | まつ毛の説明も絞った。3枚とも細い毛が弧に沿って並ぶ | 候補 | `runs/2027-01-02-porcelain-cutout-110` d |
 
 ## 顔の輪郭
 
