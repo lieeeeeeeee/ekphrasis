@@ -4,16 +4,13 @@
 
 ## 次にやること
 
-合格条件の範囲と、虹彩を少し縦長に仕上げることは、ユーザーが認めた。109周目は、4案の文を書いた所で使用量の上限に達して止まっている。109周目の画像はまだない。
+109周目は合格該当なし。次の土台は `runs/2027-01-01-porcelain-cutout-109/variants/a-oval-terms.txt` 。14周目の目の塗りを保ち、虹彩の縦横比が3枚とも範囲に入った。瞳の間隔は1枚でしか入らなかった。110周目はこのばらつきを直す。
 
-1. `private/runs/2027-01-01-porcelain-cutout-14-repeat/judge.json` を見る。なければ、同じフォルダの `images.json` を `tools/judge.py` にかける。土台の文の3枚 (題材は `private/subjects/post-office-bust.txt`) の判定である。
-2. `tools/judge.py` は、顔・頬・全身を1回の呼び出しで読む形へ変えた後、まだ一度も動かしていない。目標自身が合格するかを先に見る。
-3. 土台の3枚でも瞳の間隔と虹彩の縦横比が外れていれば、`runs/2027-01-01-porcelain-cutout-109/variants/` の4案を、同じ題材で1枚ずつ生成する。外れていなければ、直す差を選び直す。
-4. 判定して、`docs/loop.md` の「1周」の手順5へ進む。`record.md` は、土台の3枚と109周目の両方ともまだ書いていない。
+- 題材は `private/subjects/post-office-bust.txt` のまま。
+- 判定は同じ周の `private/runs/` にある。14周目の再試行は `judge.json` 、109周目は `judge-ab.json` と `judge-cd.json` を見る。
+- 顔・頬・全身をまとめて読む版を実行し、目標自身の合格を確認した。
 
-4案は、`a` が語の入れ替え、`b` が約260語への圧縮、`c` が `styles/picture-book-from-the-attic` を出発点にした文、`d` が顔の設計を冒頭に置いた文である。
-
-## 土台
+## 最初の土台
 
 - 絵柄: `runs/2026-12-31-porcelain-cutout-14/variants/slim-arc.txt`
 - 絵: `private/runs/2026-12-31-porcelain-cutout-14/post-office-taupe-eyes/slim-arc-1.png`
@@ -39,7 +36,7 @@
 
 見た目の判定では、目とまつ毛がほぼ毎回、線の均一さと輪郭がその次に多く挙がる。
 
-## 14周目の文にある、外れの原因の候補 (未検証)
+## 109周目を始めたときの仮説
 
 - 瞳の間隔: `Oversized eyes set wide apart` と `Small, perfectly circular irises` が、離れた小さい虹彩を求めている。
 - 虹彩の縦横比: `as wide as they are tall` と、`[NEGATIVE]` の `oval irises` が縦長を禁じている。正円と書くと少し縦長に出るという前提は、14周目では成り立たない。

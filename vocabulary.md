@@ -352,6 +352,8 @@
 | 目の説明を約半分に絞り、まぶたと棘を `built from rough ballpoint hatching: bundled parallel mauve-brown pen strokes, pale slivers showing between them` と書く | まぶたと棘に、ペンの筋がはっきり入る | 1枚は塗りに見え、もう1枚は地の透けた線の束になった。絞らずに筋の指定だけを足した24周目では、筋が出ず目が崩れた | 候補 | `runs/2026-12-31-porcelain-cutout-24`、`runs/2026-12-31-porcelain-cutout-25`、`runs/2026-12-31-porcelain-cutout-26` |
 | まぶたと棘を `one continuous mauve-brown painted shape with a dark outline, packed inside with fine, parallel, darker-brown pen hatching` と書く | 塗りの中に細かい筋が入る | 筋が弧を横切るはしご状になる。次の1枚では筋がほぼ消えた | 候補 | `runs/2026-12-31-porcelain-cutout-27`、`runs/2026-12-31-porcelain-cutout-28` |
 | 虹彩を `floating in the white, a clear white gap between iris and lid arc`、`Only a thin sliver along the top rim inked in near-black and wine-red hatching, the rest of the iris bare flat taupe`、`tiny, hollow, hair-thin dusty-red ring with two or three diagonal strokes inside` と書く | 平らな虹彩がまぶたから離れ、細い三日月の影と、斜線入りの小さな瞳孔が出る | 3枚中1枚でそろった。残り2枚は虹彩がまぶたに接し、瞳孔の斜線が消えた。`Top rim shaded with the same ballpoint hatching` と書くと、筋が虹彩の上3分の1を覆う | 候補 | `runs/2026-12-31-porcelain-cutout-25`、`runs/2026-12-31-porcelain-cutout-26`、`runs/2026-12-31-porcelain-cutout-27`、`runs/2026-12-31-porcelain-cutout-28` |
+| `large irises gathered toward the nose` と `Large, tall oval irises, upright egg shape` 。小さな正円と離れた目の指定を外す | 3枚中3枚で縦横比が1.15以上。杏色の底と平塗りも3枚に残る | 瞳の間隔が範囲に入ったのは3枚中1枚 | 候補 | `runs/2027-01-01-porcelain-cutout-109` a |
+| 冒頭で `two enormous tall irises sitting low and near the nose` と指定し、目の説明を縮める | 3枚中2枚で瞳の間隔と虹彩の縦横比が範囲に入る | 3枚とも顔の縦横比が下限未満。虹彩の上半分が暗く、まつ毛が長くなる | 候補 | `runs/2027-01-01-porcelain-cutout-109` d |
 
 ## 顔の輪郭
 
