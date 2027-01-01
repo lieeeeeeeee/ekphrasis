@@ -375,7 +375,7 @@
 
 | 文面 | 出る形 | 副作用・条件 | 強さ | 根拠 |
 | --- | --- | --- | --- | --- |
-| `big-head fashion doll head sculpt` と `Wide face, short lower third, small chin` | 目の高さが最も広く、目が低く離れ、鼻から下が短く、顎が浅い。同じ文の絵どうしのずれが平均1.0%に減る (輪郭を12行で書いた文は2.6〜3.3%)。目の部品も3枚ともそろう | 頬と顎が目標より広い。目の下はへこまない | 繰り返し (3枚中3枚) | 92 |
+| `big-head fashion doll head sculpt` と `Wide face, short lower third, small chin` | 目の高さが最も広く、目が低く離れ、鼻から下が短く、顎が浅い。同じ文の絵どうしのずれが平均1.0%に減る (同じ題材で輪郭を12行で書いた90周目は2.6%)。目の部品も3枚ともそろう | 頬と顎が目標より広い。目の下はへこまない | 繰り返し (3枚中3枚) | 92 |
 | `big-head fashion doll head sculpt, Blythe and Pullip type` と `Wide face, short lower third, small chin` | 顔が短く、頬が狭くなり、目標に近づく。絵どうしのずれは平均1.5% | 商品名を含む。無地の題材では唇が付いたが、`[NEGATIVE]` の `doll joints, glossy lips` を併せた本番では出ない | 繰り返し (3枚中3枚) | 91、名称の実測 |
 | `wide face, hecho-e (へちょ絵) style` | 横に広く、底が平らな丸い顔になる。試した名称の中で最も大きく変わる | 目標より広い | 1枚 | 名称の実測 |
 | `big head, deformed (デフォルメ) proportions, puffy cheeks` | 頬が口の横へ丸く張る | - | 1枚 | 名称の実測 |

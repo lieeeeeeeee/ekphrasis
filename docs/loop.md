@@ -48,7 +48,7 @@ CONTENT は絵の種類の1行に続けて、次の見出しをこの順に置�
 2. **プロンプトを1つ書く。** 方針に関わる記述を STYLE と CONTENT の両方から探し、全部書き換える。目標と逆の記述は消す。丸ごと書き直してもよい。
 3. **3枚生成する。** `tools/generate.py runs/<id> --subject private/subjects/<題材>.txt -n 3`
 4. **並べて見る。** `tools/inspect_images.py <目標> <前の周> <今回の3枚> --columns 3 --sheet <出力先>.jpg` で並べ、自分で見る。狙った形が3枚中2枚以上に出たときだけ、文の効果とみなす。
-   輪郭を直す周では、`tools/compare_outline.py <点の JSON> <出力先>` で目標を青、今回を1枚ずつ赤の線で引き、その差を見てから判定する。
+   輪郭を直す周では、`tools/start_outline.py` で点の JSON を作り、`tools/compare_outline.py <点の JSON> <出力先>` で目標を青、今回を1枚ずつ赤の線で引き、その差を見てから判定する。
 5. **記録する。** `record.md` に方針・書き換えた所・結果を短く書く。効いた表現と副作用は、3枚中何枚で出たかを添えて `vocabulary.md` に足す。
 6. **次を決める。** 下の表に従い、止まらず次の周へ進む。
 

@@ -11,7 +11,10 @@ usage: tools/measure_outline.py OUTLINE.json...
 - へこみ: 頬の線の上の2点を結ぶ直線から、線が最も内側へ入る距離。@ の後ろは、その場所の目尻からの深さ
 - 落差/長さ: 頬の丸みが終わる所 (傾きが40度より寝る所) から顎先までの高さ ÷ 目尻から顎先までの高さ (画面左)
 - 幅20・幅30: 目尻から20%・30%下がった高さの顔幅 (およそ、頬の赤みと口の高さ)
+- 目標とのずれ: 目標の線の、目尻より16%以上下の点から、今回の線までの最短距離の平均
+- 絵どうしのずれ: 渡した JSON の線どうしの、同じ距離の平均と最大 (同じ文の3枚を渡す)
 """
+import itertools
 import json
 import math
 import sys
@@ -20,6 +23,7 @@ from compare_outline import CENTER, smooth
 
 SPAN = 640
 TOP = CENTER[1]
+GAP_TOP = TOP + 100
 
 
 def cheek(points, chin, left):
@@ -52,8 +56,17 @@ def width(points, y):
     return f"{(max(xs) - min(xs)) / SPAN:.0%}" if len(xs) > 1 else "-"
 
 
+def flatten(outline):
+    return [p for line in outline for p in smooth(line)]
+
+
+def gap(a, b):
+    low = [p for p in a if p[1] > GAP_TOP]
+    return sum(min(math.dist(p, q) for q in b) for p in low) / len(low) / SPAN
+
+
 def measure(outline):
-    points = [p for line in outline for p in smooth(line)]
+    points = flatten(outline)
     chin = max(range(len(points)), key=lambda i: points[i][1])
     (left, i), (right, j) = cheek(points, chin, True), cheek(points, chin, False)
     length = points[chin][1] - TOP
@@ -64,12 +77,19 @@ def measure(outline):
 def main():
     if len(sys.argv) < 2:
         sys.exit(__doc__)
-    print("へこみ左", "へこみ右", "落差/長さ", "長さ", "幅20", "幅30", "対象", sep="\t")
+    print("へこみ左", "へこみ右", "落差/長さ", "長さ", "幅20", "幅30", "目標とのずれ", "対象", sep="\t")
+    target, currents = None, []
     for n, path in enumerate(sys.argv[1:]):
         data = json.load(open(path, encoding="utf-8"))
         if n == 0:
-            print(*measure(data["target"]["outline"]), "目標", sep="\t")
-        print(*measure(data["current"]["outline"]), path, sep="\t")
+            target = flatten(data["target"]["outline"])
+            print(*measure(data["target"]["outline"]), "-", "目標", sep="\t")
+        current = flatten(data["current"]["outline"])
+        currents.append(current)
+        print(*measure(data["current"]["outline"]), f"{gap(target, current):.1%}", path, sep="\t")
+    gaps = [(gap(a, b) + gap(b, a)) / 2 for a, b in itertools.combinations(currents, 2)]
+    if gaps:
+        print(f"絵どうしのずれ: 平均{sum(gaps) / len(gaps):.1%} 最大{max(gaps):.1%}")
 
 
 if __name__ == "__main__":
