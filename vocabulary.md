@@ -369,7 +369,24 @@
 - 頬の赤みの高さの顔幅: 72〜84%
 - 顎の落差 (頬の丸みが終わる所から顎先まで) ÷ 顔の長さ (目尻から顎先まで): 18〜26%
 
+### 頭の型の名称
+
+比喩と線の動きの説明を重ねるより、型の名称1行のほうが、形も揺れも安定する。名称の一覧と出典は `runs/2027-01-01-porcelain-cutout-head-terms/record.md` にある。
+
+| 文面 | 出る形 | 副作用・条件 | 強さ | 根拠 |
+| --- | --- | --- | --- | --- |
+| `big-head fashion doll head sculpt` と `Wide face, short lower third, small chin` | 目の高さが最も広く、目が低く離れ、鼻から下が短く、顎が浅い。同じ文の絵どうしのずれが平均1.0%に減る (輪郭を12行で書いた文は2.6〜3.3%)。目の部品も3枚ともそろう | 頬と顎が目標より広い。目の下はへこまない | 繰り返し (3枚中3枚) | 92 |
+| `big-head fashion doll head sculpt, Blythe and Pullip type` と `Wide face, short lower third, small chin` | 顔が短く、頬が狭くなり、目標に近づく。絵どうしのずれは平均1.5% | 商品名を含む。無地の題材では唇が付いたが、`[NEGATIVE]` の `doll joints, glossy lips` を併せた本番では出ない | 繰り返し (3枚中3枚) | 91、名称の実測 |
+| `wide face, hecho-e (へちょ絵) style` | 横に広く、底が平らな丸い顔になる。試した名称の中で最も大きく変わる | 目標より広い | 1枚 | 名称の実測 |
+| `big head, deformed (デフォルメ) proportions, puffy cheeks` | 頬が口の横へ丸く張る | - | 1枚 | 名称の実測 |
+| `baby schema (Kindchenschema) proportions` と、額・目・顎の説明 | 頭が大きく、目が低くなる | 輪郭は普通に近い | 1枚 | 名称の実測 |
+| `Kewpie doll head` | 頬と顎が一続きに丸く大きくなる | 目が黒く塗られる | 1枚 | 名称の実測 |
+| `shimobukure (下膨れ) face`、`pronounced ogee curve, concave at the infraorbital hollow, convex at low buccal fat pads` | ほぼ変わらない | 形を正しく指す名称でも、モデルには効かない | 1枚 | 名称の実測 |
+
 ### 84周目の輪郭の文
+
+この文は使わない。無地の題材で単独に試すと、頬が袋のように膨らんで顎から垂れ、比喩が文字どおりに描かれた (88周目の版で確認)。以下の節は、同じ試行を避けるために残す。
+
 
 `runs/2027-01-01-porcelain-cutout-84/variants/sagging-hammock.txt` の文を、書かれた順に並べる。繰り返し出た効果は、短い顎、細い頬、ふくらみの句が支えるへこみの3つである。
 
