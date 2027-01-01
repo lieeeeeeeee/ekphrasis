@@ -382,6 +382,9 @@
 | `baby schema (Kindchenschema) proportions` と、額・目・顎の説明 | 頭が大きく、目が低くなる | 輪郭は普通に近い | 1枚 | 名称の実測 |
 | `Kewpie doll head` | 頬と顎が一続きに丸く大きくなる | 目が黒く塗られる | 1枚 | 名称の実測 |
 | `shimobukure (下膨れ) face`、`pronounced ogee curve, concave at the infraorbital hollow, convex at low buccal fat pads` | ほぼ変わらない | 形を正しく指す名称でも、モデルには効かない | 1枚 | 名称の実測 |
+| `Below each eye the cheek line dips steeply inward, stays narrow past the mouth, then rounds out just slightly above the chin.` を型の名称の次に足す | 無地の頭では3枚とも頬が狭まり、2枚で目の下がへこむ | 本番の文に足すと、3枚ともへこみ0%。絵どうしのずれが1.5%から4.7%に増える | 繰り返し | 93、`runs/2027-01-01-porcelain-cutout-hollow-terms` |
+| `Sunken cheeks.` を型の名称の次に足す | 顎が狭まる | 頬に影が付く | 1枚 | `runs/2027-01-01-porcelain-cutout-hollow-terms` |
+| `Hourglass cheeks`、`Slim cheeks, small low jowls`、`Upside-down bottle gourd (hyotan) face outline`、`cyma reversa profile` を型の名称の次に足す | 目の下はへこまない | - | 1枚 | `runs/2027-01-01-porcelain-cutout-hollow-terms` |
 
 ### 84周目の輪郭の文
 
