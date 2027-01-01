@@ -371,7 +371,7 @@
 
 ### 頭の型の名称
 
-比喩と線の動きの説明を重ねるより、型の名称1行のほうが、形も揺れも安定する。名称の一覧と出典は `runs/2027-01-01-porcelain-cutout-head-terms/record.md` にある。
+型の名称1行は揺れを減らすが、目の下のへこみは出ない。へこみには、76周目の3段の文が要る (`runs/2027-01-01-porcelain-cutout-98-screen`)。名称の一覧と出典は `runs/2027-01-01-porcelain-cutout-head-terms/record.md` にある。
 
 | 文面 | 出る形 | 副作用・条件 | 強さ | 根拠 |
 | --- | --- | --- | --- | --- |
@@ -499,6 +499,8 @@
 | `from under that low cheek a short, shallow curve gathers in to the chin, the chin tip barely lower than the cheeks` | 顎先の突き出しが消える | 顎の落差が長く残る (76周目で28%、目標は20%) | 繰り返し | 53、65、76 |
 | `from under that low cheek the line turns, round, into a broad, gentle, nearly level slope toward the chin` | 口の下で低くふくらみ、浅い顎へ続く。小さな顔にも出る | 大写しの顎先が、こぶのように出っぱる | 1枚 | 63 |
 | `the round of the cheek does not stop there, it keeps rolling on underneath in the same soft curve, carried down nearly as far as the chin` | 顎の落差は縮まない (29%) | 頬が広く、顔が長くなる。顔の高さを保つ文も同時に足した | 未分離 | 82 |
+| 76周目の文から顎先のこぶの行を消し、3段目を `from under that low cheek the line turns, round, into a broad, gentle, nearly level slope in to a small, soft chin.` に替える | へこみ (1.0〜1.2%) を保ったまま、目標の線とのずれが1.2〜2.3%に縮む | 頬の折り返しが角ばり、顎先までまっすぐ落ちる。落差は29〜31% | 繰り返し (3枚中3枚) | 99 |
+| 上の3段目を `a broad, nearly level underside, bowed softly outward like the underside of a spoon` に替え、`[NEGATIVE]` に `straight slope to the chin, pointed corner at the cheek` を足す | 落差が26〜29%に縮み、2枚で顎が丸くなる | 3枚中2枚でへこみが0.1〜0.3%に消え、絵どうしのずれが3.3%に増える | 繰り返し (3枚中2枚) | 100 |
 
 #### 口の横の幅
 
