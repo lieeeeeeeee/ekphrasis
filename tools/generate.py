@@ -11,6 +11,7 @@ runs/<id>/variants/<案>.txt を読み、画像を private/runs/<id>/<題材>/<�
 import argparse
 import datetime
 import glob
+import hashlib
 import json
 import os
 import pathlib
@@ -73,6 +74,8 @@ def generate(prompt, out):
     if ok:
         shutil.copy(images[0], out)
     return {"image": out.name, "ok": ok, "images": len(images), "verbatim": verbatim,
+            "prompt_id": hashlib.sha256(prompt.encode()).hexdigest(),
+            "image_id": hashlib.sha256(out.read_bytes()).hexdigest() if ok else None,
             "seconds": round(time.time() - started), "error": "" if ok else proc.stderr[-500:]}
 
 
@@ -82,7 +85,10 @@ def main():
     parser.add_argument("--subject", type=pathlib.Path, required=True)
     parser.add_argument("--variants", nargs="*", help="省略時は全案")
     parser.add_argument("-n", type=int, default=1, help="1案あたりの枚数")
+    parser.add_argument("--start", type=int, default=1, help="出力番号の開始値")
     args = parser.parse_args()
+    if args.start < 1 or args.n < 1:
+        parser.error("開始番号と枚数は正の整数")
 
     files = sorted((args.run / "variants").glob("*.txt"))
     if args.variants:
@@ -97,7 +103,7 @@ def main():
     for f in files:
         style = f.read_text(encoding="utf-8").strip()
         prompt = style.replace("{subject}", subject) if "{subject}" in style else subject + "\n\n" + style
-        for i in range(1, args.n + 1):
+        for i in range(args.start, args.start + args.n):
             out = out_dir / f"{f.stem}-{i}.png"
             if out.exists():
                 sys.exit(f"既存の出力がある。試行を分ける: {out}")

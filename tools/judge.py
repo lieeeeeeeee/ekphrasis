@@ -6,6 +6,7 @@
 """生成した絵を1枚ずつ、合格条件と照らして判定する。順位は付けない。
 
 usage: tools/judge.py CRITERIA.json IMAGES.json [--out FILE.json]
+       [--baseline BASE.json [--base-variant NAME] --focus 部位 [--screen SCREEN.json]]
 
 CRITERIA.json: {"image": 目標画像, "faces": {"名前": [左, 上, 右, 下], ...}, "refs": ["名前", "名前"],
                 "probe": "名前", "body": [左, 上, 右, 下], "axes": {"軸の名前": [下限, 上限], ...}}
@@ -16,7 +17,11 @@ IMAGES.json:   [{"path": 画像, "face": [左, 上, 右, 下], "body": [左, 上
 - face の頬が隠れているときは、頬の見える別の顔を cheek に書く。頬の2軸だけをその顔で測る。
 - 頬の軸は画面左の頬で測る。目標と逆を向いた顔は flip を true にする。
 - 軸の範囲の null は、その側に制限がないことを表す。
-- --out には、読んだ点と判定の全文も残す。
+- eye_centers は顔ごとの左右の瞳の中心。0〜1000の目盛りで記す。
+- preserve に維持する軸・見た目の名前を配列で足せる。
+- 単独では測定だけを返す。採否には --out と土台の判定と部位を渡す。
+- 4案の初回を --screen で渡すと、追加した案を各3枚で確認する。
+- 次の周は --base-variant で採用済みの案を指定する。
 
 経緯を知らない Claude に、目盛り付きの顔と全身の点を3回ずつ読ませ、最も近い2回から軸の値を出す。
 別に、目標と同じ描き手の絵に見えるかを、1枚ずつ2回答えさせる。
@@ -25,16 +30,22 @@ IMAGES.json:   [{"path": 画像, "face": [左, 上, 右, 下], "body": [左, 上
 隠れて読めない軸と、どの2回も TOLERANCE より離れた軸は「未確認」とし、合格にしない。
 """
 import argparse
-import collections
+import hashlib
 import json
 import math
 import pathlib
+import statistics
 import subprocess
 import sys
 import tempfile
 from concurrent.futures import ThreadPoolExecutor
 
 from PIL import Image, ImageDraw, ImageOps
+
+if __package__:
+    from . import review
+else:
+    import review
 
 MODEL = "claude-opus-5-6"
 SIZE = 1000
@@ -59,11 +70,27 @@ face.png と cheek.png (ある場合) では、一番大きい顔について次
 body.png (ある場合) では、一番大きい全身の人物について次の点を読む。
 crown: 髪や帽子を除いた頭頂の推定位置、chin: 顎先、crotch: 股、knee と ankle: より伸びて見える方の脚の膝と足首"""
 BODY_KEYS = ["crown", "chin", "crotch", "knee", "ankle"]
-PARTS = ["目", "まつ毛", "線", "髪", "輪郭と比率", "肌と頬", "その他"]
-LOOK_PROMPT = """このディレクトリの target.png と X.png を開いて見る。target には、ある描き手が描いた顔が2つ並んでいる。
-X が、同じ描き手の同じ絵柄の顔に見えるかを答える。髪型・向き・表情・小物・解像度の違いは数えない。
-並べて違和感なく同じ絵の中に置けるときだけ pass を true にする。
-differences には、目につく差を大きい順に最大3つ、部位と、見える特徴の短い説明で書く。なければ空にする。"""
+LOOK_PROMPT = """target.png と X.png を開く。
+target は同じ描き手による顔の例。
+X の顔を例と照らす。"""
+WHOLE_PROMPT = """target.png と X.png を開く。
+全身を含む絵全体の描き方を照らす。"""
+QUESTIONS = """
+同一の描き手が一枚の絵に描く場合を考える。
+大写しと小さな挿絵で描き分ける範囲を認める。
+細部の省略や精度の違いはその範囲に含める。
+固有色は題材に従う。
+描き手の造形と筆致を項目ごとに見分ける。
+同じ絵柄の範囲なら「一致」。
+絵柄を見分けられる違いだけ「差」。
+隠れて読めない項目は「未確認」。
+その他の差には残る違いを含める。
+差と未確認には短く根拠を書く。
+一致なら根拠は空文字にする。
+題材や構図、向き、表情の違いは除く。
+解像度や衣装の違いも除く。
+同じ描き手の同じ絵柄に見えるか。
+違和感がなければ pass を true にする。"""
 
 
 def schema(properties):
@@ -80,9 +107,71 @@ def points_schema(keys, **lines):
 FACE_SCHEMA = points_schema(FACE_KEYS, cheek={"anyOf": [{"type": "array", "items": POINT}, {"type": "null"}]})
 
 
-LOOK_SCHEMA = schema({
-    "differences": {"type": "array", "items": schema({"part": {"enum": PARTS}, "text": {"type": "string"}})},
-    "pass": {"type": "boolean"}})
+def assess(keys, prompt, target, candidate):
+    part = schema({"判定": {"enum": ["一致", "差", "未確認"]}, "根拠": {"type": "string"}})
+    answer = schema({"parts": schema(dict.fromkeys(keys, part)), "pass": {"type": "boolean"}})
+    return ask(prompt + QUESTIONS, answer, {"target": target, "X": candidate})
+
+
+def look(image, refs):
+    detail = min(i.width for i in refs)
+    sheet = Image.new("RGB", (VIEW * 2, VIEW))
+    for n, ref in enumerate(refs):
+        sheet.paste(same_detail(ref, detail), (n * VIEW, 0))
+    return assess(review.FACE, LOOK_PROMPT, sheet, same_detail(image, detail))
+
+
+def whole(target, candidate):
+    def preview(path):
+        with Image.open(path) as src:
+            im = src.convert("RGB")
+        im.thumbnail((1000, 1000))
+        return im
+
+    return assess(review.WHOLE, WHOLE_PROMPT, preview(target), preview(candidate))
+
+
+EYE_PROMPT = """target.png と X.png を開く。
+target は同じ描き手の目元の例。
+X と例は瞳の中心間の距離をそろえた。
+瞳の形の印象だけを判定する。
+まぶたとの隙間と虹彩の輪郭も見る。
+塗りや瞳孔、解像度の違いは除く。
+例の範囲で同じ形に見えれば「同じ」。
+異なるときは縦横の印象を答える。
+根拠は短く書く。"""
+
+
+def centers(readings):
+    """左右の虹彩の端が両方読めた回だけを使う。"""
+    rows = [r["face"] for r in readings if all(r["face"][k] for k in IRIS)]
+    if len(rows) < 2:
+        return None
+
+    def midpoint(side, start, end, axis):
+        return statistics.median((p[f"iris_{side}_{start}"][axis] + p[f"iris_{side}_{end}"][axis]) / 2
+                                 for p in rows)
+    return [(midpoint(s, "left", "right", 0), midpoint(s, "top", "bottom", 1)) for s in "LR"]
+
+
+def eye_strip(face, pair):
+    """両瞳を (166, 100)、(414, 100) にそろえる。縦横は等倍。"""
+    (x, y), (u, v) = pair
+    a, b = (u - x) / 248, (v - y) / 248
+    inverse = (a, -b, x - 166*a + 100*b, b, a, y - 166*b - 100*a)
+    return face.transform((580, 190), Image.Transform.AFFINE, inverse,
+                          resample=Image.Resampling.BICUBIC, fillcolor="white")
+
+
+def eye_shape(refs, candidate):
+    if candidate is None:
+        return {"shape": "未確認", "why": "瞳の中心が読めない"}
+    sheet = Image.new("RGB", (580, len(refs) * 190))
+    for n, ref in enumerate(refs):
+        sheet.paste(ref, (0, n * 190))
+    answer = schema({"shape": {"enum": ["同じ", "縦に長い", "横に広い", "別の形", "未確認"]},
+                     "why": {"type": "string"}})
+    return ask(EYE_PROMPT, answer, {"target": sheet, "X": candidate})
 
 
 def crop(path, box, flip=False, size=SIZE):
@@ -198,89 +287,261 @@ def check(name, readings, low, high):
     return mean, "範囲内" if (low is None or mean >= low) and (high is None or mean <= high) else "外れ"
 
 
+def digest(value):
+    return hashlib.sha256(json.dumps(value, sort_keys=True).encode()).hexdigest()
+
+
+def identify(items, require_log=False):
+    """同じ絵の再提出と、別の文での差し替えを弾く。"""
+    groups, seen = {}, set()
+    for item in items:
+        path = pathlib.Path(item["path"])
+        image_id = hashlib.sha256(path.read_bytes()).hexdigest()
+        if image_id in seen:
+            raise ValueError("同じ画像が重複している")
+        seen.add(image_id)
+        item["image_id"] = image_id
+        name, _, number = path.stem.rpartition("-")
+        if not name or number not in ("1", "2", "3"):
+            if require_log:
+                raise ValueError(f"画像名は <案>-<番号>.png: {path}")
+            continue
+        if require_log:
+            log = path.parent / "generation.jsonl"
+            matches = [r for line in log.read_text().splitlines() for r in json.loads(line)["results"]
+                       if r["image"] == path.name and r["ok"] and r["verbatim"] and r.get("image_id") == image_id]
+            if len(matches) != 1 or not matches[0].get("prompt_id"):
+                raise ValueError(f"生成記録と一致しない: {path}")
+            item["prompt_id"] = matches[0]["prompt_id"]
+        group = groups.setdefault(name, {})
+        if number in group:
+            raise ValueError(f"案と番号が重複している: {path}")
+        group[number] = item
+    return groups
+
+
+def prepare(args, criteria_id, items):
+    if not args.baseline:
+        if args.focus or args.screen or args.base_variant:
+            raise ValueError("採否には --baseline が必要")
+        identify(items)
+        return None
+    if not args.focus or not args.out:
+        raise ValueError("採否には --focus と --out が必要")
+
+    def load(path):
+        data = json.loads(path.read_text())
+        if data.get("valid") is not True or data.get("criteria_id") != criteria_id:
+            raise ValueError(f"無効か条件が異なる判定: {path}")
+        return data
+
+    source = load(args.baseline)
+    base = source["images"]
+    if source.get("stage") not in ("measure", "confirm"):
+        raise ValueError("土台には測定か確認の判定が必要")
+    if source.get("stage") == "confirm":
+        if args.base_variant not in source["adopted"]:
+            raise ValueError("--base-variant には採用済みの案を指定する")
+        base = [i for i in base if pathlib.Path(i["path"]).stem.rpartition("-")[0] == args.base_variant]
+    elif args.base_variant:
+        raise ValueError("単独の土台に --base-variant は不要")
+    if len(base) != 3 or len({i["image_id"] for i in base}) != 3:
+        raise ValueError("土台には異なる3枚が必要")
+    paths = [pathlib.Path(i["path"]) for i in base]
+    names = {p.stem.rpartition("-")[0] for p in paths}
+    if (len(names) != 1 or "" in names or len({p.parent for p in paths}) != 1
+            or {p.stem.rpartition("-")[2] for p in paths} != {"1", "2", "3"}):
+        raise ValueError("土台には同じ案の3枚が必要")
+
+    groups = identify(items, require_log=True)
+    if {i["image_id"] for i in items} & {i["image_id"] for i in base}:
+        raise ValueError("土台の画像が混ざっている")
+    plan = {"baseline_id": digest(base), "focus": args.focus}
+    if args.screen:
+        screen = load(args.screen)
+        if screen["stage"] != "screen" or screen["plan"] != plan:
+            raise ValueError("初回と土台または対象が異なる")
+        expected = {k for k, g in screen["groups"].items() if g["confirm"]}
+        if not expected or set(groups) != expected:
+            raise ValueError("初回を通った全案だけを確認する")
+        for name, group in groups.items():
+            if set(group) != {"1", "2", "3"} or len({i["prompt_id"] for i in group.values()}) != 1:
+                raise ValueError(f"{name}: 同じ文の1〜3枚目が必要")
+            first = next(i for i in screen["images"] if pathlib.Path(i["path"]).stem == name + "-1")
+            if group["1"] != {k: v for k, v in first.items() if k not in RESULT_KEYS}:
+                raise ValueError(f"{name}: 初回の画像か切り出し範囲が異なる")
+    elif (len(groups) != 4 or any(set(g) != {"1"} for g in groups.values())
+          or len({i["prompt_id"] for i in items}) != 4):
+        raise ValueError("初回は異なる4案の1枚目が必要")
+    return plan, base
+
+
+RESULT_KEYS = {"eye", "looks", "whole", "readings", "checks", "states", "passed"}
+
+
+def score(item, criteria):
+    values = []
+    for r in item["readings"]:
+        axes = face_axes(r["face"])
+        if "cheek" in r:
+            other = face_axes(r["cheek"])
+            axes = {k: v for k, v in axes.items() if k not in CHEEK} | {k: other[k] for k in CHEEK if k in other}
+        values.append({**axes, **(body_axes(r["body"]) if "body" in r else {})})
+    return {k: check(k, values, *v) for k, v in criteria["axes"].items()}
+
+
+def evaluate(report, criteria, context, stage):
+    failed = [f"目元 {k}" for k in criteria.get("eye_centers", {})
+              if report["eye_controls"][k]["shape"] != "同じ"]
+    for k, opinions in report["controls"].items():
+        for v in opinions:
+            if not v["pass"] or any(r["判定"] != review.MATCH for r in v["parts"].values()):
+                failed.append(k)
+                break
+    if not report["whole_control"]["pass"] or any(
+            r["判定"] != review.MATCH for r in report["whole_control"]["parts"].values()):
+        failed.append("全体")
+    failed.extend(k for k, (_, state) in score({"readings": report["probe"]}, criteria).items() if state != "範囲内")
+    report.update(valid=not failed, failed=failed, stage=stage, groups={}, adopted=[], passed=[])
+    if failed:
+        return
+    groups = {}
+    for i in report["images"]:
+        i["checks"] = score(i, criteria)
+        i["states"], i["passed"] = review.evidence(i["checks"], i["looks"], i["whole"])
+        if "eye_centers" in criteria and i["eye"]["shape"] != "同じ":
+            i["passed"] = False
+            if i["eye"]["shape"] != "未確認":
+                i["states"]["虹彩の形"] = review.DIFFERENT
+            elif i["states"]["虹彩の形"] == review.MATCH:
+                i["states"]["虹彩の形"] = review.UNKNOWN
+        if i["passed"]:
+            report["passed"].append(i["path"])
+        name = pathlib.Path(i["path"]).stem.rpartition("-")[0]
+        groups.setdefault(name, []).append(i)
+    if context:
+        plan, base = context
+        report["plan"] = plan
+        for name, group in groups.items():
+            decision = review.assess_group([i["states"] for i in base], [i["states"] for i in group],
+                                           plan["focus"], criteria.get("preserve", []))
+            decision["paths"] = [i["path"] for i in group]
+            report["groups"][name] = decision
+            if decision["adopt"] and stage == "confirm":
+                report["adopted"].append(name)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("criteria", type=pathlib.Path)
     parser.add_argument("images", type=pathlib.Path)
     parser.add_argument("--out", type=pathlib.Path)
+    parser.add_argument("--baseline", type=pathlib.Path)
+    parser.add_argument("--base-variant")
+    parser.add_argument("--focus", choices=review.FOCUS)
+    parser.add_argument("--screen", type=pathlib.Path)
     args = parser.parse_args()
     criteria = json.loads(args.criteria.read_text(encoding="utf-8"))
     images = json.loads(args.images.read_text(encoding="utf-8"))
+    if args.out in {args.criteria, args.images, args.baseline, args.screen} and args.out is not None:
+        sys.exit("入力と判定の出力先を分ける")
+    if not images or not criteria["axes"] or any(RESULT_KEYS.intersection(i) for i in images):
+        sys.exit("画像の一覧と合格条件を確認する")
+    if unknown := set(criteria.get("preserve", [])) - set(criteria["axes"]) - set(review.FACE + review.WHOLE):
+        sys.exit(f"知らない維持項目: {unknown}")
     if unknown := set(criteria["axes"]) - set(TOLERANCE):
         sys.exit(f"知らない軸: {unknown}")
-
     target, faces = criteria["image"], criteria["faces"]
+    if "eye_centers" in criteria and criteria["eye_centers"].keys() != faces.keys():
+        sys.exit("目元の基準点には目標の全ての顔が必要")
+    if args.focus and set(review.FOCUS[args.focus][0]) - criteria["axes"].keys():
+        sys.exit("対象の軸の範囲が足りない")
+    if args.focus == "目" and "eye_centers" not in criteria:
+        sys.exit("目の採否には eye_centers が必要")
+    criteria_id = digest([criteria, hashlib.sha256(pathlib.Path(target).read_bytes()).hexdigest(),
+                          MODEL, READ_PROMPT, EYE_PROMPT, LOOK_PROMPT, WHOLE_PROMPT, QUESTIONS,
+                          TOLERANCE, CHEEK_END, review.FOCUS, review.FACE, review.WHOLE])
+    try:
+        context = prepare(args, criteria_id, images)
+    except (ValueError, KeyError, OSError) as error:
+        sys.exit(f"判定できない: {error}")
+    stage = "confirm" if args.screen else "screen" if context else "measure"
     width = Image.open(target).size[0]
     detail = int(min(faces[k][2] - faces[k][0] for k in criteria["refs"]) * width)
+    refs = {k: crop(target, box, size=detail) for k, box in faces.items()}
 
-    def look(image, refs):
-        sheet = Image.new("RGB", (VIEW * 2, VIEW))
-        for i, k in enumerate(refs):
-            sheet.paste(same_detail(crop(target, faces[k]), detail), (i * VIEW, 0))
-        return ask(LOOK_PROMPT, LOOK_SCHEMA, {"target": sheet, "X": same_detail(image, detail)})
+    eyes = {k: eye_strip(crop(target, faces[k]), pair) for k, pair in criteria.get("eye_centers", {}).items()}
 
     def control(name):
-        refs = [k for k in [*criteria["refs"], *faces] if k != name]
-        return look(crop(target, faces[name]), list(dict.fromkeys(refs))[:2])
+        others = [k for k in dict.fromkeys([*criteria["refs"], *faces]) if k != name]
+        return look(crop(target, faces[name]), [refs[k] for k in others[:2]])
 
     def read(item):
         boxes = {k: item[k] for k in ("face", "cheek", "body") if item.get(k)}
         answer = schema({k: points_schema(BODY_KEYS) if k == "body" else FACE_SCHEMA for k in boxes})
         return ask(READ_PROMPT, answer, {k: grid(crop(item["path"], b, item.get("flip"))) for k, b in boxes.items()})
 
-    def measure(pool, item):
-        return [pool.submit(read, item) for _ in "123"]
-
-    def axes_of(reading):
-        axes = face_axes(reading["face"])
-        if "cheek" in reading:
-            other = face_axes(reading["cheek"])
-            axes = {k: v for k, v in axes.items() if k not in CHEEK} | {k: other[k] for k in CHEEK if k in other}
-        return {**axes, **(body_axes(reading["body"]) if "body" in reading else {})}
-
-    def check_all(readings):
-        values = [axes_of(r) for r in readings]
-        return {k: check(k, values, *v) for k, v in criteria["axes"].items()}
+    def collect(jobs):
+        return [f.result() for f in jobs]
 
     probe = {"path": target, "face": faces[criteria["probe"]], "body": criteria["body"]}
     with ThreadPoolExecutor(6) as pool:
-        controls = {k: pool.submit(control, k) for k in faces}
-        own = measure(pool, probe)
-        jobs = [{"looks": [pool.submit(look, crop(i["path"], i["face"], i.get("flip")), criteria["refs"]) for _ in "12"],
-                 "readings": measure(pool, i)} for i in images]
+        controls = {k: [pool.submit(control, k) for _ in range(2)] for k in faces}
+        own = [pool.submit(read, probe) for _ in range(3)]
+        full = pool.submit(whole, target, target)
+        eye_tests = {k: pool.submit(eye_shape, [v for key, v in eyes.items() if k != key], im)
+                     for k, im in eyes.items()}
         try:
-            controls = {k: f.result() for k, f in controls.items()}
-            own = [f.result() for f in own]
-            results = [{k: [f.result() for f in v] for k, v in job.items()} for job in jobs]
-        except RuntimeError as error:
+            report = {"criteria_id": criteria_id, "controls": {k: collect(v) for k, v in controls.items()},
+                      "eye_controls": {k: f.result() for k, f in eye_tests.items()},
+                      "whole_control": full.result(), "probe": collect(own), "images": []}
+            evaluate(report, criteria, None, stage)
+            if report["valid"]:
+                jobs = []
+                for item in images:
+                    face = crop(item["path"], item["face"], item.get("flip"))
+                    views = [pool.submit(look, face, [refs[k] for k in criteria["refs"]]) for _ in range(2)]
+                    jobs.append((views, pool.submit(whole, target, item["path"]),
+                                 [pool.submit(read, item) for _ in range(3)]))
+                for item, (views, full, readings) in zip(images, jobs):
+                    report["images"].append({**item, "looks": collect(views), "whole": full.result(),
+                                             "readings": collect(readings)})
+                if eyes:
+                    eye_jobs = []
+                    for item in report["images"]:
+                        pair = centers(item["readings"])
+                        face = crop(item["path"], item["face"], item.get("flip"))
+                        strip = eye_strip(face, pair) if pair else None
+                        eye_jobs.append(pool.submit(eye_shape, list(eyes.values()), strip))
+                    for item, result in zip(report["images"], collect(eye_jobs)):
+                        item["eye"] = result
+                evaluate(report, criteria, context, stage)
+        except (RuntimeError, KeyError, ValueError, subprocess.TimeoutExpired) as error:
             pool.shutdown(cancel_futures=True)
             sys.exit(f"判定できない: {error}")
     if args.out:
-        report = {"controls": controls, "probe": own, "images": [{**i, **r} for i, r in zip(images, results)]}
         args.out.write_text(json.dumps(report, ensure_ascii=False, indent=1), encoding="utf-8")
-
-    failed = [f"顔 {k}" for k, v in controls.items() if not v["pass"]]
-    failed += [f"{k} {'-' if x is None else format(x, '.2f')} ({v})" for k, (x, v) in check_all(own).items() if v != "範囲内"]
-    if failed:
-        sys.exit(f"無効: 目標自身が落ちた ({', '.join(failed)})。この回の判定は使わない")
-
-    passed, parts = [], collections.Counter()
-    for item, result in zip(images, results):
-        checks = check_all(result["readings"])
-        looks = [v["pass"] for v in result["looks"]]
-        print(f"\n{item['path']}\n  同じ描き手に見える: {sum(looks)}/2")
-        for name, (value, verdict) in checks.items():
-            low, high = criteria["axes"][name]
-            shown = "-" if value is None else f"{value:.2f}"
-            print(f"  {verdict}\t{name}\t{shown}\t(条件 {'' if low is None else low}〜{'' if high is None else high})")
-        for verdict in result["looks"]:
-            for d in verdict["differences"]:
-                print(f"  差 [{d['part']}] {d['text']}")
-            parts.update({d["part"] for d in verdict["differences"]})
-        if all(looks) and all(v == "範囲内" for _, v in checks.values()):
-            passed.append(item["path"])
-    print(f"\n差が挙がった回数 (全{2 * len(images)}回):", ", ".join(f"{k} {n}" for k, n in parts.most_common()))
-    print("合格:", ", ".join(passed) if passed else "該当なし")
+    if not report["valid"]:
+        sys.exit(f"無効: 目標自身が落ちた ({', '.join(report['failed'])})")
+    for item in report["images"]:
+        print(item["path"])
+        for k, (value, state) in item["checks"].items():
+            print(" ", k, state, "-" if value is None else f"{value:.4f}")
+        if "eye" in item:
+            print("  目元", item["eye"]["shape"], item["eye"]["why"])
+        for verdict in [*item["looks"], item["whole"]]:
+            for k, v in verdict["parts"].items():
+                if v["判定"] != review.MATCH:
+                    print(" ", k, v["判定"], v["根拠"])
+    print("全条件を満たした絵:", ", ".join(report["passed"]) or "該当なし")
+    for name, decision in report["groups"].items():
+        print(name, "条件を満たした枚数", decision["count"], "/", len(decision["reasons"]))
+        for path, why in zip(decision["paths"], decision["reasons"]):
+            print(" ", path, ", ".join(why) or "一致")
+    if stage == "screen":
+        print("追加生成:", ", ".join(k for k, v in report["groups"].items() if v["confirm"]) or "該当なし")
+    if context:
+        print("採用案:", ", ".join(report["adopted"]) or "なし")
 
 
 if __name__ == "__main__":
