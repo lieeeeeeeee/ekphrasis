@@ -18,6 +18,7 @@ IMAGES.json:   [{"path": 画像, "face": [左, 上, 右, 下], "body": [左, 上
 - 頬の軸は画面左の頬で測る。目標と逆を向いた顔は flip を true にする。
 - 軸の範囲の null は、その側に制限がないことを表す。
 - eye_centers は顔ごとの左右の瞳の中心。0〜1000の目盛りで記す。
+- require_iris_gap が true のとき、開いた両目で上まぶたと虹彩の間に白目が続くかも調べる。
 - preserve に維持する軸・見た目の名前を配列で足せる。
 - 単独では測定だけを返す。採否には --out と土台の判定と部位を渡す。
 - 4案の初回を --screen で渡すと、追加した案を各3枚で確認する。
@@ -64,8 +65,12 @@ face.png と cheek.png (ある場合) では、一番大きい顔について次
 - iris_*: 虹彩の左端・右端・上端・下端。まぶたで隠れた所は、見えている端を取る
 - white_*_outer: 白目の、鼻と反対側の端
 - mouth: 口の中心、chin: 顎先
-- cheek: 画面左の顔の輪郭線を、目尻の横で見え始める所から顎先まで、上から順にほぼ等間隔でたどった10点。
-  耳・髪・まつ毛の線ではなく、頬の肌の縁を読む。手や髪で途中が隠れていれば null
+- cheek: 画面左の頬の肌の縁をたどる。
+  始点は目尻の横で輪郭が現れる最初の点。
+  耳が見える場合、耳と顔の境も頬の縁に含む。
+  耳の外周やまつ毛、髪の線は除く。
+  始点から顎先までほぼ等間隔に10点を読む。
+  手や髪で途中が隠れていれば null
 
 body.png (ある場合) では、一番大きい全身の人物について次の点を読む。
 crown: 髪や帽子を除いた頭頂の推定位置、chin: 顎先、crotch: 股、knee と ankle: より伸びて見える方の脚の膝と足首"""
@@ -140,6 +145,25 @@ X と例は瞳の中心間の距離をそろえた。
 例の範囲で同じ形に見えれば「同じ」。
 異なるときは縦横の印象を答える。
 根拠は短く書く。"""
+
+
+GAP_PROMPT = """X.png を開き、左右の目を別々に観察する。
+画面左を L、画面右を R とする。
+目尻側から虹彩の上縁をたどる。
+白目が上まぶたと虹彩を隔てているか。
+虹彩の中の白い光は白目から除く。
+線や塗りがつながる所があれば「接する」。
+隙間が続けば「離れる」。
+境界が読めなければ「未確認」。
+各目で判断の根拠を短く記す。"""
+
+
+def iris_gap(strip):
+    if strip is None:
+        return {side: {"白目": "未確認", "根拠": "瞳の中心が読めない"} for side in "LR"}
+    part = schema({"白目": {"enum": ["接する", "離れる", "未確認"]}, "根拠": {"type": "string"}})
+    return ask(GAP_PROMPT, schema({"L": part, "R": part}),
+               {"X": strip.resize((1160, 380), Image.Resampling.BICUBIC)})
 
 
 def centers(readings):
@@ -376,7 +400,7 @@ def prepare(args, criteria_id, items):
     return plan, base
 
 
-RESULT_KEYS = {"eye", "looks", "whole", "readings", "checks", "states", "passed"}
+RESULT_KEYS = {"eye", "gap", "looks", "whole", "readings", "checks", "states", "passed"}
 
 
 def score(item, criteria):
@@ -393,6 +417,9 @@ def score(item, criteria):
 def evaluate(report, criteria, context, stage):
     failed = [f"目元 {k}" for k in criteria.get("eye_centers", {})
               if report["eye_controls"][k]["shape"] != "同じ"]
+    if criteria.get("require_iris_gap"):
+        failed.extend(f"{review.GAP} {k}" for k in criteria["eye_centers"]
+                      if review.gap_state(report["gap_controls"][k]) != review.MATCH)
     for k, opinions in report["controls"].items():
         for v in opinions:
             if not v["pass"] or any(r["判定"] != review.MATCH for r in v["parts"].values()):
@@ -409,6 +436,10 @@ def evaluate(report, criteria, context, stage):
     for i in report["images"]:
         i["checks"] = score(i, criteria)
         i["states"], i["passed"] = review.evidence(i["checks"], i["looks"], i["whole"])
+        if criteria.get("require_iris_gap"):
+            i["states"][review.GAP] = review.gap_state(i["gap"])
+            if i["states"][review.GAP] != review.MATCH:
+                i["passed"] = False
         if "eye_centers" in criteria and i["eye"]["shape"] != "同じ":
             i["passed"] = False
             if i["eye"]["shape"] != "未確認":
@@ -456,11 +487,15 @@ def main():
         sys.exit("目元の基準点には目標の全ての顔が必要")
     if args.focus and set(review.FOCUS[args.focus][0]) - criteria["axes"].keys():
         sys.exit("対象の軸の範囲が足りない")
-    if args.focus == "目" and "eye_centers" not in criteria:
-        sys.exit("目の採否には eye_centers が必要")
+    require_gap = criteria.get("require_iris_gap", False)
+    if not isinstance(require_gap, bool):
+        sys.exit("require_iris_gap には true か false が必要")
+    if (args.focus == "目" or require_gap) and not criteria.get("eye_centers"):
+        sys.exit("目の判定には eye_centers が必要")
     criteria_id = digest([criteria, hashlib.sha256(pathlib.Path(target).read_bytes()).hexdigest(),
                           MODEL, READ_PROMPT, EYE_PROMPT, LOOK_PROMPT, WHOLE_PROMPT, QUESTIONS,
-                          TOLERANCE, CHEEK_END, review.FOCUS, review.FACE, review.WHOLE])
+                          TOLERANCE, CHEEK_END, review.FOCUS, review.FACE, review.WHOLE,
+                          *([GAP_PROMPT, review.GAP] if require_gap else [])])
     try:
         context = prepare(args, criteria_id, images)
     except (ValueError, KeyError, OSError) as error:
@@ -491,10 +526,14 @@ def main():
         full = pool.submit(whole, target, target)
         eye_tests = {k: pool.submit(eye_shape, [v for key, v in eyes.items() if k != key], im)
                      for k, im in eyes.items()}
+        gap_tests = {k: [pool.submit(iris_gap, im) for _ in range(2)]
+                     for k, im in eyes.items() if require_gap}
         try:
             report = {"criteria_id": criteria_id, "controls": {k: collect(v) for k, v in controls.items()},
                       "eye_controls": {k: f.result() for k, f in eye_tests.items()},
                       "whole_control": full.result(), "probe": collect(own), "images": []}
+            if require_gap:
+                report["gap_controls"] = {k: collect(jobs) for k, jobs in gap_tests.items()}
             evaluate(report, criteria, None, stage)
             if report["valid"]:
                 jobs = []
@@ -508,13 +547,18 @@ def main():
                                              "readings": collect(readings)})
                 if eyes:
                     eye_jobs = []
+                    gap_jobs = []
                     for item in report["images"]:
                         pair = centers(item["readings"])
                         face = crop(item["path"], item["face"], item.get("flip"))
                         strip = eye_strip(face, pair) if pair else None
                         eye_jobs.append(pool.submit(eye_shape, list(eyes.values()), strip))
+                        if require_gap:
+                            gap_jobs.append([pool.submit(iris_gap, strip) for _ in range(2)])
                     for item, result in zip(report["images"], collect(eye_jobs)):
                         item["eye"] = result
+                    for item, jobs in zip(report["images"], gap_jobs):
+                        item["gap"] = collect(jobs)
                 evaluate(report, criteria, context, stage)
         except (RuntimeError, KeyError, ValueError, subprocess.TimeoutExpired) as error:
             pool.shutdown(cancel_futures=True)
@@ -529,6 +573,10 @@ def main():
             print(" ", k, state, "-" if value is None else f"{value:.4f}")
         if "eye" in item:
             print("  目元", item["eye"]["shape"], item["eye"]["why"])
+        if "gap" in item:
+            print(" ", review.GAP, item["states"][review.GAP])
+            for row in item["gap"]:
+                print("   ", " ".join(f"{side} {row[side]['白目']}" for side in "LR"))
         for verdict in [*item["looks"], item["whole"]]:
             for k, v in verdict["parts"].items():
                 if v["判定"] != review.MATCH:

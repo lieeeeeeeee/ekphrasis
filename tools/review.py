@@ -17,6 +17,17 @@ WHOLE = ("頭と体の比率", "全体の明暗と塗り", "全身の線と描�
 FACE = tuple(k for _, keys in FOCUS.values() for k in keys if k not in WHOLE) + ("顔のその他の差",)
 
 MATCH, DIFFERENT, UNKNOWN = "一致", "差", "未確認"
+GAP = "上まぶたと虹彩の分離"
+
+
+def gap_state(readings):
+    """左右とも2回読めたときだけ一致とする。"""
+    if len(readings) != 2:
+        raise ValueError("上まぶたと虹彩の判定は2回必要")
+    votes = {r[side]["白目"] for r in readings for side in "LR"}
+    if "接する" in votes:
+        return DIFFERENT
+    return MATCH if votes == {"離れる"} else UNKNOWN
 
 
 def evidence(checks, looks, whole):
@@ -42,6 +53,8 @@ def assess_group(baseline, candidates, focus, preserve=()):
     axes, parts = FOCUS[focus]
     required = set(axes + parts)
     keys = set(baseline[0])
+    if focus == "目" and GAP in keys:
+        required.add(GAP)
     if not (required | set(preserve)) <= keys or any(set(r) != keys for r in baseline + candidates):
         raise ValueError("対象か維持する項目が判定にない")
 

@@ -100,6 +100,39 @@ class ReviewTest(unittest.TestCase):
         self.assertEqual(strip.getpixel((414, 100)), (0, 0, 0))
         self.assertEqual(strip.getpixel((166, 112)), (255, 255, 255))
 
+    def test_gap_requires_both_eyes_in_both_readings(self):
+        clear = {s: {"白目": "離れる"} for s in "LR"}
+        contact = dict(clear, L={"白目": "接する"})
+        unseen = dict(clear, R={"白目": "未確認"})
+        self.assertEqual(review.gap_state([clear, clear]), review.MATCH)
+        self.assertEqual(review.gap_state([clear, contact]), review.DIFFERENT)
+        self.assertEqual(review.gap_state([unseen, clear]), review.UNKNOWN)
+        self.assertEqual(review.gap_state([unseen, contact]), review.DIFFERENT)
+        self.assertEqual(review.gap_state([judge.iris_gap(None)] * 2), review.UNKNOWN)
+        with self.assertRaises(ValueError):
+            review.gap_state([clear])
+
+    def test_gap_is_independent_of_face_and_shape(self):
+        clear = {s: {"白目": "離れる"} for s in "LR"}
+        report = {"controls": {"big": self.looks}, "whole_control": self.whole,
+                  "eye_controls": {"big": {"shape": "同じ"}}, "probe": [],
+                  "gap_controls": {"big": [clear, clear]},
+                  "images": [{"path": f"a-{n}.png", "looks": self.looks, "whole": self.whole,
+                              "eye": {"shape": "同じ"}, "gap": [clear, dict(clear, R={"白目": vote})]}
+                             for n, vote in enumerate(("接する", "未確認", "離れる"), 1)]}
+        criteria = {"eye_centers": {"big": []}, "require_iris_gap": True}
+        context = ({"focus": "目"}, [{"states": {**b, review.GAP: "差"}} for b in self.base])
+        with patch.object(judge, "score", return_value=self.checks):
+            judge.evaluate(report, criteria, context, "confirm")
+            self.assertEqual(report["passed"], ["a-3.png"])
+            self.assertEqual(report["groups"]["a"]["count"], 1)
+            self.assertEqual(report["adopted"], [])
+            self.assertEqual([i["states"][review.GAP] for i in report["images"]], ["差", "未確認", "一致"])
+            report["gap_controls"]["big"] = report["images"][1]["gap"]
+            judge.evaluate(report, criteria, context, "confirm")
+            self.assertFalse(report["valid"])
+            self.assertEqual(report["groups"], {})
+
     def test_unknown_part_is_not_a_match(self):
         del self.looks[0]["parts"]["虹彩の形"]
         with self.assertRaises(KeyError):
