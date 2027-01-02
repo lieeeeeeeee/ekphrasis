@@ -356,6 +356,8 @@
 | 冒頭で `two enormous tall irises sitting low and near the nose` と指定し、目の説明を縮める | 3枚中2枚で瞳の間隔と虹彩の縦横比が範囲に入る | 3枚とも顔の縦横比が下限未満。虹彩の上半分が暗く、まつ毛が長くなる | 候補 | `runs/2027-01-01-porcelain-cutout-109` d |
 | `Large, full oval irises, slightly taller than wide` と `broad rounded sides, slim white margins` | 3枚中3枚で瞳の間隔と虹彩の縦横比が範囲に入る | 3枚とも目が顔に対して大きく見える。2枚で瞳孔がハート形やひし形になる | 候補 | `runs/2027-01-02-porcelain-cutout-110` a |
 | `irises on the inner side of each eye` と `the pair gathered toward the middle of the face` を短い目の説明に入れる | 3枚中2枚で瞳の間隔が範囲に入る | まつ毛の説明も絞った。3枚とも細い毛が弧に沿って並ぶ | 候補 | `runs/2027-01-02-porcelain-cutout-110` d |
+| `White crescents at the outer corners of the eyes` から上縁の白へつなぐ | b の初回1枚は両目で白が続いた | 瞳の間隔2.84、縦横比1.12。底の杏色も消えた。追加なし | 候補 | `runs/2027-01-02-porcelain-cutout-111` b |
+| `Separate ink contours for upper lid and iris` を線の段落に置く | c の初回1枚は両目でまぶたと虹彩が接した | 縦横比1.30でも側面が立ち、縦長に見える。追加なし | 候補 | `runs/2027-01-02-porcelain-cutout-111` c |
 
 ## 顔の輪郭
 
