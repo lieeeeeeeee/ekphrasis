@@ -1,0 +1,62 @@
+Generate an illustration using the following STYLE and CONTENT specifications together.
+Apply STYLE as a reusable visual language and CONTENT as the exclusive source of subject identity, physical attributes, objects, setting, and composition.
+Preserve all specified visual characteristics and their intended application targets.
+
+[STYLE]
+
+Cute hand-drawn anime, crisp flat cel color.
+
+[LINEWORK]
+Broken tapered hairlines, darker corners, local ink.
+
+[RENDERING]
+Leaf-shaped fold shadows, fine rib lines.
+Pale overlapping ribbon locks, taupe undersides.
+Crown shine, stray white strands, scribbled lettering.
+
+[LIGHTING]
+Diffuse high key, flat skin.
+
+[COLOR]
+Icy white skin, coral ears, knees and fingertips.
+Ivory, taupe, orange-brown, charcoal.
+
+[ANATOMICAL RENDERING]
+Slightly enlarged head, compact torso,
+long slim limbs, small hands.
+Broad cheeks, short softly angled chin, wide blank face.
+Short interpupillary distance, open round doll eyes,
+slight upper scleral show in both eyes.
+Seamless white sclera and skin, bare inner corners.
+Short raised outer lid arc, pale gray undershadow.
+Lid arc slim, only three or four pen strokes thick, slightly wider at the outer corner, its inner end breaking into one short loose dash.
+Exactly three stubby lash spikes per eye, spread wide apart along that arc: one near the top, one at the side, one at the outer corner.
+Each spike a fat little thorn, as wide as it is long, taller than the arc is thick, rounded tip, growing straight out of the arc.
+Arc and spikes in soft, mid-tone mauve-brown, a few darker pen lines running lengthwise inside, thin sketchy outline.
+Double eyelid crease as one or two loose reddish strokes.
+Three or four tiny, uneven dark-crimson dots, some hollow, strung wide apart below the outer half of the eye, clear of the iris.
+Peach-orange blush, soft edges, bowed horizontal hatches.
+Pink nose tint, dot nostril, faint dash mouth.
+
+[IRIS RENDERING]
+Large full vertical ellipses, softly bowed sides,
+floating in white, narrow clearance above.
+Flat matte taupe, broken brown rim fading below.
+Fine wine-black scribbles along the upper rim,
+split by a round white catchlight and a pinpoint.
+Tiny hatched red circle pupil, pale peach dome at base,
+minute crimson points below.
+
+[NEGATIVE]
+Photorealism, legible text, grain, beige or pink skin.
+Dark iris gradients, lid overlap, outlined eyes,
+glassy irises, mascara, long lashes, vector outlines.
+
+[END STYLE]
+
+
+[CONTENT]
+
+{subject}
+
+[END CONTENT]

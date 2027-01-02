@@ -358,6 +358,8 @@
 | `irises on the inner side of each eye` と `the pair gathered toward the middle of the face` を短い目の説明に入れる | 3枚中2枚で瞳の間隔が範囲に入る | まつ毛の説明も絞った。3枚とも細い毛が弧に沿って並ぶ | 候補 | `runs/2027-01-02-porcelain-cutout-110` d |
 | `White crescents at the outer corners of the eyes` から上縁の白へつなぐ | b の初回1枚は両目で白が続いた | 瞳の間隔2.84、縦横比1.12。底の杏色も消えた。追加なし | 候補 | `runs/2027-01-02-porcelain-cutout-111` b |
 | `Separate ink contours for upper lid and iris` を線の段落に置く | c の初回1枚は両目でまぶたと虹彩が接した | 縦横比1.30でも側面が立ち、縦長に見える。追加なし | 候補 | `runs/2027-01-02-porcelain-cutout-111` c |
+| `Pupils aligned under the inner ends of the brows` | b の初回1枚で瞳の間隔3.75。上限2.8を超えた | 両目ともまぶたに接し、底の赤みも消えた。文全体も縮めた。追加なし | 候補 | `runs/2027-01-02-porcelain-cutout-112` b |
+| `Short interpupillary distance` と `slight upper scleral show in both eyes` | c の初回1枚で間隔2.83。両目ともまぶたに接した | 文を374語に縮めた。瞳孔が縦長になり、底の桃色が消えた。追加なし | 候補 | `runs/2027-01-02-porcelain-cutout-112` c |
 
 ## 顔の輪郭
 

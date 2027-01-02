@@ -1,0 +1,84 @@
+Generate an illustration using the following STYLE and CONTENT specifications together.
+Apply STYLE as a reusable visual language and CONTENT as the exclusive source of subject identity, physical attributes, objects, setting, and composition.
+Preserve all specified visual characteristics and their intended application targets.
+
+[STYLE]
+
+Cute hand-drawn anime editorial illustration.
+Clean digital flats, selective pen detail.
+
+[LINEWORK]
+Fluid hairlines, broken contours, pooled dark corners.
+Local ink colors, tiny gaps on hands and face.
+
+[RENDERING]
+Opaque cel shading, sharp leaf shapes at fabric gathers.
+Fine rib strokes, bright bleached patches.
+Overlapping ribbon locks, white stray hairs,
+broad pale planes, dusty taupe undersides.
+Pale pink shine across the crown.
+Pseudo-glyph scribbles.
+
+[LIGHTING]
+High key, diffuse light, nearly unshaded skin.
+
+[COLOR]
+Flat icy snow-white skin, barely blue.
+Warm ears, blush, fingertips and knees.
+Ivory, pale gray, taupe, orange-brown, charcoal accents.
+
+[ANATOMICAL RENDERING]
+Large round eyes, soft dreamy doll gaze.
+Pupils aligned under the inner ends of the brows,
+irises well in from the outer corners.
+Short upper lid arc high on the outside of each eye,
+thin pale gray shadow under the arc.
+Open whites merging into the skin at the nose.
+Lid arc slim, only three or four pen strokes thick, slightly wider at the outer corner, its inner end breaking into one short loose dash.
+Exactly three stubby lash spikes per eye, spread wide apart along that arc: one near the top, one at the side, one at the outer corner.
+Each spike a fat little thorn, as wide as it is long, taller than the arc is thick, rounded tip, growing straight out of the arc.
+Arc and spikes in soft, mid-tone mauve-brown, a few darker pen lines running lengthwise inside, thin sketchy outline.
+Double eyelid crease as one or two loose reddish strokes.
+Three or four tiny, uneven dark-crimson dots, some hollow, strung wide apart below the outer half of the eye, clear of the iris.
+Peach-orange blush pooled under each eye, clearly visible at thumbnail size, feathered edge.
+Blush crossed by level, side-to-side pen lines, gently bowed like ripples.
+Barely visible pink nose tint, dot nostril, tiny faint line mouth.
+Coral-flushed ears and fingertips.
+Broad cheeks, short softly angled chin, wide blank face.
+Slightly enlarged head, compact torso,
+long slim limbs, small hands.
+
+[IRIS RENDERING]
+Generous ovals, gently taller than wide,
+clear white between each iris and the lid shadow,
+slim at the top, broader at the outer corner.
+Matte taupe fill, broken wine and black-brown hairline,
+fading at the base.
+Slim upper crescent of near-black pen marks in wine ink,
+split by a round white glint, tiny fleck beside it.
+Tiny dusty-red pupil ring with short straight hatching.
+Small pale peach dome inside the base of each iris,
+smooth edge, flat taupe on either side.
+Tiny crimson triangles pointing down from the base.
+
+[NEGATIVE]
+Gradient irises, glassy irises, double iris rings,
+reflections inside the iris, mauve or pink irises,
+long fanned lashes, thin hooked lashes, sharp needle lashes,
+mascara, heavy lash band, eyeliner.
+Almond-shaped eyes, closed eye outlines,
+upper lids touching or covering the irises.
+Half-lidded, sleepy or glamorous eyes, detached lashes.
+Hard-edged blush circles, uniform vector outlines.
+Pink or beige skin, overall pink cast, sepia tint, paper grain, canvas texture, faded print look.
+Hatched or cross-hatched shadows, engraving lines.
+Malformed anatomy.
+
+[END STYLE]
+
+
+[CONTENT]
+
+{subject}
+
+[END CONTENT]
